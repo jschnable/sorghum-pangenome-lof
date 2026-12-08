@@ -1,0 +1,31 @@
+name: sorghum-pangenome-lof
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # Core Python scientific stack (tested with Python 3.12–3.14, NumPy 2.3.5, SciPy 1.16.3, Pandas 2.3.3, Matplotlib 3.10.7)
+  - python>=3.12,<3.15
+  - numpy>=2.0,<2.4
+  - scipy>=1.14,<1.17
+  - pandas>=2.2,<2.4
+  - matplotlib>=3.8,<3.11
+  - biopython>=1.83,<1.87
+  - statsmodels>=0.14,<0.15
+  - pytest>=8.0
+  # R stack (tested with R 4.5.2, data.table 1.17.0, SKAT 2.2.5, SpATS 1.0.20)
+  - r-base>=4.3,<4.6
+  - r-data.table>=1.15,<1.18
+  - r-skat>=2.2,<2.3
+  - r-spats>=1.0.18,<1.1
+  # Core bioinformatics CLI tools (tested with bcftools 1.22, samtools 1.22.1, minimap2 2.28)
+  - samtools>=1.19,<1.23
+  - bcftools>=1.19,<1.23
+  - minimap2>=2.26,<2.29
+  - miniprot>=0.13,<0.19
+  - bowtie2>=2.5
+  - blast>=2.14
+  - pip
+  - pip:
+      - panicle==0.6.0
+# Optional R package for Module 02 (GENESPACE synteny step):
+#   Rscript -e 'remotes::install_github("jtlovell/GENESPACE@7561036")'
