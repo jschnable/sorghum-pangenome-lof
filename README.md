@@ -6,18 +6,27 @@ This repository contains the canonical, parameterized analysis and figure-genera
 
 ---
 
-## Configuration & Quickstart
+## Collaboration & Offline Quickstart
 
-All Python, R, and shell/SLURM scripts resolve input, reference, HPC, and output directories through centralized configuration helpers ([`paths.py`](paths.py), [`paths.R`](paths.R), and [`config.env.example`](config.env.example)) using `SORGHUM_*` environment variables—no hardcoded workstation or cluster paths remain. Both the original dated workspace layout (`SORGHUM_DATA_LAYOUT=workspace`) and a clean undated Zenodo bundle layout (`SORGHUM_DATA_LAYOUT=canonical`) are supported automatically (see [`DATA_LAYOUT.md`](DATA_LAYOUT.md)).
+> **Collaborators & AI Agents:** Read [`AGENTS.md`](AGENTS.md) first for the two-repo boundary (`sorghum-pangenome-lof` vs. sibling Overleaf repo `../overleaf_draft`), file-size caps (< 10 MB per file), strict *Science*/*Nature* figure specification (`pub_style.py`), HCC Swan heavy-data paths, and git branch/PR rules.
+
+Lightweight canonical phenotypes, kinship (`panicle_K_full.tsv.gz`), PCs, curated LoF calls, and figure-driving summary tables (~22 MB total, max file 4.7 MB) are tracked directly in `data/` so collaborators can clone this repo onto a laptop or compute node and immediately regenerate all five Main Figures and run downstream mixed-model analyses **completely offline**:
+
+```bash
+pytest -v                        # Unit, path, hygiene, and < 10 MB file-size tests (~5 s)
+./figures/make_main_figures.sh   # Regenerate Main Figs 1–5 + Supp Figs S16/S27 offline -> figures/scratch/
+./figures/sync_to_overleaf.sh    # Copy milestone vector PDFs from figures/rendered/ -> ../overleaf_draft/figures/v5/
+```
+
+For full-pipeline runs requiring heavy genomic datasets (raw CRAMs, 916-line VCF, 108-assembly pangenome graph, k-mer GWAS dumps), configure `SORGHUM_DATA_DIR` and `SORGHUM_COMMON_DATA_DIR` via [`config.env.example`](config.env.example) (see [`DATA_LAYOUT.md`](DATA_LAYOUT.md) and [`AGENTS.md`](AGENTS.md) for shared HCC Swan paths).
 
 ```bash
 cp config.env.example config.env
-# Edit config.env to point to your local project data, reference files, and output directories
+# Edit config.env to point to your local/HCC project data, reference files, and output directories
 source config.env
 
-make test               # Run fast synthetic unit, R SKAT-O parity, and repo hygiene tests (~5s)
 make preflight          # Verify required Python/R packages, CLI tools, and input paths
-make tables             # Regenerate all manuscript LaTeX tables (Tables 1, S1, S2, S7)
+make tables             # Regenerate manuscript LaTeX tables
 make figures            # Regenerate all main and supplementary manuscript figure PDFs
 ```
 
@@ -54,18 +63,18 @@ Key environment variables (see [`config.env.example`](config.env.example) and [`
 
 ## Manuscript-to-Code Provenance Map
 
-All figure and table drivers live in [`04_downstream_and_figures/manuscript_figures_tables/`](04_downstream_and_figures/manuscript_figures_tables/) and accept subcommand/figure selectors (defaulting to all panels when run with no arguments):
+All figure and table drivers live in [`04_downstream_and_figures/manuscript_figures_tables/`](04_downstream_and_figures/manuscript_figures_tables/) (sharing [`pub_style.py`](04_downstream_and_figures/manuscript_figures_tables/pub_style.py)) and accept subcommand/figure selectors:
 
-- **Fig. 1, Figs. S16–S21, Fig. S27 (F3′H cluster), Fig. S28 (Rhodes 2017), & PCA structure:**
-  `make fig-gwas` or `python3 04_downstream_and_figures/manuscript_figures_tables/plot_gwas_and_structure.py [manhattan|pca_marker|rhodes2017|f3h_cluster|all]`
-- **Figs. 2–3 (*Y1*, *SbLAC14*, *Tan1*, *Tan2* allelic series, pooled vs. single-marker rescue, GRIN):**
-  `make fig-allelic` or `python3 04_downstream_and_figures/manuscript_figures_tables/plot_allelic_series.py [A1|A2|B1_B2|B3_Tan1|B4_Tan2|T1|T2|T3|grin|all]`
-- **Figs. 4–5 (Multi-locus variance, cross-year prediction, *Y1* × *SbLAC14* epistasis across 21 scales & Box–Cox):**
-  `make fig-epistasis` or `python3 04_downstream_and_figures/manuscript_figures_tables/plot_multilocus_epistasis.py [C1|C2|C3|W1|W2|W3|E1|E2|E3|all]`
-- **Fig. 6 (Outgroup conservation, 62-pair reseq confirmation, 20-trait LoF GWAS):**
-  `make fig-census` or `python3 04_downstream_and_figures/manuscript_figures_tables/build_fig6_census_overview.py`
-- **Fig. 7 (659-line leaf RNA-seq/NMD/eQTL validation & SKAT-O collapse):**
-  `make fig-expr` or `python3 04_downstream_and_figures/manuscript_figures_tables/build_fig7_expr_and_skato.py`
+- **Main Fig. 1 & Supp. Figs. S16–S17 (Marker & k-mer GWAS), S23 (F3′H cluster), S24 (Rhodes 2017), & S8 (PCA):**
+  `python3 04_downstream_and_figures/manuscript_figures_tables/plot_gwas_and_structure.py [manhattan|pca_marker|rhodes2017|f3h_cluster|all]`
+- **Main Figs. 2–3 & Supp. Figs. S18–S22, S31 (*Y1*, *SbLAC14*, *Tan1*, *Tan2* allelic series, pooled vs. single-marker rescue, GRIN):**
+  `python3 04_downstream_and_figures/manuscript_figures_tables/plot_allelic_series.py [fig2|fig3|A1|B3_Tan1|B4_Tan2|T2|T3|grin|all]`
+- **Main Fig. 4 (659-line leaf RNA-seq/NMD/eQTL validation & 62-pair resequencing confirmation):**
+  `python3 04_downstream_and_figures/manuscript_figures_tables/build_fig7_expr_and_skato.py`
+- **Main Fig. 5 (PACMAD outgroup evolutionary constraint & 20-trait pangenome LoF burden GWAS):**
+  `python3 04_downstream_and_figures/manuscript_figures_tables/build_fig6_census_overview.py`
+- **Supp. Figs. S27–S30 (*Y1* × *SbLAC14* epistasis across 21 scales & Box–Cox, plus on-ice multi-locus decomposition):**
+  `python3 04_downstream_and_figures/manuscript_figures_tables/plot_multilocus_epistasis.py [C3|W1|W3|E1|E2|E3|all]`
 - **Tables 1, S1, S2, & S7 (Main & supplementary LaTeX tables):**
   `make tables` or `python3 04_downstream_and_figures/manuscript_figures_tables/build_manuscript_tables.py [main_loci|supp_traits|supp_hits|all]`
 

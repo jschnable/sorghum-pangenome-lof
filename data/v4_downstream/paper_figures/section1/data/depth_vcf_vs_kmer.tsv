@@ -1,0 +1,917 @@
+sample	platform_group	read_source_detail	vcf_meanDP	kmer_depth_x
+BTx643	Ultima 2025	Ultima 2025	5.201	7.4
+BTx645	Ultima 2025	Ultima 2025	10.818	14.63
+PI152651	Illumina	Illumina (Boatwright SAP)	16.527	21.49
+PI153844	Ultima 2025	Ultima 2025	6.946	11.33
+PI153846	Ultima 2025	Ultima 2025	7.903	12.37
+PI156549	Illumina	Illumina (ExPVP)	16.111	74.42
+PI17548	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.955	18.97762561411945
+PI22326	Ultima 2025	Ultima 2025	9.383	15.55
+PI24969	Illumina	Illumina (Boatwright SAP)	20.929	25.07
+PI276837	Illumina	Illumina (Boatwright SAP)	22.294	30.36
+PI329435	Illumina	Illumina (Boatwright SAP)	22.371	26.93
+PI329440	Illumina	Illumina (Boatwright SAP)	24.32	30.53
+PI34911	Ultima 2025	Ultima 2025 (also had Illumina BAM)	12.075	20.09627308299228
+PI35038	Illumina	Illumina (Boatwright SAP)	21.085	24.03
+PI48770	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.999	13.71648986217574
+PI533745	Ultima 2025	Ultima 2025	3.176	5.1
+PI533746	Ultima 2025	Ultima 2025	7.469	12.35
+PI533747	Ultima 2025	Ultima 2025	4.284	6.83
+PI533749	Ultima 2025	Ultima 2025	3.604	5.63
+PI533751	Ultima 2025	Ultima 2025	13.084	20.38
+PI533752	Illumina	Illumina (Boatwright SAP)	23.739	30.59
+PI533753	Ultima 2025	Ultima 2025	4.756	7.45
+PI533754	Illumina	Illumina (Boatwright SAP)	20.049	23.37
+PI533756	Ultima 2025	Ultima 2025	14.008	22.24
+PI533757	Illumina	Illumina (Boatwright SAP)	24.606	28.05
+PI533758	Illumina	Illumina (Boatwright SAP)	22.389	25.09
+PI533759	Illumina	Illumina (Boatwright SAP)	22.252	27.29
+PI533760	Illumina	Illumina (Boatwright SAP)	20.16	23.02
+PI533761	Illumina	Illumina (Boatwright SAP)	21.794	25.0
+PI533762	Ultima 2025	Ultima 2025 (also had Illumina BAM)	13.111	20.6859426619356
+PI533763	Ultima 2025	Ultima 2025	12.082	18.31
+PI533764	Ultima 2025	Ultima 2025	2.747	4.15
+PI533765	Ultima 2025	Ultima 2025	3.199	4.93
+PI533766	Illumina	Illumina (Boatwright SAP)	25.304	35.98
+PI533768	Ultima 2025	Ultima 2025	18.883	32.84
+PI533769	Illumina	Illumina (Boatwright SAP)	21.056	24.51
+PI533770	Ultima 2025	Ultima 2025	18.895	32.01
+PI533771	Ultima 2025	Ultima 2025	13.493	20.65
+PI533774	Ultima 2025	Ultima 2025	10.837	18.01
+PI533776	Illumina	Illumina (Boatwright SAP)	23.704	27.12
+PI533777	Ultima 2025	Ultima 2025	4.101	6.09
+PI533778	Ultima 2025	Ultima 2025	18.149	28.66
+PI533779	Ultima 2025	Ultima 2025	5.445	8.27
+PI533781	Ultima 2025	Ultima 2025	13.741	23.87
+PI533782	Ultima 2025	Ultima 2025	8.795	12.55
+PI533783	Ultima 2025	Ultima 2025	15.496	25.8
+PI533784	Ultima 2025	Ultima 2025	9.514	15.35
+PI533785	Illumina	Illumina (Boatwright SAP)	22.592	26.32
+PI533786	Ultima 2025	Ultima 2025	11.818	18.3
+PI533787	Ultima 2025	Ultima 2025	10.739	16.33
+PI533788	Illumina	Illumina (Boatwright SAP)	21.653	25.5
+PI533789	Illumina	Illumina (Boatwright SAP)	21.557	25.52
+PI533790	Ultima 2025	Ultima 2025	14.551	23.53
+PI533791	Ultima 2025	Ultima 2025	12.063	17.96
+PI533792	Illumina	Illumina (Boatwright SAP)	21.45	27.29
+PI533793	Ultima 2025	Ultima 2025	17.878	27.17
+PI533794	Illumina	Illumina (Boatwright SAP)	29.688	34.95
+PI533795	Ultima 2025	Ultima 2025	19.105	31.22
+PI533797	Ultima 2025	Ultima 2025	21.701	35.51
+PI533798	Ultima 2025	Ultima 2025	8.651	11.98
+PI533799	Illumina	Illumina (Boatwright SAP)	27.328	31.44
+PI533800	Illumina	Illumina (Boatwright SAP)	22.409	26.12
+PI533802	Ultima 2025	Ultima 2025	11.199	16.31
+PI533803	Ultima 2025	Ultima 2025	10.734	17.19
+PI533804	Ultima 2025	Ultima 2025	4.798	7.3
+PI533807	Illumina	Illumina (Boatwright SAP)	19.507	22.51
+PI533808	Ultima 2025	Ultima 2025	8.264	12.55
+PI533809	Ultima 2025	Ultima 2025	9.374	14.6
+PI533810	Illumina	Illumina (Boatwright SAP)	22.553	26.54
+PI533811	Ultima 2025	Ultima 2025	12.657	18.59
+PI533812	Ultima 2025	Ultima 2025	7.043	10.96
+PI533813	Ultima 2025	Ultima 2025	10.347	16.56
+PI533814	Illumina	Illumina (Boatwright SAP)	24.331	28.78
+PI533816	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	10.488	17.854356356613028
+PI533818	Ultima 2025	Ultima 2025	4.747	7.13
+PI533820	Ultima 2025	Ultima 2025	3.08	4.79
+PI533821	Illumina	Illumina (Boatwright SAP)	28.647	39.55
+PI533822	Illumina	Illumina (Boatwright SAP)	26.12	30.75
+PI533823	Ultima 2025	Ultima 2025	5.591	8.22
+PI533824	Illumina	Illumina (Boatwright SAP)	26.9	41.24
+PI533825	Ultima 2025	Ultima 2025	10.795	16.5
+PI533828	Ultima 2025	Ultima 2025	19.906	32.46
+PI533829	Ultima 2025	Ultima 2025	7.296	11.34
+PI533830	Ultima 2025	Ultima 2025 (also had Illumina BAM)	4.95	7.710409691932026
+PI533831	Illumina	Illumina (Boatwright SAP)	22.991	26.19
+PI533832	Ultima 2025	Ultima 2025	18.04	27.79
+PI533833	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.792	11.197223377296083
+PI533834	Ultima 2025	Ultima 2025	5.202	7.64
+PI533835	Ultima 2025	Ultima 2025	4.503	6.52
+PI533836	Ultima 2025	Ultima 2025	4.416	6.79
+PI533837	Ultima 2025	Ultima 2025	5.893	8.47
+PI533838	Illumina	Illumina (Boatwright SAP)	24.617	29.42
+PI533839	Illumina	Illumina (Boatwright SAP)	29.989	47.18
+PI533840	Ultima 2025	Ultima 2025	9.284	14.37
+PI533841	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.406	11.669764333678168
+PI533842	Illumina	Illumina (Boatwright SAP)	26.871	31.65
+PI533844	Ultima 2025	Ultima 2025	4.116	6.2
+PI533846	Ultima 2025	Ultima 2025	3.292	5.01
+PI533847	Ultima 2025	Ultima 2025	3.733	5.47
+PI533848	Ultima 2025	Ultima 2025	2.131	3.22
+PI533849	Ultima 2025	Ultima 2025	10.233	15.62
+PI533850	Ultima 2025	Ultima 2025	3.573	5.42
+PI533851	Ultima 2025	Ultima 2025	5.29	8.03
+PI533853	Ultima 2025	Ultima 2025	3.606	5.58
+PI533855	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.827	12.11675518766655
+PI533856	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.707	15.999478809572548
+PI533857	Ultima 2025	Ultima 2025	8.446	12.56
+PI533858	Ultima 2025	Ultima 2025	10.3	15.0
+PI533860	Ultima 2025	Ultima 2025	9.282	13.33
+PI533861	Ultima 2025	Ultima 2025	5.764	8.43
+PI533862	Ultima 2025	Ultima 2025	14.099	23.88
+PI533863	Ultima 2025	Ultima 2025 (also had Illumina BAM)	11.183	17.491153528928226
+PI533864	Ultima 2025	Ultima 2025	6.812	10.6
+PI533867	Ultima 2025	Ultima 2025	3.794	5.49
+PI533869	Illumina	Illumina (Boatwright SAP)	19.554	29.01
+PI533870	Ultima 2025	Ultima 2025	11.909	18.79
+PI533871	Illumina	Illumina (Boatwright SAP)	24.096	35.21
+PI533872	Ultima 2025	Ultima 2025	12.033	19.78
+PI533873	Ultima 2025	Ultima 2025	4.442	6.51
+PI533874	Ultima 2025	Ultima 2025	11.289	18.56
+PI533876	Ultima 2025	Ultima 2025 (also had Illumina BAM)	14.142	23.6077635132812
+PI533877	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.86	10.97046942176468
+PI533878	Illumina	Illumina (Boatwright SAP)	21.408	25.34
+PI533879	Ultima 2025	Ultima 2025	3.876	6.0
+PI533880	Ultima 2025	Ultima 2025	6.29	10.16
+PI533881	Ultima 2025	Ultima 2025	9.793	15.27
+PI533882	Illumina	Illumina (Boatwright SAP)	21.212	25.74
+PI533884	Ultima 2025	Ultima 2025	9.505	15.02
+PI533885	Ultima 2025	Ultima 2025	9.349	14.35
+PI533887	Ultima 2025	Ultima 2025	5.336	7.82
+PI533888	Ultima 2025	Ultima 2025	15.35	22.46
+PI533893	Ultima 2025	Ultima 2025	4.935	7.47
+PI533894	Ultima 2025	Ultima 2025	7.503	11.26
+PI533895	Ultima 2025	Ultima 2025	4.751	7.18
+PI533897	Ultima 2025	Ultima 2025	11.835	18.38
+PI533898	Ultima 2025	Ultima 2025	14.276	23.92
+PI533899	Ultima 2025	Ultima 2025	11.024	18.29
+PI533900	Ultima 2025	Ultima 2025	15.849	26.76
+PI533901	Illumina	Illumina (Boatwright SAP)	23.808	28.01
+PI533902	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.354	11.0055891193017
+PI533903	Illumina	Illumina (Boatwright SAP)	26.774	40.46
+PI533904	Ultima 2025	Ultima 2025	15.236	25.59
+PI533905	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	12.798	21.65318789086432
+PI533906	Ultima 2025	Ultima 2025	3.595	5.88
+PI533907	Ultima 2025	Ultima 2025	20.87	35.11
+PI533908	Ultima 2025	Ultima 2025	15.135	24.95
+PI533909	Ultima 2025	Ultima 2025	4.887	7.44
+PI533910	Illumina	Illumina (Boatwright SAP)	26.794	31.5
+PI533911	Illumina	Illumina (Boatwright SAP)	20.552	24.89
+PI533912	Illumina	Illumina (Boatwright SAP)	25.354	36.44
+PI533913	Illumina	Illumina (Boatwright SAP)	24.314	28.41
+PI533914	Ultima 2025	Ultima 2025	16.568	25.21
+PI533915	Illumina	Illumina (Boatwright SAP)	18.338	26.87
+PI533916	Ultima 2025	Ultima 2025	14.632	24.68
+PI533917	Ultima 2025	Ultima 2025	11.179	18.78
+PI533918	Ultima 2025	Ultima 2025	10.227	14.53
+PI533919	Illumina	Illumina (Boatwright SAP)	24.418	28.87
+PI533920	Ultima 2025	Ultima 2025	4.598	7.12
+PI533921	Illumina	Illumina (Boatwright SAP)	20.797	24.43
+PI533922	Ultima 2025	Ultima 2025	9.752	15.78
+PI533923	Ultima 2025	Ultima 2025	3.158	4.99
+PI533924	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.821	13.178986931427085
+PI533925	Ultima 2025	Ultima 2025	10.822	16.82
+PI533927	Illumina	Illumina (Boatwright SAP)	24.911	35.83
+PI533928	Ultima 2025	Ultima 2025	6.696	9.93
+PI533929	Ultima 2025	Ultima 2025	14.127	21.6
+PI533930	Ultima 2025	Ultima 2025	14.917	23.32
+PI533931	Ultima 2025	Ultima 2025	12.437	20.34
+PI533932	Ultima 2025	Ultima 2025	8.407	13.12
+PI533934	Ultima 2025	Ultima 2025	3.073	4.68
+PI533935	Ultima 2025	Ultima 2025	4.052	6.37
+PI533936	Illumina	Illumina (Boatwright SAP)	30.379	42.19
+PI533937	Illumina	Illumina (Boatwright SAP)	32.916	49.8
+PI533938	Illumina	Illumina (Boatwright SAP)	15.393	21.22
+PI533940	Illumina	Illumina (Boatwright SAP)	26.188	34.84
+PI533941	Ultima 2025	Ultima 2025	3.922	5.74
+PI533942	Ultima 2025	Ultima 2025	4.413	6.71
+PI533943	Illumina	Illumina (Boatwright SAP)	21.111	24.84
+PI533944	Ultima 2025	Ultima 2025	9.697	16.03
+PI533946	Ultima 2025	Ultima 2025	3.005	4.44
+PI533947	Ultima 2025	Ultima 2025	4.128	6.28
+PI533948	Illumina	Illumina (Boatwright SAP)	28.538	40.62
+PI533949	Illumina	Illumina (Boatwright SAP)	22.57	25.63
+PI533950	Ultima 2025	Ultima 2025	3.121	4.87
+PI533951	Ultima 2025	Ultima 2025	9.644	20.95
+PI533953	Ultima 2025	Ultima 2025	2.791	4.11
+PI533954	Illumina	Illumina (Boatwright SAP)	30.164	43.69
+PI533955	Illumina	Illumina (Boatwright SAP)	31.177	45.47
+PI533956	Illumina	Illumina (Boatwright SAP)	22.364	26.13
+PI533957	Illumina	Illumina (Boatwright SAP)	32.233	46.73
+PI533958	Ultima 2025	Ultima 2025	3.728	5.86
+PI533959	Ultima 2025	Ultima 2025	13.044	19.81
+PI533960	Ultima 2025	Ultima 2025	8.751	13.01
+PI533962	Illumina	Illumina (Boatwright SAP)	23.625	27.38
+PI533964	Illumina	Illumina (Boatwright SAP)	23.348	29.24
+PI533965	Illumina	Illumina (Boatwright SAP)	28.145	41.52
+PI533966	Ultima 2025	Ultima 2025	13.257	20.8
+PI533967	Illumina	Illumina (Boatwright SAP)	23.359	27.09
+PI533968	Ultima 2025	Ultima 2025	4.659	7.02
+PI533969	Ultima 2025	Ultima 2025	11.905	17.17
+PI533970	Illumina	Illumina (Boatwright SAP)	27.349	32.19
+PI533971	Ultima 2025	Ultima 2025	5.614	8.5
+PI533972	Illumina	Illumina (Boatwright SAP)	23.594	26.57
+PI533973	Ultima 2025	Ultima 2025	12.238	18.29
+PI533974	Ultima 2025	Ultima 2025	39.991	70.73
+PI533975	Ultima 2025	Ultima 2025	15.064	23.9
+PI533976	Illumina	Illumina (Boatwright SAP)	22.849	25.97
+PI533977	Ultima 2025	Ultima 2025	6.888	10.63
+PI533978	Ultima 2025	Ultima 2025	4.548	7.08
+PI533979	Illumina	Illumina (Boatwright SAP)	28.716	41.05
+PI533980	Illumina	Illumina (Boatwright SAP)	26.029	30.0
+PI533981	Ultima 2025	Ultima 2025	14.315	23.0
+PI533982	Ultima 2025	Ultima 2025	21.06	33.13
+PI533983	Ultima 2025	Ultima 2025	7.757	11.71
+PI533984	Ultima 2025	Ultima 2025	14.194	22.53
+PI533985	Illumina	Illumina (Boatwright SAP)	23.157	26.82
+PI533986	Illumina	Illumina (Boatwright SAP)	21.582	24.96
+PI533987	Illumina	Illumina (Boatwright SAP)	20.178	23.09
+PI533988	Ultima 2025	Ultima 2025	2.762	4.05
+PI533989	Illumina	Illumina (Boatwright SAP)	27.105	31.86
+PI533990	Ultima 2025	Ultima 2025	2.888	4.47
+PI533991	Illumina	Illumina (Boatwright SAP)	21.524	24.22
+PI533992	Ultima 2025	Ultima 2025	4.766	7.32
+PI533993	Ultima 2025	Ultima 2025	25.502	42.11
+PI533994	Ultima 2025	Ultima 2025	19.43	31.51
+PI533995	Ultima 2025	Ultima 2025	6.651	10.53
+PI533996	Illumina	Illumina (Boatwright SAP)	25.859	30.18
+PI533997	Illumina	Illumina (Boatwright SAP)	21.567	25.3
+PI533999	Ultima 2025	Ultima 2025	50.721	98.56
+PI534001	Ultima 2025	Ultima 2025	8.291	13.73
+PI534002	Ultima 2025	Ultima 2025	4.931	7.45
+PI534004	Ultima 2025	Ultima 2025	6.693	10.86
+PI534005	Ultima 2025	Ultima 2025	16.49	27.07
+PI534006	Ultima 2025	Ultima 2025	3.901	5.96
+PI534007	Ultima 2025	Ultima 2025	14.368	23.45
+PI534008	Ultima 2025	Ultima 2025	8.169	12.74
+PI534009	Illumina	Illumina (Boatwright SAP)	27.91	33.21
+PI534010	Ultima 2025	Ultima 2025	2.947	4.47
+PI534011	Ultima 2025	Ultima 2025	3.786	5.77
+PI534013	Ultima 2025	Ultima 2025	4.288	6.54
+PI534014	Ultima 2025	Ultima 2025	4.565	7.07
+PI534015	Ultima 2025	Ultima 2025	10.35	16.09
+PI534016	Ultima 2025	Ultima 2025	5.067	7.72
+PI534017	Ultima 2025	Ultima 2025	3.475	5.42
+PI534019	Ultima 2025	Ultima 2025	11.857	17.72
+PI534020	Ultima 2025	Ultima 2025	8.599	13.97
+PI534021	Illumina	Illumina (Boatwright SAP)	30.073	36.59
+PI534022	Ultima 2025	Ultima 2025	3.699	5.63
+PI534023	Ultima 2025	Ultima 2025	10.438	17.55
+PI534025	Ultima 2025	Ultima 2025	10.642	16.22
+PI534026	Ultima 2025	Ultima 2025	4.317	6.64
+PI534027	Ultima 2025	Ultima 2025	11.518	17.4
+PI534028	Illumina	Illumina (Boatwright SAP)	32.753	41.32
+PI534030	Ultima 2025	Ultima 2025	9.873	15.23
+PI534031	Ultima 2025	Ultima 2025	3.536	5.25
+PI534032	Ultima 2025	Ultima 2025	7.608	11.28
+PI534033	Ultima 2025	Ultima 2025	8.376	12.52
+PI534034	Ultima 2025	Ultima 2025	10.61	16.01
+PI534035	Ultima 2025	Ultima 2025	9.536	15.7
+PI534036	Ultima 2025	Ultima 2025	5.538	8.84
+PI534037	Illumina	Illumina (Boatwright SAP)	31.897	39.12
+PI534038	Ultima 2025	Ultima 2025	12.575	20.09
+PI534040	Ultima 2025	Ultima 2025	15.135	25.31
+PI534041	Ultima 2025	Ultima 2025	41.233	76.21
+PI534042	Ultima 2025	Ultima 2025	4.071	10.21
+PI534043	Ultima 2025	Ultima 2025	8.862	13.37
+PI534044	Ultima 2025	Ultima 2025	5.932	8.91
+PI534045	Ultima 2025	Ultima 2025	14.326	21.9
+PI534046	Illumina	Illumina (Boatwright SAP)	26.596	41.05
+PI534047	Illumina	Illumina (Boatwright SAP)	27.541	35.95
+PI534049	Ultima 2025	Ultima 2025	14.511	21.72
+PI534050	Ultima 2025	Ultima 2025	11.498	18.78
+PI534051	Ultima 2025	Ultima 2025	23.884	39.54
+PI534052	Ultima 2025	Ultima 2025	10.525	16.07
+PI534053	Illumina	Illumina (Boatwright SAP)	31.281	38.08
+PI534054	Illumina	Illumina (Boatwright SAP)	29.597	45.95
+PI534055	Ultima 2025	Ultima 2025	19.057	32.82
+PI534057	Ultima 2025	Ultima 2025	6.186	9.94
+PI534058	Ultima 2025	Ultima 2025	15.765	23.37
+PI534059	Ultima 2025	Ultima 2025	7.173	11.02
+PI534060	Ultima 2025	Ultima 2025	3.03	4.34
+PI534061	Ultima 2025	Ultima 2025	4.843	7.61
+PI534062	Ultima 2025	Ultima 2025	4.248	6.74
+PI534063	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.997	13.874350073394131
+PI534065	Ultima 2025	Ultima 2025	11.473	19.66
+PI534066	Ultima 2025	Ultima 2025	15.873	27.01
+PI534067	Ultima 2025	Ultima 2025	10.724	17.04
+PI534069	Ultima 2025	Ultima 2025	13.814	23.51
+PI534070	Illumina	Illumina (Boatwright SAP)	26.562	38.02
+PI534072	Ultima 2025	Ultima 2025	11.977	19.31
+PI534073	Ultima 2025	Ultima 2025	17.035	27.44
+PI534074	Ultima 2025	Ultima 2025	2.757	4.22
+PI534075	Illumina	Illumina (Boatwright SAP)	22.046	26.44
+PI534076	Ultima 2025	Ultima 2025	2.661	4.11
+PI534077	Ultima 2025	Ultima 2025	10.476	17.69
+PI534078	Ultima 2025	Ultima 2025	18.175	31.16
+PI534079	Illumina	Illumina (Boatwright SAP)	20.284	23.93
+PI534080	Ultima 2025	Ultima 2025	14.375	24.9
+PI534081	Ultima 2025	Ultima 2025	3.066	4.82
+PI534082	Ultima 2025	Ultima 2025	15.743	26.47
+PI534083	Ultima 2025	Ultima 2025	4.287	6.9
+PI534084	Ultima 2025	Ultima 2025	7.204	10.69
+PI534085	Ultima 2025	Ultima 2025	9.361	14.91
+PI534086	Ultima 2025	Ultima 2025	3.836	5.78
+PI534089	Ultima 2025	Ultima 2025	7.281	10.82
+PI534090	Ultima 2025	Ultima 2025	14.464	24.6
+PI534091	Ultima 2025	Ultima 2025	13.868	20.55
+PI534092	Illumina	Illumina (Boatwright SAP)	24.295	28.09
+PI534094	Ultima 2025	Ultima 2025	5.111	7.65
+PI534096	Illumina	Illumina (Boatwright SAP)	24.313	37.09
+PI534097	Illumina	Illumina (Boatwright SAP)	28.899	45.13
+PI534099	Illumina	Illumina (Boatwright SAP)	28.192	32.95
+PI534100	Ultima 2025	Ultima 2025	18.921	29.05
+PI534101	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.394	10.006058381814109
+PI534102	Ultima 2025	Ultima 2025	12.155	18.66
+PI534103	Ultima 2025	Ultima 2025	6.217	9.07
+PI534105	Illumina	Illumina (Boatwright SAP)	28.871	42.78
+PI534106	Ultima 2025	Ultima 2025	4.881	7.41
+PI534107	Ultima 2025	Ultima 2025	4.263	6.21
+PI534108	Ultima 2025	Ultima 2025 (also had Illumina BAM)	5.92	9.171216234055612
+PI534109	Ultima 2025	Ultima 2025	18.687	28.64
+PI534110	Ultima 2025	Ultima 2025	2.357	3.48
+PI534111	Ultima 2025	Ultima 2025	10.499	16.64
+PI534112	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.667	10.24334062654423
+PI534113	Ultima 2025	Ultima 2025	15.988	24.98
+PI534114	Illumina	Illumina (Boatwright SAP)	31.297	38.45
+PI534115	Illumina	Illumina (Boatwright SAP)	30.481	35.6
+PI534116	Illumina	Illumina (Boatwright SAP)	21.308	24.89
+PI534117	Illumina	Illumina (Boatwright SAP)	29.076	42.5
+PI534118	Ultima 2025	Ultima 2025	18.63	33.97
+PI534119	Ultima 2025	Ultima 2025	7.676	12.48
+PI534120	Ultima 2025	Ultima 2025	12.668	22.39
+PI534122	Ultima 2025	Ultima 2025	3.468	5.47
+PI534123	Ultima 2025	Ultima 2025 (also had Illumina BAM)	5.854	9.76698737199252
+PI534124	Ultima 2025	Ultima 2025 (also had Illumina BAM)	16.627	28.81276890246875
+PI534126	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	9.484	16.454773672980696
+PI534127	Ultima 2025	Ultima 2025 (also had Illumina BAM)	11.154	18.974125194406174
+PI534128	Illumina	Illumina (Boatwright SAP)	20.508	24.26
+PI534131	Ultima 2025	Ultima 2025	7.614	11.96
+PI534132	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.929	14.484013164175003
+PI534133	Illumina	Illumina (Boatwright SAP)	20.253	24.14
+PI534134	Ultima 2025	Ultima 2025	10.449	16.86
+PI534135	Illumina	Illumina (Boatwright SAP)	28.48	41.51
+PI534136	Ultima 2025	Ultima 2025	17.054	28.35
+PI534137	Illumina	Illumina (Boatwright SAP)	17.76	20.79
+PI534138	Illumina	Illumina (Boatwright SAP)	26.651	37.91
+PI534139	Illumina	Illumina (Boatwright SAP)	31.308	45.11
+PI534140	Ultima 2025	Ultima 2025	8.235	12.34
+PI534141	Ultima 2025	Ultima 2025	12.398	19.26
+PI534142	Ultima 2025	Ultima 2025	13.185	19.6
+PI534144	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.196	11.54661099866828
+PI534145	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.737	14.846737481056758
+PI534146	Ultima 2025	Ultima 2025	6.828	9.67
+PI534147	Ultima 2025	Ultima 2025	4.357	6.7
+PI534148	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.101	17.445038648244495
+PI534149	Ultima 2025	Ultima 2025	7.021	11.63
+PI534150	Ultima 2025	Ultima 2025	6.606	9.99
+PI534151	Ultima 2025	Ultima 2025	20.244	33.7
+PI534152	Ultima 2025	Ultima 2025	2.309	3.8
+PI534153	Ultima 2025	Ultima 2025	17.704	27.98
+PI534154	Ultima 2025	Ultima 2025	24.261	38.32
+PI534155	Illumina	Illumina (Boatwright SAP)	26.086	31.08
+PI534156	Ultima 2025	Ultima 2025	11.45	18.52
+PI534157	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.125	12.131464900152787
+PI534158	Ultima 2025	Ultima 2025	14.951	23.81
+PI534159	Ultima 2025	Ultima 2025	6.602	10.88
+PI534160	Ultima 2025	Ultima 2025	11.628	16.8
+PI534162	Ultima 2025	Ultima 2025	13.437	22.23
+PI534163	Illumina	Illumina (Boatwright SAP)	28.231	33.57
+PI534164	Ultima 2025	Ultima 2025	11.31	16.8
+PI534165	Ultima 2025	Ultima 2025	7.382	11.34
+PI534167	Illumina	Illumina (Boatwright SAP)	21.21	24.98
+PI540816	Illumina	Illumina (Boatwright SAP)	25.083	39.57
+PI542406	Illumina	Illumina (Boatwright SAP)	21.687	25.55
+PI542718	Illumina	Illumina (Boatwright SAP)	21.381	28.37
+PI543243	Illumina	Illumina (ExPVP)	36.644	56.02
+PI544069	Illumina	Illumina (ExPVP)	37.173	56.49
+PI548797	Illumina	Illumina (Boatwright SAP)	27.578	33.26
+PI552856	Illumina	Illumina (Boatwright SAP)	23.149	31.49
+PI552861	Illumina	Illumina (Boatwright SAP)	40.938	64.94
+PI554647	Illumina	Illumina (ExPVP)	35.158	53.61
+PI554649	Illumina	Illumina (ExPVP)	35.883	53.68
+PI554650	Illumina	Illumina (ExPVP)	40.239	70.78
+PI554652	Illumina	Illumina (ExPVP)	37.037	56.29
+PI554654	Illumina	Illumina (ExPVP)	21.667	29.42
+PI555457	Illumina	Illumina (ExPVP)	36.536	55.6
+PI561071	Illumina	Illumina (Boatwright SAP)	23.63	26.83
+PI561072	Illumina	Illumina (Boatwright SAP)	23.34	28.35
+PI561073	Illumina	Illumina (Boatwright SAP)	25.28	36.04
+PI561926	Illumina	Illumina (ExPVP)	39.73	61.14
+PI562621	Illumina	Illumina (ExPVP)	37.037	56.31
+PI562622	Illumina	Illumina (ExPVP)	36.168	56.91
+PI562623	Illumina	Illumina (ExPVP)	26.358	42.4
+PI562624	Illumina	Illumina (ExPVP)	35.834	55.74
+PI562625	Illumina	Illumina (ExPVP)	33.454	46.76
+PI562730	Illumina	Illumina (Boatwright SAP)	21.187	25.43
+PI564085	Illumina	Illumina (ExPVP)	36.08	56.17
+PI564163	Illumina	Illumina (Boatwright SAP)	26.761	30.91
+PI564164	Illumina	Illumina (Boatwright SAP)	19.654	22.32
+PI564165	Illumina	Illumina (Boatwright SAP)	22.888	26.02
+PI565121	Illumina	Illumina (Boatwright SAP)	23.457	25.7
+PI566819	Illumina	Illumina (Boatwright SAP)	22.776	27.94
+PI574398	Illumina	Illumina (ExPVP)	34.917	55.97
+PI574406	Illumina	Illumina (ExPVP)	20.399	29.34
+PI574407	Illumina	Illumina (ExPVP)	32.543	49.3
+PI576130	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.521	11.68872317725605
+PI576328	Ultima 2025	Ultima 2025	41.71	80.6
+PI576329	Ultima 2025	Ultima 2025	15.216	22.4
+PI576332	Illumina	Illumina (Boatwright SAP)	27.881	41.24
+PI576333	Illumina	Illumina (Boatwright SAP)	26.717	39.32
+PI576334	Ultima 2025	Ultima 2025	16.29	25.28
+PI576335	Ultima 2026	Ultima 2026 batch	11.427	16.57
+PI576338	Ultima 2025	Ultima 2025	6.174	9.21
+PI576339	Illumina	Illumina (Boatwright SAP)	29.062	40.93
+PI576340	Illumina	Illumina (Boatwright SAP)	25.734	35.8
+PI576341	Ultima 2025	Ultima 2025	9.215	13.21
+PI576342	Ultima 2025	Ultima 2025	13.19	22.66
+PI576343	Ultima 2025	Ultima 2025	6.442	9.89
+PI576345	Illumina	Illumina (Boatwright SAP)	27.018	35.05
+PI576346	Ultima 2025	Ultima 2025	10.252	14.89
+PI576348	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.239	16.3357143368883
+PI576349	Illumina	Illumina (Boatwright SAP)	21.072	25.67
+PI576351	Ultima 2025	Ultima 2025	23.512	39.11
+PI576352	Illumina	Illumina (Boatwright SAP)	26.707	36.53
+PI576354	Ultima 2025	Ultima 2025	9.793	14.5
+PI576355	Ultima 2025	Ultima 2025	3.429	4.92
+PI576357	Ultima 2025	Ultima 2025	10.201	16.9
+PI576358	Ultima 2025	Ultima 2025	11.835	18.85
+PI576359	Illumina	Illumina (Boatwright SAP)	35.02	54.88
+PI576360	Ultima 2025	Ultima 2025	11.618	18.51
+PI576361	Ultima 2025	Ultima 2025	9.657	16.48
+PI576362	Ultima 2025	Ultima 2025	2.864	4.53
+PI576363	Ultima 2025	Ultima 2025	6.581	9.88
+PI576364	Illumina	Illumina (Boatwright SAP)	30.258	42.78
+PI576368	Ultima 2025	Ultima 2025	9.478	15.33
+PI576369	Ultima 2025	Ultima 2025	46.89	87.08
+PI576370	Ultima 2025	Ultima 2025	32.046	55.94
+PI576371	Ultima 2025	Ultima 2025	5.627	8.42
+PI576372	Ultima 2025	Ultima 2025	11.445	17.88
+PI576373	Illumina	Illumina (Boatwright SAP)	34.86	54.98
+PI576374	Ultima 2025	Ultima 2025	10.62	16.18
+PI576375	Illumina	Illumina (Boatwright SAP)	20.048	23.44
+PI576376	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.561	18.28486207928024
+PI576377	Ultima 2025	Ultima 2025	14.261	21.33
+PI576378	Ultima 2025	Ultima 2025	11.761	18.09
+PI576379	Ultima 2025	Ultima 2025	5.147	8.14
+PI576380	Illumina	Illumina (Boatwright SAP)	24.819	28.17
+PI576381	Illumina	Illumina (Boatwright SAP)	31.121	39.34
+PI576382	Ultima 2025	Ultima 2025	5.343	8.21
+PI576383	Ultima 2025	Ultima 2025	22.607	35.68
+PI576386	Illumina	Illumina (Boatwright SAP)	25.438	30.08
+PI576387	Illumina	Illumina (Boatwright SAP)	23.602	27.15
+PI576389	Ultima 2025	Ultima 2025	12.816	21.3
+PI576390	Illumina	Illumina (Boatwright SAP)	21.332	24.92
+PI576392	Ultima 2025	Ultima 2025	13.179	20.77
+PI576393	Ultima 2025	Ultima 2025 (also had Illumina BAM)	16.143	26.874504978102948
+PI576395	Ultima 2025	Ultima 2025	11.559	17.78
+PI576396	Illumina	Illumina (Boatwright SAP)	30.558	36.35
+PI576397	Ultima 2025	Ultima 2025	55.967	110.2
+PI576398	Ultima 2025	Ultima 2025	2.345	3.67
+PI576399	Illumina	Illumina (Boatwright SAP)	23.211	28.4
+PI576400	Ultima 2025	Ultima 2025	5.015	7.01
+PI576401	Illumina	Illumina (Boatwright SAP)	22.739	30.42
+PI576402	Ultima 2025	Ultima 2025	8.132	13.38
+PI576403	Ultima 2025	Ultima 2025	30.941	53.86
+PI576405	Ultima 2025	Ultima 2025	12.165	18.05
+PI576406	Ultima 2025	Ultima 2025	16.45	26.3
+PI576407	Ultima 2025	Ultima 2025	4.713	7.43
+PI576408	Ultima 2025	Ultima 2025	3.629	5.47
+PI576409	Ultima 2025	Ultima 2025	13.305	21.03
+PI576410	Ultima 2025	Ultima 2025	3.268	4.9
+PI576411	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	33.942	61.06618163409798
+PI576412	Ultima 2025	Ultima 2025	4.188	6.24
+PI576413	Ultima 2025	Ultima 2025	11.399	16.9
+PI576414	Ultima 2025	Ultima 2025	5.062	7.85
+PI576415	Ultima 2025	Ultima 2025	14.414	21.07
+PI576416	Ultima 2025	Ultima 2025	12.198	18.99
+PI576417	Ultima 2025	Ultima 2025	13.397	20.38
+PI576418	Illumina	Illumina (Boatwright SAP)	27.295	41.21
+PI576419	Ultima 2025	Ultima 2025	11.458	17.07
+PI576421	Ultima 2025	Ultima 2025	11.336	17.65
+PI576422	Illumina	Illumina (Boatwright SAP)	34.327	51.52
+PI576423	Ultima 2025	Ultima 2025	9.561	16.9
+PI576424	Ultima 2025	Ultima 2025	9.116	14.29
+PI576425	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.204	15.221980933832956
+PI576426	Illumina	Illumina (Boatwright SAP)	28.377	33.77
+PI576427	Ultima 2025	Ultima 2025	13.921	22.37
+PI576428	Illumina	Illumina (Boatwright SAP)	26.023	30.18
+PI576429	Ultima 2025	Ultima 2025	10.85	16.18
+PI576431	Ultima 2025	Ultima 2025	10.561	18.79
+PI576432	Ultima 2025	Ultima 2025	5.332	7.78
+PI576433	Ultima 2025	Ultima 2025	9.848	14.03
+PI576434	Illumina	Illumina (Boatwright SAP)	26.368	31.43
+PI576435	Illumina	Illumina (Boatwright SAP)	22.541	26.13
+PI576436	Ultima 2025	Ultima 2025	3.348	4.82
+PI576437	Illumina	Illumina (Boatwright SAP)	25.402	29.51
+PI585295	Illumina	Illumina (Boatwright SAP)	27.289	32.23
+PI594354	Illumina	Illumina (ExPVP)	37.574	60.94
+PI594355	Illumina	Illumina (ExPVP)	38.166	58.84
+PI595221	Illumina	Illumina (ExPVP)	37.551	57.25
+PI595699	Illumina	Illumina (Boatwright SAP)	18.561	24.0
+PI595700	Ultima 2025	Ultima 2025	13.244	21.27
+PI595701	Ultima 2025	Ultima 2025	11.232	18.12
+PI595702	Illumina	Illumina (Boatwright SAP)	27.776	37.69
+PI595703	Ultima 2025	Ultima 2025	10.096	16.06
+PI595704	Ultima 2025	Ultima 2025	36.493	67.43
+PI595705	Ultima 2025	Ultima 2025	6.526	10.18
+PI595706	Ultima 2025	Ultima 2025	4.488	6.82
+PI595708	Ultima 2025	Ultima 2025	15.25	23.98
+PI595709	Ultima 2025	Ultima 2025	16.491	25.47
+PI595710	Ultima 2025	Ultima 2025	7.466	11.19
+PI595711	Ultima 2025	Ultima 2025	9.501	13.75
+PI595712	Ultima 2025	Ultima 2025	14.65	22.3
+PI595713	Ultima 2025	Ultima 2025	12.082	20.0
+PI595714	Illumina	Illumina (Boatwright SAP)	20.909	23.65
+PI595715	Ultima 2025	Ultima 2025	8.208	12.53
+PI595716	Ultima 2025	Ultima 2025	8.544	13.14
+PI595717	Ultima 2025	Ultima 2025	8.143	12.25
+PI595718	Illumina	Illumina (Boatwright SAP)	23.213	27.12
+PI595719	Ultima 2025	Ultima 2025	10.342	14.81
+PI595720	Illumina	Illumina (Boatwright SAP)	21.464	24.89
+PI595721	Ultima 2025	Ultima 2025	11.421	16.99
+PI595722	Ultima 2025	Ultima 2025	9.599	14.52
+PI595723	Ultima 2025	Ultima 2025	9.47	15.85
+PI595724	Ultima 2025	Ultima 2025	10.493	15.52
+PI595725	Ultima 2025	Ultima 2025	4.999	7.13
+PI595726	Ultima 2025	Ultima 2025	8.438	14.2
+PI595727	Ultima 2025	Ultima 2025	8.398	12.39
+PI595728	Ultima 2025	Ultima 2025	9.305	14.94
+PI595730	Ultima 2025	Ultima 2025	7.299	11.62
+PI595731	Ultima 2025	Ultima 2025	12.844	20.98
+PI595732	Ultima 2025	Ultima 2025	4.97	7.02
+PI595733	Ultima 2025	Ultima 2025	11.212	15.76
+PI595734	Ultima 2025	Ultima 2025	16.083	24.98
+PI595735	Ultima 2025	Ultima 2025	15.468	23.12
+PI595736	Ultima 2025	Ultima 2025	22.17	35.3
+PI595737	Ultima 2025	Ultima 2025	17.746	25.08
+PI595738	Ultima 2025	Ultima 2025	5.943	8.5
+PI595739	Illumina	Illumina (Boatwright SAP)	23.954	27.47
+PI595740	Ultima 2025	Ultima 2025 (also had Illumina BAM)	4.543	7.087364191101381
+PI595741	Illumina	Illumina (Boatwright SAP)	21.827	27.81
+PI595742	Ultima 2025	Ultima 2025	4.203	6.86
+PI595743	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.018	13.971622062424672
+PI595744	Illumina	Illumina (Boatwright SAP)	20.655	22.52
+PI595745	Illumina	Illumina (Boatwright SAP)	25.787	37.29
+PI595746	Ultima 2025	Ultima 2025	3.889	5.77
+PI595747	Ultima 2025	Ultima 2025	17.475	29.79
+PI595748	Ultima 2025	Ultima 2025	12.143	18.2
+PI596332	Illumina	Illumina (ExPVP)	37.354	56.19
+PI596567	Illumina	Illumina (ExPVP)	26.217	44.75
+PI597943	Ultima 2025	Ultima 2025	19.836	32.49
+PI597944	Ultima 2025	Ultima 2025	10.365	15.78
+PI597945	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.314	12.949984778980498
+PI597946	Illumina	Illumina (Boatwright SAP)	28.161	34.21
+PI597947	Ultima 2025	Ultima 2025	4.824	6.89
+PI597949	Illumina	Illumina (Boatwright SAP)	23.98	27.38
+PI597950	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.492	11.940817376132026
+PI597951	Illumina	Illumina (Boatwright SAP)	31.012	44.97
+PI597952	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.074	12.625854278555837
+PI597953	Ultima 2025	Ultima 2025	11.557	19.27
+PI597955	Ultima 2025	Ultima 2025	6.334	9.67
+PI597956	Ultima 2025	Ultima 2025	5.624	8.82
+PI597958	Illumina	Illumina (Boatwright SAP)	34.048	50.33
+PI597959	Ultima 2025	Ultima 2025	12.378	18.05
+PI597960	Illumina	Illumina (Boatwright SAP)	25.841	40.13
+PI597961	Illumina	Illumina (Boatwright SAP)	20.922	29.94
+PI597962	Ultima 2025	Ultima 2025	6.566	9.82
+PI597963	Ultima 2025	Ultima 2025	3.747	5.8
+PI597964	Illumina	Illumina (Boatwright SAP)	24.942	28.77
+PI597965	Illumina	Illumina (Boatwright SAP)	24.672	28.58
+PI597966	Illumina	Illumina (Boatwright SAP)	27.666	32.32
+PI597967	Illumina	Illumina (Boatwright SAP)	30.805	44.77
+PI597968	Illumina	Illumina (Boatwright SAP)	23.538	27.29
+PI597970	Ultima 2025	Ultima 2025	3.392	5.14
+PI597971	Illumina	Illumina (Boatwright SAP)	24.53	28.26
+PI597972	Illumina	Illumina (Boatwright SAP)	27.993	33.39
+PI597973	Illumina	Illumina (Boatwright SAP)	24.26	27.94
+PI597974	Ultima 2025	Ultima 2025	14.767	22.92
+PI597975	Ultima 2025	Ultima 2025	3.88	5.78
+PI597976	Illumina	Illumina (Boatwright SAP)	27.161	31.77
+PI597977	Ultima 2025	Ultima 2025	6.798	10.27
+PI597978	Ultima 2025	Ultima 2025	7.198	11.06
+PI597979	Ultima 2025	Ultima 2025	15.157	22.56
+PI597980	Illumina	Illumina (Boatwright SAP)	25.282	28.99
+PI597981	Ultima 2025	Ultima 2025	5.659	8.42
+PI597982	Illumina	Illumina (Boatwright SAP)	22.943	26.5
+PI598069	Illumina	Illumina (Boatwright SAP)	23.583	28.09
+PI598070	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.475	14.880542534820492
+PI601264	Illumina	Illumina (ExPVP)	35.148	54.32
+PI601415	Illumina	Illumina (ExPVP)	34.884	52.97
+PI601553	Illumina	Illumina (ExPVP)	17.196	22.86
+PI601554	Illumina	Illumina (ExPVP)	27.319	42.96
+PI601555	Illumina	Illumina (ExPVP)	19.249	25.01
+PI601556	Illumina	Illumina (ExPVP)	26.412	46.49
+PI601557	Illumina	Illumina (ExPVP)	34.423	50.45
+PI601716	Illumina	Illumina (ExPVP)	12.641	33.63
+PI601717	Illumina	Illumina (ExPVP)	19.029	24.88
+PI601718	Illumina	Illumina (ExPVP)	15.779	21.24
+PI601719	Illumina	Illumina (ExPVP)	38.002	60.06
+PI601720	Illumina	Illumina (ExPVP)	21.801	30.39
+PI601721	Illumina	Illumina (ExPVP)	24.289	33.67
+PI601743	Illumina	Illumina (ExPVP)	22.674	32.37
+PI601744	Illumina	Illumina (ExPVP)	15.597	25.61
+PI601756	Illumina	Illumina (ExPVP)	25.817	42.85
+PI601816	Illumina	Illumina (Boatwright SAP)	22.677	25.56
+PI602599	Illumina	Illumina (ExPVP)	36.134	55.27
+PI602600	Illumina	Illumina (ExPVP)	19.57	27.48
+PI607931	Illumina	Illumina (Boatwright SAP)	29.806	42.01
+PI609456	Illumina	Illumina (Boatwright SAP)	21.264	27.41
+PI613536	Illumina	Illumina (Boatwright SAP)	26.197	29.93
+PI629034	Illumina	Illumina (Boatwright SAP)	26.028	29.64
+PI629040	Illumina	Illumina (Boatwright SAP)	21.558	24.67
+PI629059	Illumina	Illumina (Boatwright SAP)	22.73	27.92
+PI641824	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.707	15.293290001919432
+PI641836	Illumina	Illumina (Boatwright SAP)	25.355	29.16
+PI641849	Illumina	Illumina (Boatwright SAP)	24.786	28.8
+PI641874	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.621	13.79699653600986
+PI642791	Illumina	Illumina (Boatwright SAP)	26.971	39.29
+PI642992	Illumina	Illumina (Boatwright SAP)	27.949	33.15
+PI642998	Illumina	Illumina (Boatwright SAP)	21.703	26.32
+PI651492	Illumina	Illumina (Boatwright SAP)	18.363	21.5
+PI651496	Illumina	Illumina (Boatwright SAP)	21.657	24.87
+PI653616	Illumina	Illumina (Boatwright SAP)	19.637	24.91
+PI653617	Ultima 2025	Ultima 2025 (also had Illumina BAM)	15.57	26.436857812196507
+PI655970	Illumina	Illumina (Boatwright SAP)	20.944	22.96
+PI655971	Illumina	Illumina (Boatwright SAP)	22.666	27.05
+PI655972	Illumina	Illumina (Boatwright SAP)	23.549	26.15
+PI655973	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.834	17.319483381557227
+PI655974	Illumina	Illumina (Boatwright SAP)	24.57	27.44
+PI655975	Illumina	Illumina (Boatwright SAP)	32.82	50.16
+PI655976	Illumina	Illumina (Boatwright SAP)	26.359	30.09
+PI655977	Illumina	Illumina (Boatwright SAP)	25.012	28.82
+PI655978	Illumina	Illumina (Boatwright SAP)	23.8	30.33
+PI655979	Illumina	Illumina (Boatwright SAP)	27.682	32.06
+PI655980	Illumina	Illumina (Boatwright SAP)	25.545	30.67
+PI655982	Illumina	Illumina (Boatwright SAP)	19.904	22.58
+PI655983	Illumina	Illumina (Boatwright SAP)	23.876	26.91
+PI655984	Illumina	Illumina (Boatwright SAP)	20.075	23.25
+PI655985	Illumina	Illumina (Boatwright SAP)	24.567	27.91
+PI655986	Illumina	Illumina (Boatwright SAP)	22.891	27.71
+PI655987	Illumina	Illumina (Boatwright SAP)	26.727	37.82
+PI655988	Illumina	Illumina (Boatwright SAP)	39.662	56.6
+PI655989	Illumina	Illumina (Boatwright SAP)	23.271	26.11
+PI655990	Illumina	Illumina (Boatwright SAP)	21.528	25.17
+PI655991	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.75	11.710659502878777
+PI655992	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.208	9.177540048225852
+PI655993	Illumina	Illumina (Boatwright SAP)	26.973	30.83
+PI655995	Illumina	Illumina (Boatwright SAP)	22.176	30.43
+PI655996	Illumina	Illumina (Boatwright SAP)	20.874	25.45
+PI655997	Illumina	Illumina (Boatwright SAP)	22.724	26.19
+PI655998	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.144	13.674078964955225
+PI655999	Illumina	Illumina (Boatwright SAP)	23.437	28.95
+PI656000	Illumina	Illumina (Boatwright SAP)	28.64	31.42
+PI656001	Illumina	Illumina (Boatwright SAP)	29.853	35.13
+PI656002	Illumina	Illumina (Boatwright SAP)	23.856	35.23
+PI656003	Illumina	Illumina (Boatwright SAP)	26.813	41.07
+PI656004	Illumina	Illumina (Boatwright SAP)	28.783	34.41
+PI656005	Illumina	Illumina (Boatwright SAP)	27.359	40.85
+PI656006	Illumina	Illumina (Boatwright SAP)	20.239	23.54
+PI656007	Illumina	Illumina (Boatwright SAP)	20.195	23.11
+PI656008	Illumina	Illumina (Boatwright SAP)	20.555	23.23
+PI656010	Illumina	Illumina (Boatwright SAP)	20.622	23.57
+PI656011	Illumina	Illumina (Boatwright SAP)	21.625	25.28
+PI656012	Illumina	Illumina (Boatwright SAP)	23.178	34.3
+PI656015	Illumina	Illumina (Boatwright SAP)	22.269	28.33
+PI656016	Illumina	Illumina (Boatwright SAP)	24.299	33.39
+PI656017	Illumina	Illumina (Boatwright SAP)	28.49	42.69
+PI656018	Illumina	Illumina (Boatwright SAP)	30.941	44.96
+PI656019	Illumina	Illumina (Boatwright SAP)	31.071	37.4
+PI656020	Illumina	Illumina (Boatwright SAP)	25.682	34.57
+PI656021	Illumina	Illumina (Boatwright SAP)	22.775	26.95
+PI656022	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.3	15.548011097739629
+PI656023	Illumina	Illumina (Boatwright SAP)	24.151	29.88
+PI656024	Illumina	Illumina (Boatwright SAP)	25.171	28.44
+PI656025	Illumina	Illumina (Boatwright SAP)	28.091	33.69
+PI656026	Ultima 2025	Ultima 2025 (also had Illumina BAM)	15.103	23.05754413095871
+PI656027	Illumina	Illumina (Boatwright SAP)	27.329	32.19
+PI656028	Illumina	Illumina (Boatwright SAP)	19.241	21.82
+PI656029	Illumina	Illumina (Boatwright SAP)	20.296	23.27
+PI656031	Illumina	Illumina (Boatwright SAP)	20.085	22.49
+PI656033	Illumina	Illumina (Boatwright SAP)	27.575	40.47
+PI656034	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.717	16.124285607970005
+PI656035	Illumina	Illumina (Boatwright SAP)	21.887	28.6
+PI656036	Illumina	Illumina (Boatwright SAP)	21.683	27.45
+PI656037	Illumina	Illumina (Boatwright SAP)	27.32	31.47
+PI656038	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.775	14.992576133661396
+PI656039	Ultima 2025	Ultima 2025 (also had Illumina BAM)	12.08	19.463888853086328
+PI656040	Illumina	Illumina (Boatwright SAP)	24.355	30.18
+PI656041	Illumina	Illumina (Boatwright SAP)	28.51	41.28
+PI656042	Illumina	Illumina (Boatwright SAP)	27.331	31.92
+PI656043	Illumina	Illumina (Boatwright SAP)	31.39	47.25
+PI656044	Illumina	Illumina (Boatwright SAP)	22.933	27.56
+PI656046	Illumina	Illumina (Boatwright SAP)	27.086	32.15
+PI656047	Illumina	Illumina (Boatwright SAP)	21.727	25.96
+PI656048	Illumina	Illumina (Boatwright SAP)	28.235	31.46
+PI656049	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.809	10.155241941350637
+PI656050	Illumina	Illumina (Boatwright SAP)	20.705	24.42
+PI656051	Illumina	Illumina (Boatwright SAP)	24.273	29.09
+PI656052	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.127	12.9231970363242
+PI656053	Illumina	Illumina (Boatwright SAP)	24.896	28.34
+PI656054	Illumina	Illumina (Boatwright SAP)	25.202	29.18
+PI656055	Illumina	Illumina (Boatwright SAP)	25.736	29.44
+PI656056	Illumina	Illumina (Boatwright SAP)	22.67	27.0
+PI656057	Ultima 2025	Ultima 2025 (also had Illumina BAM)	4.022	6.331356654041834
+PI656058	Illumina	Illumina (Boatwright SAP)	25.075	27.95
+PI656059	Illumina	Illumina (Boatwright SAP)	26.453	29.64
+PI656060	Illumina	Illumina (Boatwright SAP)	24.686	27.59
+PI656061	Illumina	Illumina (Boatwright SAP)	28.615	33.7
+PI656062	Illumina	Illumina (Boatwright SAP)	26.682	32.19
+PI656064	Illumina	Illumina (Boatwright SAP)	36.051	55.82
+PI656065	Illumina	Illumina (Boatwright SAP)	22.867	30.15
+PI656066	Illumina	Illumina (Boatwright SAP)	21.54	25.43
+PI656067	Illumina	Illumina (Boatwright SAP)	20.243	24.4
+PI656068	Illumina	Illumina (Boatwright SAP)	22.352	25.38
+PI656069	Illumina	Illumina (Boatwright SAP)	22.557	25.54
+PI656070	Illumina	Illumina (Boatwright SAP)	22.12	24.98
+PI656071	Illumina	Illumina (Boatwright SAP)	32.51	48.13
+PI656072	Illumina	Illumina (Boatwright SAP)	33.507	50.03
+PI656073	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.966	13.79696127427776
+PI656074	Illumina	Illumina (Boatwright SAP)	25.923	30.28
+PI656075	Illumina	Illumina (Boatwright SAP)	26.782	30.69
+PI656076	Illumina	Illumina (Boatwright SAP)	24.316	27.97
+PI656077	Ultima 2025	Ultima 2025 (also had Illumina BAM)	7.038	11.15531119362164
+PI656078	Illumina	Illumina (Boatwright SAP)	25.572	32.73
+PI656079	Illumina	Illumina (Boatwright SAP)	23.198	26.39
+PI656082	Ultima 2025	Ultima 2025 (also had Illumina BAM)	10.654	17.965601873452247
+PI656083	Ultima 2025	Ultima 2025 (also had Illumina BAM)	6.977	10.805326831504855
+PI656085	Ultima 2025	Ultima 2025 (also had Illumina BAM)	15.628	24.891100308094188
+PI656086	Illumina	Illumina (Boatwright SAP)	24.839	28.8
+PI656087	Illumina	Illumina (Boatwright SAP)	24.042	27.72
+PI656088	Illumina	Illumina (Boatwright SAP)	24.22	29.2
+PI656091	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.73	16.34210244728835
+PI656092	Illumina	Illumina (Boatwright SAP)	31.778	48.95
+PI656093	Ultima 2025	Ultima 2025 (also had Illumina BAM)	8.149	12.96240068835938
+PI656094	Ultima 2025	Ultima 2025 (also had Illumina BAM)	14.492	23.63286568958004
+PI656095	Illumina	Illumina (Boatwright SAP)	24.37	28.51
+PI656096	Illumina	Illumina (Boatwright SAP)	24.964	29.03
+PI656097	Illumina	Illumina (Boatwright SAP)	33.605	51.87
+PI656098	Illumina	Illumina (Boatwright SAP)	21.054	23.97
+PI656099	Illumina	Illumina (Boatwright SAP)	23.855	29.13
+PI656100	Illumina	Illumina (Boatwright SAP)	23.199	27.77
+PI656101	Illumina	Illumina (Boatwright SAP)	31.736	48.57
+PI656102	Illumina	Illumina (Boatwright SAP)	24.93	36.08
+PI656103	Illumina	Illumina (Boatwright SAP)	26.672	30.82
+PI656104	Ultima 2025	Ultima 2025 (also had Illumina BAM)	14.033	23.76221997068889
+PI656105	Illumina	Illumina (Boatwright SAP)	25.522	29.33
+PI656106	Illumina	Illumina (Boatwright SAP)	26.081	30.34
+PI656107	Ultima 2025	Ultima 2025 (also had Illumina BAM)	9.168	14.879077528965151
+PI656108	Illumina	Illumina (Boatwright SAP)	29.24	45.73
+PI656109	Illumina	Illumina (Boatwright SAP)	25.978	38.53
+PI656111	Illumina	Illumina (Boatwright SAP)	32.459	51.77
+PI656112	Illumina	Illumina (Boatwright SAP)	27.25	31.51
+PI656118	Illumina	Illumina (Boatwright SAP)	28.007	32.45
+PI656120	Illumina	Illumina (Boatwright SAP)	28.772	34.5
+PI656121	Illumina	Illumina (Boatwright SAP)	24.151	27.93
+PI659691	Ultima 2025	Ultima 2025 (also had Illumina BAM)	11.261	18.40820156873188
+PI659694	Illumina	Illumina (Boatwright SAP)	35.576	47.84
+PI659695	Illumina	Illumina (Boatwright SAP)	26.458	32.12
+PI659696	Illumina	Illumina (Boatwright SAP)	27.399	32.76
+PI659753	Illumina	Illumina (Boatwright SAP)	20.833	24.38
+SC0003	Ultima 2025	Ultima 2025	14.161	21.06
+SC0027	Ultima 2025	Ultima 2025	3.715	5.7
+SC0041	Ultima 2025	Ultima 2025	5.406	7.94
+SC0092	Ultima 2025	Ultima 2025	14.747	24.54
+SC0138	Ultima 2025	Ultima 2025	3.846	6.48
+SC0150	Ultima 2025	Ultima 2025	10.968	17.95
+SC0156	Ultima 2025	Ultima 2025	11.743	18.52
+SC0157	Ultima 2025	Ultima 2025	8.294	13.21
+SC0159	Ultima 2025	Ultima 2025	4.724	7.35
+SC0178	Ultima 2025	Ultima 2025	3.986	6.2
+SC0179	Ultima 2025	Ultima 2025	8.789	13.57
+SC0191	Ultima 2025	Ultima 2025	3.537	5.61
+SC0201	Ultima 2025	Ultima 2025	7.698	11.85
+SC0236	Ultima 2025	Ultima 2025	4.594	6.83
+SC0247	Ultima 2025	Ultima 2025	14.128	21.84
+SC0263	Ultima 2025	Ultima 2025	4.67	6.86
+SC0266	Ultima 2025	Ultima 2025	7.094	11.19
+SC0276	Ultima 2025	Ultima 2025	7.362	11.53
+SC0287	Ultima 2025	Ultima 2025	8.978	13.47
+SC0297	Ultima 2025	Ultima 2025	18.286	30.59
+SC0314	Ultima 2025	Ultima 2025	7.254	10.97
+SC0343	Ultima 2025	Ultima 2025	5.776	9.09
+SC0371	Ultima 2025	Ultima 2025	3.49	5.37
+SC0400	Ultima 2025	Ultima 2025	5.391	7.93
+SC0409	Ultima 2025	Ultima 2025	8.708	14.14
+SC0436	Ultima 2025	Ultima 2025	12.713	20.99
+SC0445	Ultima 2025	Ultima 2025	4.53	6.77
+SC0448	Ultima 2025	Ultima 2025	8.417	12.29
+SC0456	Ultima 2025	Ultima 2025	20.604	34.37
+SC0458	Ultima 2025	Ultima 2025	3.431	5.23
+SC0470	Ultima 2025	Ultima 2025	6.79	10.42
+SC0479	Ultima 2025	Ultima 2025	4.713	7.18
+SC0505	Ultima 2025	Ultima 2025	9.786	15.0
+SC0517	Ultima 2025	Ultima 2025	10.869	16.2
+SC0521	Ultima 2025	Ultima 2025	14.347	21.84
+SC0540	Ultima 2025	Ultima 2025	12.192	18.13
+SC0542	Ultima 2025	Ultima 2025	5.944	8.45
+SC0550	Ultima 2025	Ultima 2025	9.449	16.22
+SC0551	Ultima 2025	Ultima 2025	13.786	22.92
+SC0556	Ultima 2025	Ultima 2025	13.362	20.99
+SC0581	Ultima 2025	Ultima 2025	3.17	4.78
+SC0582	Ultima 2025	Ultima 2025	7.377	11.29
+SC0602	Ultima 2025	Ultima 2025	5.192	8.0
+SC0616	Ultima 2025	Ultima 2025	13.927	22.11
+SC0618	Ultima 2025	Ultima 2025	15.302	25.52
+SC0631	Ultima 2025	Ultima 2025	10.927	16.77
+SC0636	Ultima 2025	Ultima 2025	11.486	16.53
+SC0685	Ultima 2025	Ultima 2025	6.657	9.82
+SC0713	Ultima 2025	Ultima 2025	12.046	19.08
+SC0741	Ultima 2025	Ultima 2025	10.085	15.78
+SC0747	Ultima 2025	Ultima 2025	3.14	4.9
+SC0753	Ultima 2025	Ultima 2025	3.262	4.69
+SC0777	Ultima 2025	Ultima 2025	76.026	162.28
+SC0814	Ultima 2025	Ultima 2025	17.615	29.02
+SC0823	Ultima 2025	Ultima 2025	11.305	19.21
+SC0834	Ultima 2025	Ultima 2025	7.14	11.43
+SC0837	Ultima 2025	Ultima 2025	5.857	8.94
+SC0847	Ultima 2025	Ultima 2025	6.873	11.18
+SC0848	Ultima 2025	Ultima 2025	12.859	22.09
+SC0854	Ultima 2025	Ultima 2025	13.924	23.36
+SC0858	Ultima 2025	Ultima 2025	13.571	20.65
+SC0860	Ultima 2025	Ultima 2025	2.372	3.61
+SC0864	Ultima 2025	Ultima 2025	10.666	16.2
+SC0868	Ultima 2025	Ultima 2025	5.059	7.8
+SC0870	Ultima 2025	Ultima 2025	5.161	8.45
+SC0871	Ultima 2025	Ultima 2025	8.38	13.38
+SC0877	Ultima 2025	Ultima 2025	7.277	11.09
+SC0878	Ultima 2025	Ultima 2025	10.624	17.07
+SC0893	Ultima 2025	Ultima 2025	18.467	28.92
+SC0895	Ultima 2025	Ultima 2025	12.3	20.45
+SC0914	Ultima 2025	Ultima 2025	3.787	5.56
+SC0921	Ultima 2025	Ultima 2025	10.666	17.04
+SC0923	Ultima 2025	Ultima 2025	12.554	19.51
+SC0965	Ultima 2025	Ultima 2025	9.04	13.45
+SC1021	Ultima 2025	Ultima 2025	11.518	19.46
+SC1023	Ultima 2025	Ultima 2025	6.402	9.71
+SC1058	Ultima 2025	Ultima 2025	5.144	7.65
+SC1082	Ultima 2025	Ultima 2025	7.19	10.4
+SC1097	Ultima 2025	Ultima 2025	11.995	18.01
+SC1107	Ultima 2025	Ultima 2025	7.832	12.02
+SC1114	Ultima 2025	Ultima 2025	8.158	12.24
+SC1119	Ultima 2025	Ultima 2025	9.958	16.42
+SC1120	Ultima 2025	Ultima 2025	2.192	3.34
+SC1133	Ultima 2025	Ultima 2025	5.278	7.69
+SC1166	Ultima 2025	Ultima 2025	11.413	17.35
+SC1170	Ultima 2025	Ultima 2025	12.769	19.57
+SC1178	Ultima 2025	Ultima 2025	8.985	13.26
+SC1193	Ultima 2025	Ultima 2025	7.381	10.68
+SC1216	Ultima 2025	Ultima 2025	9.353	14.29
+SC1442	Ultima 2025	Ultima 2025	12.662	20.46
+SC1446	Ultima 2025	Ultima 2025	16.524	25.43
+PI533755	Ultima 2026	Ultima 2026 batch	8.898	13.754610636627865
+PI533775	Ultima 2026	Ultima 2026 batch	7.6	11.776443419399945
+PI533854	Ultima 2026	Ultima 2026 batch	11.656	17.38864883776187
+PI533859	Ultima 2025	Ultima 2025	4.362	6.73
+PI533926	Ultima 2026	Ultima 2026 batch	5.345	7.986390863223876
+PI533963	Ultima 2026	Ultima 2026 batch	9.127	13.65181736878006
+PI534088	Ultima 2026	Ultima 2026 batch	10.571	15.817684443143156
+PI534098	Ultima 2026	Ultima 2026 batch	8.792	13.679953143076212
+PI534121	Ultima 2026	Ultima 2026 batch	8.552	13.035718077736416
+PI534130	Ultima 2026	Ultima 2026 batch	10.265	15.961118616502294
+PI543247	Ultima 2026	Ultima 2026 batch	8.157	12.139037479707246
+PI554646	Ultima 2026	Ultima 2026 batch	5.552	8.277181016035753
+PI554648	Ultima 2026	Ultima 2026 batch	6.434	9.348879022854158
+PI576350	Ultima 2026	Ultima 2026 batch	10.765	16.522377247676726
+PI576385	Illumina	Illumina (Boatwright SAP)	23.797	27.43
+PI576391	Ultima 2026	Ultima 2026 batch	6.059	9.173633524762804
+PI576420	Ultima 2026	Ultima 2026 batch	8.195	12.386145971094168
+PI585291	Ultima 2026	Ultima 2026 batch	10.438	15.159953709320384
+PI595729	Ultima 2026	Ultima 2026 batch	11.276	16.837939163870136
+PI642793	Ultima 2026	Ultima 2026 batch	9.819	14.467537999484826
+PI656090	Ultima 2026	Ultima 2026 batch	8.793	13.471401960411775
+PI656110	Ultima 2026	Ultima 2026 batch	8.737	14.03334102008237
+PI656115	Ultima 2026	Ultima 2026 batch	10.858	17.48192557600465
+SC0604	Ultima 2026	Ultima 2026 batch	11.917	16.812216910324867
+SC0652	Ultima 2026	Ultima 2026 batch	9.712	14.817838236433898
+SC0999	Ultima 2026	Ultima 2026 batch	9.784	15.301752371729442
+SC1024	Ultima 2026	Ultima 2026 batch	9.988	15.70595709004938
+PI153852	Ultima 2026	Ultima 2026 batch	8.084	11.835078001332658
+PI533827	Ultima 2026	Ultima 2026 batch	7.489	11.608177813446584
+PI533865	Ultima 2026	Ultima 2026 batch	13.149	19.32454185966328
+PI533883	Ultima 2026	Ultima 2026 batch	10.326	15.13612058310436
+PI533890	Ultima 2026	Ultima 2026 batch	4.406	6.587563433524895
+PI533933	Ultima 2026	Ultima 2026 batch	11.238	16.84032558788641
+PI534018	Ultima 2026	Ultima 2026 batch	8.808	13.428132860557843
+PI534024	Ultima 2026	Ultima 2026 batch	7.777	11.632746322842456
+PI534087	Ultima 2025	Ultima 2025	11.553	18.69
+PI534093	Ultima 2026	Ultima 2026 batch	6.422	9.543223105718948
+PI534125	Ultima 2026	Ultima 2026 batch	11.651	18.59454858524093
+PI534143	Ultima 2026	Ultima 2026 batch	7.502	11.300790069599891
+PI561472	Ultima 2026	Ultima 2026 batch	8.063	11.061990536915838
+PI574397	Ultima 2026	Ultima 2026 batch	9.998	14.89154430080543
+PI576331	Ultima 2026	Ultima 2026 batch	11.3	17.247570987109782
+PI576353	Ultima 2026	Ultima 2026 batch	7.802	11.88798223717315
+PI576430	Ultima 2026	Ultima 2026 batch	8.57	13.226308288419911
+PI603983	Ultima 2026	Ultima 2026 batch	9.291	13.30416144780694
+PI605723	Ultima 2026	Ultima 2026 batch	15.812	22.80662750724556
+PI605724	Ultima 2026	Ultima 2026 batch	7.271	11.030857158398312
+PI605725	Ultima 2026	Ultima 2026 batch	10.933	16.0443239900852
+PI605726	Ultima 2026	Ultima 2026 batch	7.405	10.942184613344557
+PI606788	Ultima 2026	Ultima 2026 batch	7.688	10.95883872872062
+PI613611	Ultima 2026	Ultima 2026 batch	10.889	16.953857895769808
+PI613613	Ultima 2026	Ultima 2026 batch	11.558	17.528304855087026
+PI619402	Ultima 2026	Ultima 2026 batch	6.389	9.258752838766169
+PI656013	Ultima 2026	Ultima 2026 batch	4.939	7.661485589548964
+PI656014	Ultima 2026	Ultima 2026 batch	11.563	18.723642030934897
+PI656032	Ultima 2026	Ultima 2026 batch	7.133	10.870358097223892
+PI656063	Ultima 2026	Ultima 2026 batch	8.68	12.279590491043818
+PI656113	Ultima 2026	Ultima 2026 batch	12.6	20.01904230533124
+PI656114	Ultima 2026	Ultima 2026 batch	7.483	11.965534091761684
+SC0235	Ultima 2026	Ultima 2026 batch	8.348	13.273457294234015
+SC0249	Ultima 2025	Ultima 2025	8.321	11.54
+SC0438	Ultima 2026	Ultima 2026 batch	6.543	9.73980100437966
+SC0463	Ultima 2026	Ultima 2026 batch	11.12	17.091108211461275
+SC0547	Ultima 2026	Ultima 2026 batch	8.416	12.190381963494918
+SC0759	Ultima 2026	Ultima 2026 batch	9.243	13.296943626141887

@@ -1,0 +1,18 @@
+model	part	rel_start	rel_end	origin
+BTx623 SbF3'H2	utr5	-139	-1	F3H2
+BTx623 SbF3'H2	ex1	0	908	F3H2
+BTx623 SbF3'H2	intron	909	1134	F3H2
+BTx623 SbF3'H2	ex2	1135	1779	F3H2
+BTx623 SbF3'H2	utr3	1780	1798	F3H2
+BTx623 SbF3'H3	utr5	-62	-1	F3H3
+BTx623 SbF3'H3	ex1	0	908	F3H3
+BTx623 SbF3'H3	intron	909	2413	F3H3
+BTx623 SbF3'H3	ex2	2414	3058	F3H3
+BTx623 SbF3'H3	utr3	3059	3288	F3H3
+Nakei-MS3B fusion	utr5	-139	-1	F3H2
+Nakei-MS3B fusion	ex1	0	908	F3H2
+Nakei-MS3B fusion	intron	909	1134	F3H2
+Nakei-MS3B fusion	ex2	1135	1363	F3H2
+Nakei-MS3B fusion	ex2_window	1364	1502	window
+Nakei-MS3B fusion	ex2	1503	1779	F3H3
+Nakei-MS3B fusion	utr3	1780	2009	F3H3

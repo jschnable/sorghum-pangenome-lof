@@ -1,0 +1,11 @@
+allele	cds_nt_start	cds_nt_end	origin	codon_start	codon_end
+BTx623 SbF3'H2	910	1554	F3H2	304	518
+BTx623 SbF3'H3	910	1554	F3H3	304	518
+Mizuno fusion (Nakei-MS3B RNA)	910	1138	F3H2	304	380
+Mizuno fusion (Nakei-MS3B RNA)	1139	1277	window	380	426
+Mizuno fusion (Nakei-MS3B RNA)	1278	1554	F3H3	426	518
+Red-seed allele (PI513676)	910	1033	F3H3	304	345
+Red-seed allele (PI513676)	1034	1040	window	345	347
+Red-seed allele (PI513676)	1041	1278	F3H2	347	426
+Red-seed allele (PI513676)	1279	1504	window	427	502
+Red-seed allele (PI513676)	1505	1554	F3H3	502	518

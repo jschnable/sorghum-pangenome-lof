@@ -1,0 +1,2 @@
+	test	n_nmd	n_non	frac_dec_nmd	frac_dec_non	fisher_OR	fisher_p	median_beta_nmd	median_beta_non	mwu_p_beta	logit_OR_nmd_adj_af_type	logit_p	logit_status
+0	decreased NMD vs non-NMD (escape+single exon), stop_gained+frameshift	724	545	0.471	0.3817	1.443	0.001638	-0.167	-0.09912	0.03389	1.465	0.0009981	ok

@@ -1,0 +1,14 @@
+gene	allele	type	start	end	size_bp	te_class	lesion	protein_consequence	aa_pos	n_lines_916	n_pheno_NE2025	n_pheno_NE2021	n_assemblies	class	note
+Y1	y1-ww	deletion	1283	4500	3218		promoter + exons 1-2 + 5' intron 2 deleted	no protein (transcript start removed)		323	309	297	≥30 + BTx623	LoF	incl. 17 y1ww_like lines
+Y1	Copia	TE_insertion	7484	7484	5153	Ty1/Copia LTR-RT (RLC)	exon-3 insertion, codon 201	truncated after aa ~200 (in P_C)	201	84	82	73	5	LoF	
+Y1	RTx430	haplotype_inframe	7351	7735	0		four in-frame deletions (d5 aa @157, d5 @172, d1 @198, d1 @285) + missense clusters aa 163-195, 286-288, 326-358	full length, altered C-terminal region	157;172;198;285	95	87	72	17 (Tx436-type)	LoF / reduced	intermediate phenotype
+Y1	acc41del	splice_deletion	7131	7171	41		last 15 nt of intron 2 (incl. AG acceptor) + first 26 nt of exon 3	splice acceptor lost; if next AG used: fs after aa 87, stop at aa 239 (predicted)	88	20	18	18	0	LoF	19/20 carriers also carry 2 promoter variants
+Y1	ins7759	TE_insertion	7759	7762	3288	Ty3/Gypsy LTR-RT fragment (RLG; 5'-truncated, same family as LAC14 12-kb insertion)	exon-3 insertion replacing 4 bp, codon 293	aa 1-292 + 45 novel aa then stop	293	13	13	13	1 (PI329250)	LoF	
+Y1	intron-2 deletion	deletion_functional	3037	5929	2893		intron-2 internal deletion, exons intact	functional (dark seed)		90	84	61	~20	functional	context only; not pooled
+LAC14	W102*	stop	60907242	60907242	1		TGG>TGA, CDS nt 306	stop at codon 102	102	24	24	24	1 (PI297155)	LoF	
+LAC14	Q199*	stop	60907531	60907531	1		CAG>TAG, CDS nt 595 (k-mer gap + 1 RNA read)	stop at codon 199	199	1	1	1	0	LoF	single line PI656086; post hoc
+LAC14	Q216*	stop	60907582	60907582	1		C>T, CDS nt 646 (4:60,907,582); lead-SNP haplotype	stop at codon 216	216	54	52	48	3	LoF	calls filled (VCF / relaxed / haplotype tag)
+LAC14	A250fs	frameshift	60907684	60907684	1		1-bp deletion, CDS nt 748	frameshift at codon 250 (assembly model 279 aa)	250	8	8	8	1 (PI534133)	LoF	
+LAC14	Q459*	stop	60908311	60908311	1		C>T, CDS nt 1375	stop at codon 459	459	18	18	14	1 (PI574398)	LoF (no clear phenotype)	
+LAC14	12-kb ins	TE_insertion	60908367	60908367	12043	Ty3/Gypsy LTR-RT (RLG), LTRs ~466 bp	exon-2 insertion, CDS nt 1431	insertion at codon 477 (assembly model 443 aa)	477	5	5	5	1 (Ji2731)	LoF	
+LAC14	K514*	stop	60908476	60908476	1		A>T, CDS nt 1540	stop at codon 514	514	6	6	4	1 (PI329501)	LoF (no clear phenotype)	

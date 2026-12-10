@@ -1,0 +1,37 @@
+metric	trait	year	coding	Y1_alone	all6	beyond_Y1
+in-sample R2_LR	L	2021	A	0.2569	0.3299	0.0730
+in-sample R2_LR	L	2025	A	0.3000	0.3674	0.0674
+in-sample R2_LR	a	2021	A	0.2929	0.3669	0.0740
+in-sample R2_LR	a	2025	A	0.3602	0.4390	0.0788
+in-sample R2_LR	b	2021	A	0.0219	0.0329	0.0110
+in-sample R2_LR	b	2025	A	0.1325	0.1672	0.0347
+in-sample R2_LR	L	2021	B	0.1555	0.2836	0.1281
+in-sample R2_LR	L	2025	B	0.1688	0.2823	0.1135
+in-sample R2_LR	a	2021	B	0.1981	0.3215	0.1234
+in-sample R2_LR	a	2025	B	0.2221	0.3470	0.1249
+in-sample R2_LR	b	2021	B	0.0232	0.0281	0.0049
+in-sample R2_LR	b	2025	B	0.0973	0.1414	0.0441
+in-sample OLS partial R2	L	2021	A	0.3018	0.3651	0.0633
+in-sample OLS partial R2	L	2025	A	0.3505	0.4203	0.0698
+in-sample OLS partial R2	a	2021	A	0.3121	0.3924	0.0803
+in-sample OLS partial R2	a	2025	A	0.3866	0.4635	0.0769
+in-sample OLS partial R2	b	2021	A	0.0218	0.0307	0.0089
+in-sample OLS partial R2	b	2025	A	0.1276	0.1581	0.0305
+in-sample OLS partial R2	L	2021	B	0.1398	0.2591	0.1193
+in-sample OLS partial R2	L	2025	B	0.1333	0.2671	0.1338
+in-sample OLS partial R2	a	2021	B	0.1884	0.3202	0.1318
+in-sample OLS partial R2	a	2025	B	0.1983	0.3311	0.1328
+in-sample OLS partial R2	b	2021	B	0.0289	0.0318	0.0029
+in-sample OLS partial R2	b	2025	B	0.0894	0.1258	0.0364
+cross-year r2	L	2021	A	0.3520	0.4002	0.0482
+cross-year r2	L	2025	A	0.4000	0.4561	0.0561
+cross-year r2	a	2021	A	0.3224	0.3835	0.0611
+cross-year r2	a	2025	A	0.4008	0.4967	0.0959
+cross-year r2	b	2021	A	0.0038	0.0121	0.0083
+cross-year r2	b	2025	A	0.1157	0.1511	0.0354
+cross-year r2	L	2021	B	0.1377	0.2379	0.1002
+cross-year r2	L	2025	B	0.1330	0.2450	0.1120
+cross-year r2	a	2021	B	0.1803	0.2865	0.1062
+cross-year r2	a	2025	B	0.1850	0.3349	0.1499
+cross-year r2	b	2021	B	0.0200	0.0221	0.0021
+cross-year r2	b	2025	B	0.0929	0.1191	0.0262

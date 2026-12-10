@@ -1,0 +1,7 @@
+gene	protein_length_aa	domain	pfam	start_aa	end_aa	i_evalue
+Tan1	353	WD40 β-propeller	PF24807 WD40_CDC20-Fz	126	350	4.5e-13
+Tan1	353	WD40 repeat	PF00400 WD40	174	211	5.9e-3
+Tan1	353	WD40 repeat	PF00400 WD40	263	302	2.8e-2
+Tan2	677	bHLH-MYC_N	PF14215 bHLH-MYC_N	9	171	1.2e-40
+Tan2	677	bHLH	PF00010 HLH	461	509	1.2e-11
+Tan2	677	ACT-like	PF22754 bHLH-TF_ACT-like_plant	595	674	7.9e-17

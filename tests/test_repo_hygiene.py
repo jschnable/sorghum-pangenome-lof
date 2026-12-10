@@ -84,3 +84,21 @@ def test_skato_modea_synthetic_parity() -> None:
         text=True,
     )
     assert res.returncode == 0, f"SKAT-O parity test failed:\n{res.stdout}\n{res.stderr}"
+
+
+def test_no_oversized_tracked_files() -> None:
+    """Enforce the < 10 MB single-file cap for tracked repository files (see AGENTS.md)."""
+    max_bytes = 10 * 1024 * 1024
+    res = subprocess.run(
+        ["git", "-C", str(REPO_ROOT), "ls-files", "-z"],
+        capture_output=True,
+        check=True,
+    )
+    oversized = []
+    for rel in res.stdout.decode("utf-8", errors="ignore").split("\0"):
+        if not rel:
+            continue
+        p = REPO_ROOT / rel
+        if p.is_file() and p.stat().st_size > max_bytes:
+            oversized.append(f"{rel} ({p.stat().st_size / 1024 / 1024:.2f} MB)")
+    assert not oversized, "Tracked files exceed 10 MB cap:\n" + "\n".join(oversized)

@@ -1,0 +1,30 @@
+quantity	value	note
+samples	916	VCF header
+variants_total	6422975	sites in VCF (bcftools query)
+SNPs	5733938	biallelic, REF/ALT 1 bp
+indels_total	689037	
+insertions	287535	REF 1 bp, ALT longer
+deletions	401502	ALT 1 bp, REF longer
+other_complex	0	neither simple SNP nor simple indel
+multiallelic	0	ALT contains a comma
+monomorphic_in_925_SNP	0	AC = 0 or AC = AN among called genotypes
+monomorphic_in_925_indel	47	
+transitions	3814617	
+transversions	1919321	
+Ts_Tv	1.988	SNPs
+indel_length_median_bp	2.0	abs(len ALT - len REF)
+indel_length_max_bp	262	
+indel_frac_1bp	0.3769	
+SNP_frac_MAF_lt_0.05	0.2281	
+indel_frac_MAF_lt_0.05	0.2278	
+variants_per_Mb_genome	8959.0	chr1-10 only
+sample_SNP_missing_median	0.1067	
+sample_SNP_missing_max	0.6266	PI533848
+sample_SNP_het_median	0.00219	
+sample_SNP_het_max	0.2036	PI156549
+SNP_missing_median_Illumina	0.0461	n=343
+SNP_het_median_Illumina	0.00714	n=343
+SNP_missing_median_Ultima_2025	0.1324	n=511
+SNP_het_median_Ultima_2025	0.00158	n=511
+SNP_missing_median_Ultima_2026	0.1621	n=62
+SNP_het_median_Ultima_2026	0.00221	n=62

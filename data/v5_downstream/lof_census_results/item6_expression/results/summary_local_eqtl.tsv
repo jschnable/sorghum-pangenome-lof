@@ -1,0 +1,5 @@
+class2	n	frac_of_sig	frac_of_tested	frac_lof_down	median_r2_best_lof	median_beta	median_beta_given_best
+lof_is_top	164	0.1384	0.09297	0.8659	0.9513	-1.267	-1.014
+stronger_eqtl_lof_explained	313	0.2641	0.1774	0.6773	0.2159	-0.2542	-0.02703
+stronger_eqtl_lof_independent	557	0.47	0.3158	0.6679	0.03329	-0.3914	-0.2348
+top_variant_is_LoF_proxy(r2>=0.8)	151	0.1274	0.0856	0.7748	0.9463	-0.9083	-0.1167

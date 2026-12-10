@@ -1,0 +1,21 @@
+year	scale	analysis	group	n_KO_in_group	n_intact_in_group	KO_effect_in_group_LMM	diff_vs_functional_or_beta_int	se	p	KO_effect_raw
+2025	seed_L	Y1 class	y1ww	21.0	288.0	-9.835	-6.091	1.87	0.00114	-13.57
+2025	seed_L	Y1 class	copia	4.0	78.0	-10.13	-6.385	3.83	0.0957	-13.53
+2025	seed_L	Y1 class	rtx430	2.0	85.0	-3.351	0.3924	5.24	0.94	1.326
+2025	seed_L	Y1 class	acc41del+ins7759	1.0	30.0	1.713	5.457	6.56	0.406	-2.018
+2025	seed_L	Y1 class	functional (ref)	86.0	284.0	-3.744				-4.544
+2025	seed_a	Y1 class	y1ww	21.0	288.0	7.55	5.399	1.1	9.05e-07	8.793
+2025	seed_a	Y1 class	copia	4.0	78.0	5.938	3.788	2.25	0.0925	6.672
+2025	seed_a	Y1 class	rtx430	2.0	85.0	1.838	-0.3122	3.04	0.918	0.1401
+2025	seed_a	Y1 class	acc41del+ins7759	1.0	30.0	-1.439	-3.589	3.89	0.356	-0.07324
+2025	seed_a	Y1 class	functional (ref)	86.0	284.0	2.151				2.299
+2021	seed_L	Y1 class	y1ww	23.0	274.0	-11.88	-9.669	1.73	2.2e-08	-13.2
+2021	seed_L	Y1 class	copia	2.0	71.0	-1.752	0.4632	4.87	0.924	-4.134
+2021	seed_L	Y1 class	rtx430	2.0	70.0	-5.367	-3.152	4.87	0.518	0.1397
+2021	seed_L	Y1 class	acc41del+ins7759	1.0	30.0	0.1986	2.414	6.32	0.703	-0.8073
+2021	seed_L	Y1 class	functional (ref)	76.0	248.0	-2.215				-3.216
+2021	seed_a	Y1 class	y1ww	23.0	274.0	6.456	5.105	0.89	9.76e-09	7.156
+2021	seed_a	Y1 class	copia	2.0	71.0	2.821	1.471	2.51	0.558	2.988
+2021	seed_a	Y1 class	rtx430	2.0	70.0	1.513	0.1623	2.53	0.949	-0.33
+2021	seed_a	Y1 class	acc41del+ins7759	1.0	30.0	-1.742	-3.093	3.24	0.339	-0.8511
+2021	seed_a	Y1 class	functional (ref)	76.0	248.0	1.35				1.482

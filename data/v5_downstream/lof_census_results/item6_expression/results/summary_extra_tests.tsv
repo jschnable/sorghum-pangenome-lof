@@ -1,0 +1,13 @@
+test	n_group1	n_group2	frac_group1	frac_group2	OR	p
+stop_gained: NMD vs escape (multi-exon), sig_down	109	83	0.5688	0.3373	2.591	0.002093
+stop_gained: NMD vs escape (multi-exon), sig_down_ge1log2	109	83	0.1927	0.09639	2.237	0.07056
+frameshift: NMD vs escape (multi-exon), sig_down	615	250	0.4537	0.408	1.205	0.2276
+frameshift: NMD vs escape (multi-exon), sig_down_ge1log2	615	250	0.135	0.128	1.063	0.8259
+rare absence vs other absence: sig_down	11	26	0.8182	0.9231	0.375	0.567
+rare absence vs other LoF classes: sig_down	11	1506	0.8182	0.4489	5.525	0.02823
+insertion_ge50 full-length ORF vs other insertion_ge50: sig_down	167	54	0.6108	0.5926	1.079	0.8731
+insertion_ge50 full-length ORF vs other LoF classes: sig_down	167	1506	0.6108	0.4489	1.927	8.013e-05
+homopolymer rescued vs not homopolymer: sig_down	92	1625	0.4022	0.4898	0.7006	0.1084
+BTx623 carries LoF vs BTx623 REF: sig_down	55	1699	0.5636	0.4762	1.421	0.2187
+tested lesions significant AND not explained by a stronger local eQTL	1764		0.4943			
+... of which decreased	1764		0.3577			

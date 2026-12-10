@@ -1,0 +1,14 @@
+kind	key	value
+status	anchored	33187864.0
+status	partly_unanchored	544808.0
+status	unanchored	523279.0
+status	conflict	3337.0
+span_cum_pct_le_bp	100	42.0
+span_cum_pct_le_bp	1000	48.9
+span_cum_pct_le_bp	10000	68.1
+span_cum_pct_le_bp	100000	96.4
+span_quantile_bp	median	1252.0
+span_quantile_bp	p75	15945.0
+span_quantile_bp	p90	49237.0
+span_quantile_bp	p99	180087.0
+span_quantile_bp	max	4918892.0

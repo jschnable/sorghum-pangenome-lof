@@ -1,0 +1,5 @@
+group	n	median_vcf_meanDP	median_kmer_depth_x	pearson_r	pearson_r_log	median_ratio_vcfDP_over_kmerX
+all	916	13.1820	20.9650	0.9443	0.9805	0.6619
+Illumina	343	24.9110	30.1800	0.8717	0.8605	0.8329
+Ultima 2025	511	9.3490	14.6000	0.9908	0.9956	0.6434
+Ultima 2026	62	8.8005	13.4498	0.9873	0.9902	0.6656

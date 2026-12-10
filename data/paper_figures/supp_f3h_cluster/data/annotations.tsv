@@ -1,0 +1,10 @@
+key	value	source
+lead2025_pos	57737075	a* NE2025 lead C>T; f3h_chr4_57/README.md, gemma_region.tsv
+lead2021_pos	57739358	a* NE2021 lead TTG>T; f3h_chr4_57/README.md
+ld_block_start	57735600	r2>0.9 block 57.7356-57.7613 Mb; f3h_chr4_57/README.md
+ld_block_end	57761300	idem
+nakei_lead_base	C	Nakei 28/0, #96 23/0 reads; f3h_mizuno_rnaseq/README.md
+pi513676_lead_base	T	PI513676_reg.fa at 50294296
+btx744_900_intergenic_bp	28122	GFF
+lead_rel_900_cds_start	3283	GFF
+mizuno_promoter_664	C	Nakei -664 G>C vs BTx623; f3h_fusion/README.md

@@ -1,21 +1,59 @@
+# Python / R environments & caches
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 *.egg-info/
-.DS_Store
+.pytest_cache/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Local environment overrides & scratch outputs
 config.env
-data/
+.env
 outputs/
+data/outputs/
+data/Common_Data/
+data/hpc/
+figures/scratch/
 *.log
 *.tmp
 *.out
 *.err
+
+# Heavy genomics / bioinformatics / binary intermediates (live on HCC Swan, NEVER in git)
 *.bam
 *.bai
+*.cram
+*.crai
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.vcf
 *.vcf.gz
 *.tbi
+*.csi
 *.gfa
 *.gbz
 *.h5
 *.npz
+*.npy
 *.rds
-*.RData
+*.fa
+*.fna
+*.fasta
+*.pt
+*.pth
+kmer_seed_*.tsv.gz
+gene_level_all.tsv.gz
+
+# Prevent binary figure bloat outside figures/rendered/
+04_downstream_and_figures/**/*.png
+04_downstream_and_figures/**/*.pdf
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

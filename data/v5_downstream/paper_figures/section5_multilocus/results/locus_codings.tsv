@@ -1,0 +1,10 @@
+locus	coding_A	coding_B	lines_925_carriers_A	lines_925_carriers_B(ALT hom/het)	missing_B
+Y1	pooled class (any LoF/knockout)	lead 1:72543914:G:A	535	170/9	57
+SbLAC14	pooled class (any LoF/knockout)	lead 4:60898448:A:T	116	55/2	19
+chr2_58.92	lead 2:58919706:G:C	lead 2:58919706:G:C	342	342/4	15
+SbF3'H3_chr4_57.74	lead 4:57737075:C:T	lead 4:57737075:C:T	109	109/1	29
+chr1_67.95	lead 1:67968090:G:A	lead 1:67968090:G:A	51	51/0	249
+chr8_64.44	lead 8:64345868:T:C	lead 8:64345868:T:C	27	27/0	28
+chr8_65.1	lead 8:65105121:C:CT	lead 8:65105121:C:CT	27	27/4	30
+chr4_60.47	lead 4:60475486:T:C	lead 4:60475486:T:C	784	784/28	19
+chr1_26.1	lead 1:26105319:G:A	lead 1:26105319:G:A	64	64/1	39

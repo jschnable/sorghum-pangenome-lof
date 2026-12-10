@@ -1,0 +1,6 @@
+flag_class	n	n_estimable	n_genes	sig	frac_sig	frac_down	frac_up	median_log2fc_all	median_log2fc_sig_down
+gene_absent_other	26	26	26	25	0.9615	0.9231	0.03846	-2.189	-2.303
+gene_absent_rare	11	11	11	9	0.8182	0.8182	0	-1.764	-2.07
+insertion_ge50_full_length_orf	167	167	140	128	0.7665	0.6108	0.1557	-0.4653	-1.055
+insertion_ge50_other	54	54	36	41	0.7593	0.5926	0.1667	-0.7533	-1.283
+other_LoF	1506	1506	1051	982	0.6521	0.4489	0.2032	-0.1506	-0.723

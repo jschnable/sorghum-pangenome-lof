@@ -40,8 +40,10 @@ OUT_PDF = fig_path("fig_census_gwas.pdf")
 # ── Load data ─────────────────────────────────────────────────────────────────
 df4_asm = pd.read_csv(BASE / "items2_4/results_final_v39/item4/item4_per_assembly_LoF_rate_by_support.tsv", sep="\t")
 
+gl_full = BASE / "item5_assoc/results_final_v39/classified/gene_level_all.tsv.gz"
+gl_lite = BASE / "item5_assoc/results_final_v39/classified/gene_level_fig5.tsv.gz"
 gl = pd.read_csv(
-    BASE / "item5_assoc/results_final_v39/classified/gene_level_all.tsv.gz",
+    gl_full if gl_full.exists() else gl_lite,
     sep="\t", usecols=["trait", "kind", "unit", "n_LoF", "p_lrt"],
 )
 gl["gene"] = gl["unit"].str.split("#").str[0]

@@ -1,0 +1,21 @@
+response	depth_measure	model	R2	coef_Ultima2025_vs_Illumina	coef_Ultima2026_vs_Illumina	coef_log2_depth	response_scale
+SNP_missing_rate	vcf_meanDP	platform only	0.3778	0.1239	0.1186		missing rate
+SNP_missing_rate	vcf_meanDP	log2 depth only	0.7970			-0.0877	missing rate
+SNP_missing_rate	vcf_meanDP	log2 depth + platform	0.8056	-0.0282	-0.0303	-0.0982	missing rate
+SNP_missing_rate	vcf_meanDP	log2 depth + sq only	0.9318				missing rate
+SNP_missing_rate	vcf_meanDP	log2 depth + sq + platform	0.9410	0.0269	0.0469		missing rate
+SNP_missing_rate	kmer_depth_x	platform only	0.3778	0.1239	0.1186		missing rate
+SNP_missing_rate	kmer_depth_x	log2 depth only	0.7544			-0.0910	missing rate
+SNP_missing_rate	kmer_depth_x	log2 depth + platform	0.7579	0.0159	0.0084	-0.0858	missing rate
+SNP_missing_rate	kmer_depth_x	log2 depth + sq only	0.9101				missing rate
+SNP_missing_rate	kmer_depth_x	log2 depth + sq + platform	0.9256	0.0307	0.0457		missing rate
+SNP_het_rate	vcf_meanDP	platform only	0.6620	-0.6934	-0.5198		log10(het rate)
+SNP_het_rate	vcf_meanDP	log2 depth only	0.4443			0.2733	log10(het rate)
+SNP_het_rate	vcf_meanDP	log2 depth + platform	0.6692	-0.6111	-0.4400	0.0532	log10(het rate)
+SNP_het_rate	vcf_meanDP	log2 depth + sq only	0.4486				log10(het rate)
+SNP_het_rate	vcf_meanDP	log2 depth + sq + platform	0.6905	-0.7015	-0.5675		log10(het rate)
+SNP_het_rate	kmer_depth_x	platform only	0.6620	-0.6934	-0.5198		log10(het rate)
+SNP_het_rate	kmer_depth_x	log2 depth only	0.3450			0.2567	log10(het rate)
+SNP_het_rate	kmer_depth_x	log2 depth + platform	0.6678	-0.6378	-0.4636	0.0442	log10(het rate)
+SNP_het_rate	kmer_depth_x	log2 depth + sq only	0.3516				log10(het rate)
+SNP_het_rate	kmer_depth_x	log2 depth + sq + platform	0.6916	-0.6603	-0.5225		log10(het rate)

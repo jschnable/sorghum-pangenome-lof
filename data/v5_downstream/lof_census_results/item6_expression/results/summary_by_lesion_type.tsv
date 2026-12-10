@@ -1,0 +1,8 @@
+lesion_type	n	n_estimable	n_genes	sig	frac_sig	frac_down	frac_up	median_log2fc_all	median_log2fc_sig_down
+exon_deletion	10	10	10	8	0.8	0.8	0	-1.997	-2.581
+frameshift	1142	1142	833	723	0.6331	0.4308	0.2023	-0.1284	-0.71
+gene_absent	37	37	37	34	0.9189	0.8919	0.02703	-2.07	-2.223
+insertion_ge50	221	221	169	169	0.7647	0.6063	0.1584	-0.4884	-1.19
+splice_site	94	94	87	71	0.7553	0.5426	0.2128	-0.3231	-0.8229
+start_lost	10	10	9	7	0.7	0.2	0.5	0.002072	-1.057
+stop_gained	250	250	225	173	0.692	0.492	0.2	-0.1694	-0.6673

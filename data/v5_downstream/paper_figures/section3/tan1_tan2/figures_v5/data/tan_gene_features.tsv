@@ -1,0 +1,17 @@
+gene	coord_system	feature	start	end	strand
+Tan1	BTx623 v5.1 chr4 (Tan1 drawn as the functional ORF; BTx623 itself carries tan1-b)	gene	64847431	64851131	+
+Tan1	BTx623 v5.1 chr4 (Tan1 drawn as the functional ORF; BTx623 itself carries tan1-b)	UTR5	64847431	64847476	+
+Tan1	BTx623 v5.1 chr4 (Tan1 drawn as the functional ORF; BTx623 itself carries tan1-b)	CDS	64847477	64848548	+
+Tan1	BTx623 v5.1 chr4 (Tan1 drawn as the functional ORF; BTx623 itself carries tan1-b)	UTR3	64848549	64851131	+
+Tan2	BTx623 v5.1 chr2	gene	8014873	8024157	+
+Tan2	BTx623 v5.1 chr2	CDS	8014873	8014976	+
+Tan2	BTx623 v5.1 chr2	CDS	8015156	8015213	+
+Tan2	BTx623 v5.1 chr2	CDS	8015415	8015551	+
+Tan2	BTx623 v5.1 chr2	CDS	8017218	8017314	+
+Tan2	BTx623 v5.1 chr2	CDS	8017961	8017975	+
+Tan2	BTx623 v5.1 chr2	CDS	8018138	8018194	+
+Tan2	BTx623 v5.1 chr2	CDS	8018380	8018899	+
+Tan2	BTx623 v5.1 chr2	CDS	8022418	8022902	+
+Tan2	BTx623 v5.1 chr2	CDS	8022998	8023480	+
+Tan2	BTx623 v5.1 chr2	CDS	8023573	8023650	+
+Tan2	BTx623 v5.1 chr2	UTR3	8023651	8024157	+

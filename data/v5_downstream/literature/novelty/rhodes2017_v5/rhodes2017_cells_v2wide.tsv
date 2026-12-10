@@ -1,0 +1,10 @@
+tannin_capable	Y1	KO	n	tannin_median	tannin_mean	tannin_detected_frac	polyphenols_median	ORAC_median
+NA	Y1 LoF	intact	4	0.265	1.433	0.75	1.765	37.31
+NA	Y1 functional	intact	3	8.66	6.793	1	2.26	93.76
+capable	Y1 LoF	KO	6	12.48	11.48	0.8333	8.08	129.1
+capable	Y1 LoF	intact	54	4.32	6.935	0.9074	2.005	62.32
+capable	Y1 functional	KO	26	10.92	13.02	0.8846	6.555	129.4
+capable	Y1 functional	intact	29	6.18	9.873	0.9655	4.59	105.9
+null	Y1 LoF	intact	72	0.09	0.7321	0.5833	1.74	39.25
+null	Y1 functional	KO	4	0	0.015	0.25	2.2	58.42
+null	Y1 functional	intact	39	0.12	0.5379	0.641	2.24	60.75

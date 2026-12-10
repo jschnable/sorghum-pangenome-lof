@@ -1,0 +1,25 @@
+trait	year	y1_class	lac14_class	n	mean_centred_BLUE	se
+L	2025	Y1 functional	SbLAC14 intact	284	-7.016	0.542
+L	2025	Y1 functional	SbLAC14 knockout	86	-11.559	0.989
+L	2025	Y1 LoF	SbLAC14 intact	481	6.508	0.338
+L	2025	Y1 LoF	SbLAC14 knockout	28	-5.131	1.566
+L	2021	Y1 functional	SbLAC14 intact	248	-6.004	0.543
+L	2021	Y1 functional	SbLAC14 knockout	76	-9.220	0.984
+L	2021	Y1 LoF	SbLAC14 intact	445	5.289	0.301
+L	2021	Y1 LoF	SbLAC14 knockout	28	-5.851	1.471
+a	2025	Y1 functional	SbLAC14 intact	284	4.178	0.358
+a	2025	Y1 functional	SbLAC14 knockout	86	6.476	0.597
+a	2025	Y1 LoF	SbLAC14 intact	481	-3.842	0.139
+a	2025	Y1 LoF	SbLAC14 knockout	28	3.740	1.013
+a	2021	Y1 functional	SbLAC14 intact	248	2.874	0.306
+a	2021	Y1 functional	SbLAC14 knockout	76	4.356	0.518
+a	2021	Y1 LoF	SbLAC14 intact	445	-2.568	0.126
+a	2021	Y1 LoF	SbLAC14 knockout	28	3.531	0.797
+b	2025	Y1 functional	SbLAC14 intact	284	1.830	0.294
+b	2025	Y1 functional	SbLAC14 knockout	86	2.753	0.607
+b	2025	Y1 LoF	SbLAC14 intact	481	-1.767	0.196
+b	2025	Y1 LoF	SbLAC14 knockout	28	3.328	0.819
+b	2021	Y1 functional	SbLAC14 intact	248	0.076	0.229
+b	2021	Y1 functional	SbLAC14 knockout	76	0.946	0.536
+b	2021	Y1 LoF	SbLAC14 intact	445	-0.294	0.143
+b	2021	Y1 LoF	SbLAC14 knockout	28	1.437	0.548

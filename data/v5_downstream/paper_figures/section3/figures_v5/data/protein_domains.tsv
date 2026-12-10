@@ -1,0 +1,7 @@
+gene	protein_length_aa	domain	pfam	start_aa	end_aa	i_evalue
+Y1	383	R2 MYB	PF00249 Myb_DNA-binding	14	61	2.6e-16
+Y1	383	R3 MYB	PF00249 Myb_DNA-binding	67	112	8.4e-18
+Y1	383	P_C (P1-type C-terminus)	PF06640 P_C	130	383	2.2e-79
+LAC14	590	Cu-oxidase_3 (domain I)	PF07732 Cu-oxidase_3	51	167	1.3e-41
+LAC14	590	Cu-oxidase (domain II)	PF00394 Cu-oxidase	177	333	1.6e-34
+LAC14	590	Cu-oxidase_2 (domain III)	PF07731 Cu-oxidase_2	438	574	7.1e-42

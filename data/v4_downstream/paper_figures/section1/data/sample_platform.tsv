@@ -1,0 +1,917 @@
+sample	platform	vcf_v3_decision	platform_group	read_source_detail	suppdata2_platform
+BTx643	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+BTx645	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI152651	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI153844	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI153846	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI156549	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI17548	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI22326	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI24969	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI276837	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI329435	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI329440	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI34911	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI35038	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI48770	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533745	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533746	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533747	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533749	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533751	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533752	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533753	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533754	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533756	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533757	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533758	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533759	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533760	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533761	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533762	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533763	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533764	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533765	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533766	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533768	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533769	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533770	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533771	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533774	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533776	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533777	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533778	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533779	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533781	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533782	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533783	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533784	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533785	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533786	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533787	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533788	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533789	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533790	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533791	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533792	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533793	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533794	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533795	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533797	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533798	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533799	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533800	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533802	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533803	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533804	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533807	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533808	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533809	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533810	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533811	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533812	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533813	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533814	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533816	Ultima	KEEP	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	Ultima
+PI533818	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533820	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533821	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533822	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533823	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533824	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533825	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533828	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533829	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533830	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533831	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533832	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533833	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533834	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533835	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533836	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533837	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533838	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533839	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533840	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533841	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533842	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533844	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533846	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533847	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533848	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533849	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533850	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533851	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533853	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533855	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533856	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533857	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533858	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533860	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533861	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533862	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533863	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533864	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533867	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533869	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533870	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533871	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533872	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533873	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533874	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533876	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533877	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533878	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533879	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533880	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533881	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533882	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533884	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533885	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533887	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533888	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533893	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533894	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533895	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533897	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533898	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533899	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533900	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533901	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533902	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533903	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533904	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533905	Ultima	KEEP	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	Ultima
+PI533906	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533907	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533908	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533909	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533910	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533911	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533912	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533913	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533914	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533915	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533916	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533917	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533918	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533919	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533920	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533921	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533922	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533923	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533924	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI533925	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533927	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533928	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533929	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533930	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533931	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533932	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533934	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533935	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533936	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533937	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533938	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533940	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533941	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533942	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533943	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533944	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533946	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533947	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533948	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533949	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533950	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533951	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533953	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533954	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533955	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533956	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533957	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533958	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533959	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533960	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533962	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533964	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533965	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533966	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533967	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533968	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533969	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533970	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533971	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533972	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533973	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533974	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533975	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533976	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533977	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533978	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533979	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533980	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533981	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533982	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533983	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533984	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533985	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533986	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533987	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533988	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533989	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533990	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533991	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533992	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533993	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533994	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533995	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533996	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533997	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI533999	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534001	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534002	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534004	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534005	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534006	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534007	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534008	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534009	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534010	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534011	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534013	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534014	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534015	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534016	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534017	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534019	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534020	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534021	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534022	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534023	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534025	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534026	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534027	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534028	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534030	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534031	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534032	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534033	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534034	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534035	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534036	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534037	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534038	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534040	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534041	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534042	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534043	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534044	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534045	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534046	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534047	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534049	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534050	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534051	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534052	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534053	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534054	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534055	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534057	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534058	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534059	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534060	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534061	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534062	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534063	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534065	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534066	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534067	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534069	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534070	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534072	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534073	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534074	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534075	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534076	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534077	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534078	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534079	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534080	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534081	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534082	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534083	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534084	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534085	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534086	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534089	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534090	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534091	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534092	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534094	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534096	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534097	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534099	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534100	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534101	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534102	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534103	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534105	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534106	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534107	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534108	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534109	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534110	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534111	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534112	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534113	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534114	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534115	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534116	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534117	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534118	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534119	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534120	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534122	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534123	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534124	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534126	Ultima	KEEP	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	Ultima
+PI534127	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534128	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534131	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534132	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534133	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534134	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534135	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534136	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534137	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534138	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534139	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534140	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534141	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534142	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534144	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534145	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534146	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534147	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534148	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534149	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534150	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534151	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534152	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534153	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534154	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534155	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534156	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534157	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI534158	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534159	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534160	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534162	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534163	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI534164	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534165	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI534167	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI540816	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI542406	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI542718	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI543243	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI544069	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI548797	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI552856	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI552861	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI554647	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI554649	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI554650	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI554652	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI554654	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI555457	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI561071	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI561072	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI561073	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI561926	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI562621	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI562622	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI562623	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI562624	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI562625	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI562730	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	NA
+PI564085	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI564163	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI564164	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI564165	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI565121	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI566819	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	NA
+PI574398	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI574406	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI574407	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI576130	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI576328	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576329	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576332	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576333	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576334	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576335	Ultima	v4 swap	Ultima 2026	Ultima 2026 batch	Ultima
+PI576338	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576339	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576340	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576341	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576342	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576343	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576345	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576346	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576348	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI576349	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576351	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576352	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576354	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576355	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576357	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576358	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576359	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576360	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576361	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576362	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576363	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576364	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576368	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576369	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576370	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576371	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576372	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576373	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576374	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576375	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576376	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI576377	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576378	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576379	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576380	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576381	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576382	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576383	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576386	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576387	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576389	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576390	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576392	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576393	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI576395	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576396	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576397	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576398	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576399	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576400	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576401	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576402	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576403	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576405	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576406	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576407	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576408	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576409	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576410	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576411	Ultima	KEEP	Ultima 2025	Ultima 2025 (_2 run; source unresolved)	Ultima
+PI576412	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576413	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576414	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576415	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576416	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576417	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576418	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576419	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576421	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576422	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576423	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576424	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576425	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI576426	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576427	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576428	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576429	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576431	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576432	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576433	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576434	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576435	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576436	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI576437	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI585295	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI594354	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI594355	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI595221	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI595699	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595700	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595701	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595702	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595703	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595704	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595705	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595706	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595708	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595709	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595710	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595711	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595712	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595713	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595714	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595715	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595716	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595717	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595718	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595719	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595720	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595721	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595722	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595723	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595724	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595725	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595726	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595727	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595728	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595730	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595731	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595732	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595733	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595734	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595735	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595736	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595737	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595738	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595739	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595740	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI595741	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595742	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595743	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI595744	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595745	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI595746	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595747	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI595748	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI596332	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI596567	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI597943	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597944	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597945	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI597946	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597947	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597949	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597950	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI597951	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597952	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI597953	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597955	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597956	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597958	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597959	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597960	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597961	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597962	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597963	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597964	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597965	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597966	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597967	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597968	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597970	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597971	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597972	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597973	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597974	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597975	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597976	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597977	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597978	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597979	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597980	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI597981	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI597982	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI598069	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI598070	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI601264	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI601415	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601553	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601554	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601555	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601556	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601557	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601716	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601717	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI601718	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI601719	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI601720	Illumina	KEEP	Illumina	Illumina (ExPVP)	NA
+PI601721	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601743	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601744	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601756	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI601816	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI602599	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI602600	Illumina	KEEP	Illumina	Illumina (ExPVP)	Illumina
+PI607931	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI609456	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI613536	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI629034	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI629040	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI629059	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI641824	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI641836	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI641849	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI641874	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI642791	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI642992	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI642998	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI651492	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI651496	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI653616	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI653617	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI655970	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655971	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655972	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655973	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI655974	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655975	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655976	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655977	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655978	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655979	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655980	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655982	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655983	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655984	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655985	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655986	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655987	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655988	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655989	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655990	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655991	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI655992	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI655993	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655995	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655996	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655997	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI655998	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI655999	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656000	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656001	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656002	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656003	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656004	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656005	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656006	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656007	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656008	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656010	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656011	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656012	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656015	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656016	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656017	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656018	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656019	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656020	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656021	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656022	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656023	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656024	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656025	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656026	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656027	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656028	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656029	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656031	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656033	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656034	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656035	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656036	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656037	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656038	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656039	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656040	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656041	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656042	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656043	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656044	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656046	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656047	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656048	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656049	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656050	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656051	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656052	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656053	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656054	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656055	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656056	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656057	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656058	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656059	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656060	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656061	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656062	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656064	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656065	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656066	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656067	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656068	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656069	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656070	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656071	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656072	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656073	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656074	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656075	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656076	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656077	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656078	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656079	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656082	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656083	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656085	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656086	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656087	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656088	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656091	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656092	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656093	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656094	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656095	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656096	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656097	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656098	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656099	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656100	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656101	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656102	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656103	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656104	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656105	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656106	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656107	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI656108	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656109	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656111	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656112	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656118	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656120	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI656121	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI659691	Ultima	KEEP	Ultima 2025	Ultima 2025 (also had Illumina BAM)	Ultima
+PI659694	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI659695	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI659696	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+PI659753	Illumina	KEEP	Illumina	Illumina (Boatwright SAP)	Illumina
+SC0003	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0027	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0041	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0092	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0138	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0150	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0156	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0157	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0159	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0178	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0179	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0191	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0201	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0236	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0247	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0263	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0266	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0276	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0287	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0297	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0314	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0343	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0371	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0400	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0409	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0436	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0445	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0448	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0456	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0458	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0470	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0479	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0505	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0517	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0521	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0540	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0542	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0550	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0551	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0556	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0581	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0582	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0602	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0616	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0618	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0631	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0636	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0685	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0713	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0741	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0747	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0753	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0777	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0814	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0823	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0834	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0837	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0847	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0848	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0854	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0858	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0860	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0864	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0868	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0870	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0871	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0877	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0878	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0893	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0895	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0914	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0921	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0923	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC0965	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1021	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1023	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1058	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1082	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1097	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1107	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1114	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1119	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1120	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1133	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1166	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1170	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1178	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1193	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1216	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1442	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+SC1446	Ultima	KEEP	Ultima 2025	Ultima 2025	Ultima
+PI533755	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI533775	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI533854	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI533859	Ultima	v4 swap	Ultima 2025	Ultima 2025	Ultima
+PI533926	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI533963	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI534088	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI534098	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI534121	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI534130	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI543247	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI554646	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI554648	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI576350	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI576385	Illumina	v4 swap	Illumina	Illumina (Boatwright SAP)	Illumina
+PI576391	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI576420	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI585291	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI595729	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI642793	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI656090	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI656110	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+PI656115	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Illumina
+SC0604	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+SC0652	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+SC0999	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+SC1024	Ultima	REPLACE	Ultima 2026	Ultima 2026 batch	Ultima
+PI153852	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI533827	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI533865	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI533883	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI533890	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI533933	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI534018	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI534024	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI534087	Ultima	v4 swap	Ultima 2025	Ultima 2025	NA
+PI534093	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI534125	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI534143	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI561472	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI574397	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI576331	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI576353	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI576430	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI603983	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI605723	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI605724	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI605725	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI605726	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI606788	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI613611	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI613613	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI619402	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656013	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656014	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656032	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656063	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656113	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+PI656114	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+SC0235	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+SC0249	Ultima	v4 swap	Ultima 2025	Ultima 2025	NA
+SC0438	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+SC0463	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+SC0547	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA
+SC0759	Ultima	ADD	Ultima 2026	Ultima 2026 batch	NA

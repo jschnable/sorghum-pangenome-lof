@@ -1,0 +1,8 @@
+category	group	gwas_table	n_kmers	pct_of_included	source
+Bowtie2 perfect-unique (BTx623 chr1-10)	placed	kept	167688075	27.466	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Graph rescue (giraffe perfect-unique, surject MAPQ>=30)	placed	kept	107455671	17.6	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Graph-only (perfect-unique, no BTx623 surjection)	graph-only	kept	34259288	5.611	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Graph alignment imperfect	not placed	dropped	43372410	7.104	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Graph perfect, not unique	not placed	dropped	61544542	10.08	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Not aligned to graph	not placed	dropped	9312248	1.525	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)
+Absent from all 108 assemblies	not in assemblies	dropped	186906654	30.613	pgfilter_v4 (v3.1 placement carried by k-mer + v4 placement of new k-mers; included = MAF>=0.05 & MAC>=5 in >=1 trait: 610,538,888 of 2,243,128,536 rows)

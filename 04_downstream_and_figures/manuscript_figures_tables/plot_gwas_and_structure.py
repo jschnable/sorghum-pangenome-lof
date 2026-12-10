@@ -79,14 +79,18 @@ def plot_manhattan() -> None:
     def load(t: str, y: int):
         tag = f"seed_{t}_NE{y}"
         kpath = (v5data if y == 2025 else v4kdata) / f"kmer_{tag}.tsv.gz"
-        k = pd.read_csv(kpath, sep="\t", header=None, names=["chr", "pos", "p", "method"], dtype={"chr": str})
-        k = k[k.chr.isin([str(c) for c in chr_len])].copy()
-        k["chr"] = k.chr.astype(int)
+        k = None
+        if kpath.exists():
+            k = pd.read_csv(kpath, sep="\t", header=None, names=["chr", "pos", "p", "method"], dtype={"chr": str})
+            k = k[k.chr.isin([str(c) for c in chr_len])].copy()
+            k["chr"] = k.chr.astype(int)
+            k["x"] = k.pos + k.chr.map(off)
+            k["y"] = -np.log10(k.p)
+            k = k[k.y >= 3]
         m = pd.read_csv(v5data / f"marker_{tag}.tsv", sep="\t", header=None, names=["chr", "pos", "p"])
-        for d in (k, m):
-            d["x"] = d.pos + d.chr.map(off)
-            d["y"] = -np.log10(d.p)
-        return k[k.y >= 3], m[m.y >= 3]
+        m["x"] = m.pos + m.chr.map(off)
+        m["y"] = -np.log10(m.p)
+        return k, m[m.y >= 3]
 
     def chrom_bar(ax, ylo):
         for c in chr_len:
@@ -131,19 +135,21 @@ def plot_manhattan() -> None:
 
     data = {ty: load(*ty) for ty in traits}
 
-    for (t, y), (k, m) in data.items():
-        ymax = max(k.y.max(), m.y.max(), -np.log10(bonf)) * 1.08
-        fig, ax = plt.subplots(2, 1, figsize=(8.2, 5.5), sharex=False)
-        panel(ax[0], k, "kmer", ymax, "k-mer GWAS", True, False)
-        kmer_legend(ax[0])
-        panel(ax[1], m, "marker", ymax, "Marker GWAS", True, True, fs_lab=6.5)
-        ax[1].set_xlabel("Chromosome", labelpad=26)
-        fig.suptitle(f'Seed {name_map[t]}, {y} (n = {"879" if y == 2025 else "797"})', fontsize=10, x=0.01, ha="left")
-        fig.tight_layout(h_pad=2.2)
-        out = fig_path(f"manhattan_seed_{t}_NE{y}.pdf")
-        fig.savefig(out, dpi=300, bbox_inches="tight")
-        plt.close(fig)
-        print("Wrote", out)
+    has_all_kmer = all(data[ty][0] is not None for ty in traits)
+    if has_all_kmer:
+        for (t, y), (k, m) in data.items():
+            ymax = max(k.y.max(), m.y.max(), -np.log10(bonf)) * 1.08
+            fig, ax = plt.subplots(2, 1, figsize=(8.2, 5.5), sharex=False)
+            panel(ax[0], k, "kmer", ymax, "k-mer GWAS", True, False)
+            kmer_legend(ax[0])
+            panel(ax[1], m, "marker", ymax, "Marker GWAS", True, True, fs_lab=6.5)
+            ax[1].set_xlabel("Chromosome", labelpad=26)
+            fig.suptitle(f'Seed {name_map[t]}, {y} (n = {"879" if y == 2025 else "797"})', fontsize=10, x=0.01, ha="left")
+            fig.tight_layout(h_pad=2.2)
+            out = fig_path(f"manhattan_seed_{t}_NE{y}.pdf")
+            fig.savefig(out, dpi=300, bbox_inches="tight")
+            plt.close(fig)
+            print("Wrote", out)
 
     # ── Helper for strict pub-style Manhattan panels ──────────────────────────
     kcol_pub = {"bowtie2": "#4A4A4A", "rescued": C_VERM, "graph_only": C_TEAL}
@@ -210,19 +216,22 @@ def plot_manhattan() -> None:
     plt.close(fig_mr)
     print("Wrote", out_mr)
 
-    # ── Supplementary Fig: all 6 k-mer GWAS panels ────────────────────────────
-    apply_pub_style()
-    fig_km, ax_km = plt.subplots(6, 1, figsize=(FULL_W, 7.20))
-    fig_km.subplots_adjust(left=0.095, right=0.988, top=0.985, bottom=0.055, hspace=0.22)
-    for idx, (t, y) in enumerate(traits):
-        k, _ = data[(t, y)]
-        ymax = max(k.y.max(), bonf_y) * 1.08
-        _draw_pub_manhattan(ax_km[idx], k, "kmer", ymax, show_x=(idx == 5), show_tri=(idx == 5))
-    place_panel_labels_column(fig_km, [(ax_km[i], chr(ord("a") + i)) for i in range(6)], pad_x_pt=4.0)
-    out_km = fig_path("supp_manhattan_kmer_all.pdf")
-    save_pub(fig_km, out_km, out_km.with_suffix(".png"))
-    plt.close(fig_km)
-    print("Wrote", out_km)
+    # ── Supplementary Fig: all 6 k-mer GWAS panels (when heavy k-mer tables exist) ──
+    if has_all_kmer:
+        apply_pub_style()
+        fig_km, ax_km = plt.subplots(6, 1, figsize=(FULL_W, 7.20))
+        fig_km.subplots_adjust(left=0.095, right=0.988, top=0.985, bottom=0.055, hspace=0.22)
+        for idx, (t, y) in enumerate(traits):
+            k, _ = data[(t, y)]
+            ymax = max(k.y.max(), bonf_y) * 1.08
+            _draw_pub_manhattan(ax_km[idx], k, "kmer", ymax, show_x=(idx == 5), show_tri=(idx == 5))
+        place_panel_labels_column(fig_km, [(ax_km[i], chr(ord("a") + i)) for i in range(6)], pad_x_pt=4.0)
+        out_km = fig_path("supp_manhattan_kmer_all.pdf")
+        save_pub(fig_km, out_km, out_km.with_suffix(".png"))
+        plt.close(fig_km)
+        print("Wrote", out_km)
+    else:
+        print("Skipping supp_manhattan_kmer_all.pdf (heavy kmer_seed_*.tsv.gz files not in local data dir; see AGENTS.md for HCC path)")
 
 
 def plot_pca_marker() -> None:

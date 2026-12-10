@@ -1,0 +1,193 @@
+metric	trait	year_predicted	year_fitted	coding	step	step_label	value
+in-sample R2_LR	L	2025	2025	A	1	Y1	0.3000
+in-sample R2_LR	L	2021	2021	A	1	Y1	0.2569
+in-sample R2_LR	a	2025	2025	A	1	Y1	0.3602
+in-sample R2_LR	a	2021	2021	A	1	Y1	0.2929
+in-sample R2_LR	b	2025	2025	A	1	Y1	0.1325
+in-sample R2_LR	b	2021	2021	A	1	Y1	0.0219
+in-sample R2_LR	L	2025	2025	B	1	Y1	0.1688
+in-sample R2_LR	L	2021	2021	B	1	Y1	0.1555
+in-sample R2_LR	a	2025	2025	B	1	Y1	0.2221
+in-sample R2_LR	a	2021	2021	B	1	Y1	0.1981
+in-sample R2_LR	b	2025	2025	B	1	Y1	0.0973
+in-sample R2_LR	b	2021	2021	B	1	Y1	0.0232
+cross-year r2	L	2021	2025	A	1	Y1	0.3520
+cross-year r2	L	2025	2021	A	1	Y1	0.4000
+cross-year r2	a	2021	2025	A	1	Y1	0.3224
+cross-year r2	a	2025	2021	A	1	Y1	0.4008
+cross-year r2	b	2021	2025	A	1	Y1	0.0038
+cross-year r2	b	2025	2021	A	1	Y1	0.1157
+cross-year r2	L	2021	2025	B	1	Y1	0.1377
+cross-year r2	L	2025	2021	B	1	Y1	0.1330
+cross-year r2	a	2021	2025	B	1	Y1	0.1803
+cross-year r2	a	2025	2021	B	1	Y1	0.1850
+cross-year r2	b	2021	2025	B	1	Y1	0.0200
+cross-year r2	b	2025	2021	B	1	Y1	0.0929
+in-sample R2_LR	L	2025	2025	A	2	+ SbLAC14	0.3330
+in-sample R2_LR	L	2021	2021	A	2	+ SbLAC14	0.2927
+in-sample R2_LR	a	2025	2025	A	2	+ SbLAC14	0.3917
+in-sample R2_LR	a	2021	2021	A	2	+ SbLAC14	0.3246
+in-sample R2_LR	b	2025	2025	A	2	+ SbLAC14	0.1461
+in-sample R2_LR	b	2021	2021	A	2	+ SbLAC14	0.0288
+in-sample R2_LR	L	2025	2025	B	2	+ SbLAC14	0.2187
+in-sample R2_LR	L	2021	2021	B	2	+ SbLAC14	0.2161
+in-sample R2_LR	a	2025	2025	B	2	+ SbLAC14	0.2653
+in-sample R2_LR	a	2021	2021	B	2	+ SbLAC14	0.2530
+in-sample R2_LR	b	2025	2025	B	2	+ SbLAC14	0.1058
+in-sample R2_LR	b	2021	2021	B	2	+ SbLAC14	0.0233
+cross-year r2	L	2021	2025	A	2	+ SbLAC14	0.3860
+cross-year r2	L	2025	2021	A	2	+ SbLAC14	0.4471
+cross-year r2	a	2021	2025	A	2	+ SbLAC14	0.3591
+cross-year r2	a	2025	2021	A	2	+ SbLAC14	0.4515
+cross-year r2	b	2021	2025	A	2	+ SbLAC14	0.0082
+cross-year r2	b	2025	2021	A	2	+ SbLAC14	0.1364
+cross-year r2	L	2021	2025	B	2	+ SbLAC14	0.2069
+cross-year r2	L	2025	2021	B	2	+ SbLAC14	0.2073
+cross-year r2	a	2021	2025	B	2	+ SbLAC14	0.2572
+cross-year r2	a	2025	2021	B	2	+ SbLAC14	0.2605
+cross-year r2	b	2021	2025	B	2	+ SbLAC14	0.0186
+cross-year r2	b	2025	2021	B	2	+ SbLAC14	0.0966
+in-sample R2_LR	L	2025	2025	A	3	+ chr2 58.92	0.3489
+in-sample R2_LR	L	2021	2021	A	3	+ chr2 58.92	0.3137
+in-sample R2_LR	a	2025	2025	A	3	+ chr2 58.92	0.3953
+in-sample R2_LR	a	2021	2021	A	3	+ chr2 58.92	0.3259
+in-sample R2_LR	b	2025	2025	A	3	+ chr2 58.92	0.1462
+in-sample R2_LR	b	2021	2021	A	3	+ chr2 58.92	0.0292
+in-sample R2_LR	L	2025	2025	B	3	+ chr2 58.92	0.2458
+in-sample R2_LR	L	2021	2021	B	3	+ chr2 58.92	0.2485
+in-sample R2_LR	a	2025	2025	B	3	+ chr2 58.92	0.2766
+in-sample R2_LR	a	2021	2021	B	3	+ chr2 58.92	0.2587
+in-sample R2_LR	b	2025	2025	B	3	+ chr2 58.92	0.1075
+in-sample R2_LR	b	2021	2021	B	3	+ chr2 58.92	0.0233
+cross-year r2	L	2021	2025	A	3	+ chr2 58.92	0.3995
+cross-year r2	L	2025	2021	A	3	+ chr2 58.92	0.4557
+cross-year r2	a	2021	2025	A	3	+ chr2 58.92	0.3521
+cross-year r2	a	2025	2021	A	3	+ chr2 58.92	0.4516
+cross-year r2	b	2021	2025	A	3	+ chr2 58.92	0.0079
+cross-year r2	b	2025	2021	A	3	+ chr2 58.92	0.1376
+cross-year r2	L	2021	2025	B	3	+ chr2 58.92	0.2234
+cross-year r2	L	2025	2021	B	3	+ chr2 58.92	0.2230
+cross-year r2	a	2021	2025	B	3	+ chr2 58.92	0.2408
+cross-year r2	a	2025	2021	B	3	+ chr2 58.92	0.2612
+cross-year r2	b	2021	2025	B	3	+ chr2 58.92	0.0162
+cross-year r2	b	2025	2021	B	3	+ chr2 58.92	0.0969
+in-sample R2_LR	L	2025	2025	A	4	+ SbF3'H3	0.3506
+in-sample R2_LR	L	2021	2021	A	4	+ SbF3'H3	0.3139
+in-sample R2_LR	a	2025	2025	A	4	+ SbF3'H3	0.4177
+in-sample R2_LR	a	2021	2021	A	4	+ SbF3'H3	0.3495
+in-sample R2_LR	b	2025	2025	A	4	+ SbF3'H3	0.1561
+in-sample R2_LR	b	2021	2021	A	4	+ SbF3'H3	0.0321
+in-sample R2_LR	L	2025	2025	B	4	+ SbF3'H3	0.2488
+in-sample R2_LR	L	2021	2021	B	4	+ SbF3'H3	0.2489
+in-sample R2_LR	a	2025	2025	B	4	+ SbF3'H3	0.3028
+in-sample R2_LR	a	2021	2021	B	4	+ SbF3'H3	0.2837
+in-sample R2_LR	b	2025	2025	B	4	+ SbF3'H3	0.1187
+in-sample R2_LR	b	2021	2021	B	4	+ SbF3'H3	0.0259
+cross-year r2	L	2021	2025	A	4	+ SbF3'H3	0.4006
+cross-year r2	L	2025	2021	A	4	+ SbF3'H3	0.4574
+cross-year r2	a	2021	2025	A	4	+ SbF3'H3	0.3739
+cross-year r2	a	2025	2021	A	4	+ SbF3'H3	0.4723
+cross-year r2	b	2021	2025	A	4	+ SbF3'H3	0.0099
+cross-year r2	b	2025	2021	A	4	+ SbF3'H3	0.1500
+cross-year r2	L	2021	2025	B	4	+ SbF3'H3	0.2260
+cross-year r2	L	2025	2021	B	4	+ SbF3'H3	0.2255
+cross-year r2	a	2021	2025	B	4	+ SbF3'H3	0.2613
+cross-year r2	a	2025	2021	B	4	+ SbF3'H3	0.2840
+cross-year r2	b	2021	2025	B	4	+ SbF3'H3	0.0167
+cross-year r2	b	2025	2021	B	4	+ SbF3'H3	0.1042
+in-sample R2_LR	L	2025	2025	A	5	+ chr1 67.95	0.3587
+in-sample R2_LR	L	2021	2021	A	5	+ chr1 67.95	0.3257
+in-sample R2_LR	a	2025	2025	A	5	+ chr1 67.95	0.4322
+in-sample R2_LR	a	2021	2021	A	5	+ chr1 67.95	0.3620
+in-sample R2_LR	b	2025	2025	A	5	+ chr1 67.95	0.1663
+in-sample R2_LR	b	2021	2021	A	5	+ chr1 67.95	0.0327
+in-sample R2_LR	L	2025	2025	B	5	+ chr1 67.95	0.2714
+in-sample R2_LR	L	2021	2021	B	5	+ chr1 67.95	0.2800
+in-sample R2_LR	a	2025	2025	B	5	+ chr1 67.95	0.3386
+in-sample R2_LR	a	2021	2021	B	5	+ chr1 67.95	0.3173
+in-sample R2_LR	b	2025	2025	B	5	+ chr1 67.95	0.1402
+in-sample R2_LR	b	2021	2021	B	5	+ chr1 67.95	0.0280
+cross-year r2	L	2021	2025	A	5	+ chr1 67.95	0.3990
+cross-year r2	L	2025	2021	A	5	+ chr1 67.95	0.4565
+cross-year r2	a	2021	2025	A	5	+ chr1 67.95	0.3793
+cross-year r2	a	2025	2021	A	5	+ chr1 67.95	0.4895
+cross-year r2	b	2021	2025	A	5	+ chr1 67.95	0.0117
+cross-year r2	b	2025	2021	A	5	+ chr1 67.95	0.1574
+cross-year r2	L	2021	2025	B	5	+ chr1 67.95	0.2375
+cross-year r2	L	2025	2021	B	5	+ chr1 67.95	0.2446
+cross-year r2	a	2021	2025	B	5	+ chr1 67.95	0.2839
+cross-year r2	a	2025	2021	B	5	+ chr1 67.95	0.3289
+cross-year r2	b	2021	2025	B	5	+ chr1 67.95	0.0215
+cross-year r2	b	2025	2021	B	5	+ chr1 67.95	0.1233
+in-sample R2_LR	L	2025	2025	A	6	+ chr8 64.44	0.3674
+in-sample R2_LR	L	2021	2021	A	6	+ chr8 64.44	0.3299
+in-sample R2_LR	a	2025	2025	A	6	+ chr8 64.44	0.4390
+in-sample R2_LR	a	2021	2021	A	6	+ chr8 64.44	0.3669
+in-sample R2_LR	b	2025	2025	A	6	+ chr8 64.44	0.1672
+in-sample R2_LR	b	2021	2021	A	6	+ chr8 64.44	0.0329
+in-sample R2_LR	L	2025	2025	B	6	+ chr8 64.44	0.2823
+in-sample R2_LR	L	2021	2021	B	6	+ chr8 64.44	0.2836
+in-sample R2_LR	a	2025	2025	B	6	+ chr8 64.44	0.3470
+in-sample R2_LR	a	2021	2021	B	6	+ chr8 64.44	0.3215
+in-sample R2_LR	b	2025	2025	B	6	+ chr8 64.44	0.1414
+in-sample R2_LR	b	2021	2021	B	6	+ chr8 64.44	0.0281
+cross-year r2	L	2021	2025	A	6	+ chr8 64.44	0.4002
+cross-year r2	L	2025	2021	A	6	+ chr8 64.44	0.4561
+cross-year r2	a	2021	2025	A	6	+ chr8 64.44	0.3835
+cross-year r2	a	2025	2021	A	6	+ chr8 64.44	0.4967
+cross-year r2	b	2021	2025	A	6	+ chr8 64.44	0.0121
+cross-year r2	b	2025	2021	A	6	+ chr8 64.44	0.1511
+cross-year r2	L	2021	2025	B	6	+ chr8 64.44	0.2379
+cross-year r2	L	2025	2021	B	6	+ chr8 64.44	0.2450
+cross-year r2	a	2021	2025	B	6	+ chr8 64.44	0.2865
+cross-year r2	a	2025	2021	B	6	+ chr8 64.44	0.3349
+cross-year r2	b	2021	2025	B	6	+ chr8 64.44	0.0221
+cross-year r2	b	2025	2021	B	6	+ chr8 64.44	0.1191
+in-sample R2_LR	L	2025	2025	A	7	+ Y1 x SbLAC14	0.3739
+in-sample R2_LR	L	2021	2021	A	7	+ Y1 x SbLAC14	0.3501
+in-sample R2_LR	a	2025	2025	A	7	+ Y1 x SbLAC14	0.4515
+in-sample R2_LR	a	2021	2021	A	7	+ Y1 x SbLAC14	0.3868
+in-sample R2_LR	b	2025	2025	A	7	+ Y1 x SbLAC14	0.1888
+in-sample R2_LR	b	2021	2021	A	7	+ Y1 x SbLAC14	0.0366
+in-sample R2_LR	L	2025	2025	B	7	+ Y1 x SbLAC14	0.2830
+in-sample R2_LR	L	2021	2021	B	7	+ Y1 x SbLAC14	0.2837
+in-sample R2_LR	a	2025	2025	B	7	+ Y1 x SbLAC14	0.3472
+in-sample R2_LR	a	2021	2021	B	7	+ Y1 x SbLAC14	0.3218
+in-sample R2_LR	b	2025	2025	B	7	+ Y1 x SbLAC14	0.1416
+in-sample R2_LR	b	2021	2021	B	7	+ Y1 x SbLAC14	0.0291
+cross-year r2	L	2021	2025	A	7	+ Y1 x SbLAC14	0.4123
+cross-year r2	L	2025	2021	A	7	+ Y1 x SbLAC14	0.4591
+cross-year r2	a	2021	2025	A	7	+ Y1 x SbLAC14	0.3994
+cross-year r2	a	2025	2021	A	7	+ Y1 x SbLAC14	0.5063
+cross-year r2	b	2021	2025	A	7	+ Y1 x SbLAC14	0.0128
+cross-year r2	b	2025	2021	A	7	+ Y1 x SbLAC14	0.1639
+cross-year r2	L	2021	2025	B	7	+ Y1 x SbLAC14	0.2391
+cross-year r2	L	2025	2021	B	7	+ Y1 x SbLAC14	0.2459
+cross-year r2	a	2021	2025	B	7	+ Y1 x SbLAC14	0.2873
+cross-year r2	a	2025	2021	B	7	+ Y1 x SbLAC14	0.3361
+cross-year r2	b	2021	2025	B	7	+ Y1 x SbLAC14	0.0223
+cross-year r2	b	2025	2021	B	7	+ Y1 x SbLAC14	0.1211
+in-sample R2_LR	L	2025	2025	A	8	+ 3 more loci	0.3931
+in-sample R2_LR	L	2021	2021	A	8	+ 3 more loci	0.3580
+in-sample R2_LR	a	2025	2025	A	8	+ 3 more loci	0.4601
+in-sample R2_LR	a	2021	2021	A	8	+ 3 more loci	0.3853
+in-sample R2_LR	b	2025	2025	A	8	+ 3 more loci	0.1698
+in-sample R2_LR	b	2021	2021	A	8	+ 3 more loci	0.0408
+in-sample R2_LR	L	2025	2025	B	8	+ 3 more loci	0.3143
+in-sample R2_LR	L	2021	2021	B	8	+ 3 more loci	0.3191
+in-sample R2_LR	a	2025	2025	B	8	+ 3 more loci	0.3792
+in-sample R2_LR	a	2021	2021	B	8	+ 3 more loci	0.3518
+in-sample R2_LR	b	2025	2025	B	8	+ 3 more loci	0.1504
+in-sample R2_LR	b	2021	2021	B	8	+ 3 more loci	0.0389
+cross-year r2	L	2021	2025	A	8	+ 3 more loci	0.4414
+cross-year r2	L	2025	2021	A	8	+ 3 more loci	0.5025
+cross-year r2	a	2021	2025	A	8	+ 3 more loci	0.4067
+cross-year r2	a	2025	2021	A	8	+ 3 more loci	0.5184
+cross-year r2	b	2021	2025	A	8	+ 3 more loci	0.0116
+cross-year r2	b	2025	2021	A	8	+ 3 more loci	0.1433
+cross-year r2	L	2021	2025	B	8	+ 3 more loci	0.3178
+cross-year r2	L	2025	2021	B	8	+ 3 more loci	0.3356
+cross-year r2	a	2021	2025	B	8	+ 3 more loci	0.3456
+cross-year r2	a	2025	2021	B	8	+ 3 more loci	0.3949
+cross-year r2	b	2021	2025	B	8	+ 3 more loci	0.0222
+cross-year r2	b	2025	2021	B	8	+ 3 more loci	0.1238

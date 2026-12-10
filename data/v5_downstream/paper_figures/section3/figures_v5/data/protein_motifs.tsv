@@ -1,0 +1,5 @@
+gene	motif	pos_aa	note
+LAC14	HWH	101	Cu-binding HxH motif (laccase signature; HCH carries the T1 Cys)
+LAC14	HAH	146	Cu-binding HxH motif (laccase signature; HCH carries the T1 Cys)
+LAC14	HLH	494	Cu-binding HxH motif (laccase signature; HCH carries the T1 Cys)
+LAC14	HCH	553	Cu-binding HxH motif (laccase signature; HCH carries the T1 Cys)
