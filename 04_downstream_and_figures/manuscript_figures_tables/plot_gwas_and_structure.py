@@ -32,7 +32,12 @@ import pandas as pd
 _REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import data_path, fig_path
+from pub_style import (
+    BLACK, C_BLUE, C_GREY, C_TEAL, C_VERM, FULL_W,
+    apply_pub_style, place_panel_labels_column, save_pub,
+)
 
 
 def plot_manhattan() -> None:
@@ -140,20 +145,84 @@ def plot_manhattan() -> None:
         plt.close(fig)
         print("Wrote", out)
 
-    fig, axes = plt.subplots(6, 2, figsize=(15.2, 15.6))
-    for i, (t, y) in enumerate(traits):
-        k, m = data[(t, y)]
-        ymax = max(k.y.max(), m.y.max(), -np.log10(bonf)) * 1.08
-        panel(axes[i, 0], k, "kmer", ymax, f"{name_map[t]} {y}  k-mer", i == 5, i == 5, fs_lab=6.5)
-        panel(axes[i, 1], m, "marker", ymax, f"{name_map[t]} {y}  marker", i == 5, i == 5, fs_lab=6.5)
-    kmer_legend(axes[0, 0])
-    for a in axes[5]:
-        a.set_xlabel("Chromosome", labelpad=26)
-    fig.tight_layout(h_pad=1.6)
-    out_all = fig_path("manhattan_all.pdf")
-    fig.savefig(out_all, dpi=200, bbox_inches="tight")
-    plt.close(fig)
-    print("Wrote", out_all)
+    # ── Helper for strict pub-style Manhattan panels ──────────────────────────
+    kcol_pub = {"bowtie2": "#4A4A4A", "rescued": C_VERM, "graph_only": C_TEAL}
+    mcol_pub = C_BLUE
+    bonf_y = -np.log10(bonf)
+    ylo = 2.8
+
+    def _draw_pub_manhattan(ax, d, kind: str, ymax: float, show_x: bool, show_tri: bool) -> None:
+        if kind == "kmer":
+            for meth in ("bowtie2", "rescued", "graph_only"):
+                s = d[d.method == meth]
+                ax.scatter(
+                    s.x, s.y, s=2.2, color=kcol_pub[meth], alpha=0.65, lw=0,
+                    rasterized=True, zorder={"graph_only": 1, "bowtie2": 2, "rescued": 3}[meth],
+                )
+        else:
+            ax.scatter(d.x, d.y, s=2.2, color=mcol_pub, alpha=0.65, lw=0, rasterized=True, zorder=2)
+            ax.axhline(bonf_y, color=BLACK, ls="--", lw=0.6, zorder=1)
+        for c in chr_len:
+            ax.plot(
+                [off[c], off[c] + chr_len[c]], [ylo, ylo],
+                color=BLACK if c % 2 == 0 else C_GREY,
+                lw=2.4, solid_capstyle="butt", clip_on=False, zorder=0,
+            )
+        ax.set_xlim(0, tot)
+        ax.set_ylim(ylo, ymax)
+        ax.set_xticks([cen[c] for c in chr_len])
+        if show_x:
+            ax.set_xticklabels([str(c) for c in chr_len])
+            ax.set_xlabel("Chromosome")
+        else:
+            ax.set_xticklabels([])
+        if show_tri:
+            for c, p, *_ in loci:
+                ax.plot(off[c] + p, ylo, marker="^", color=BLACK, ms=3.0, clip_on=False, zorder=5)
+        ax.set_ylabel(r"$-\log_{10}\,p$")
+
+    # ── Main Figure 1: 2 marker-GWAS panels (a: L* 2025, b: a* 2021) ──────────
+    apply_pub_style()
+    fig1, ax1 = plt.subplots(2, 1, figsize=(FULL_W, 2.95))
+    fig1.subplots_adjust(left=0.095, right=0.988, top=0.965, bottom=0.125, hspace=0.26)
+    for idx, (t, y) in enumerate((("L", 2025), ("a", 2021))):
+        _, m = data[(t, y)]
+        ymax = max(m.y.max(), bonf_y) * 1.08
+        _draw_pub_manhattan(ax1[idx], m, "marker", ymax, show_x=(idx == 1), show_tri=(idx == 1))
+    place_panel_labels_column(fig1, [(ax1[0], "a"), (ax1[1], "b")], pad_x_pt=4.0)
+    out_main = fig_path("fig1_manhattan_marker.pdf")
+    save_pub(fig1, out_main, out_main.with_suffix(".png"))
+    plt.close(fig1)
+    print("Wrote", out_main)
+
+    # ── Supplementary Fig: remaining 4 marker-GWAS panels ─────────────────────
+    apply_pub_style()
+    rem_traits = [("L", 2021), ("a", 2025), ("b", 2025), ("b", 2021)]
+    fig_mr, ax_mr = plt.subplots(4, 1, figsize=(FULL_W, 5.20))
+    fig_mr.subplots_adjust(left=0.095, right=0.988, top=0.980, bottom=0.070, hspace=0.22)
+    for idx, (t, y) in enumerate(rem_traits):
+        _, m = data[(t, y)]
+        ymax = max(m.y.max(), bonf_y) * 1.08
+        _draw_pub_manhattan(ax_mr[idx], m, "marker", ymax, show_x=(idx == 3), show_tri=(idx == 3))
+    place_panel_labels_column(fig_mr, [(ax_mr[i], chr(ord("a") + i)) for i in range(4)], pad_x_pt=4.0)
+    out_mr = fig_path("supp_manhattan_marker_remaining.pdf")
+    save_pub(fig_mr, out_mr, out_mr.with_suffix(".png"))
+    plt.close(fig_mr)
+    print("Wrote", out_mr)
+
+    # ── Supplementary Fig: all 6 k-mer GWAS panels ────────────────────────────
+    apply_pub_style()
+    fig_km, ax_km = plt.subplots(6, 1, figsize=(FULL_W, 7.20))
+    fig_km.subplots_adjust(left=0.095, right=0.988, top=0.985, bottom=0.055, hspace=0.22)
+    for idx, (t, y) in enumerate(traits):
+        k, _ = data[(t, y)]
+        ymax = max(k.y.max(), bonf_y) * 1.08
+        _draw_pub_manhattan(ax_km[idx], k, "kmer", ymax, show_x=(idx == 5), show_tri=(idx == 5))
+    place_panel_labels_column(fig_km, [(ax_km[i], chr(ord("a") + i)) for i in range(6)], pad_x_pt=4.0)
+    out_km = fig_path("supp_manhattan_kmer_all.pdf")
+    save_pub(fig_km, out_km, out_km.with_suffix(".png"))
+    plt.close(fig_km)
+    print("Wrote", out_km)
 
 
 def plot_pca_marker() -> None:

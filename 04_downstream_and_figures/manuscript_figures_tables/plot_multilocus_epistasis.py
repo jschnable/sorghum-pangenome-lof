@@ -37,6 +37,10 @@ _REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
 from paths import data_path, fig_path
+from pub_style import (
+    BLACK, C_BLUE, C_GRID, C_OCHRE, C_PURPLE, C_TEAL, C_VERM, FULL_W,
+    apply_pub_style, place_panel_label, place_panel_labels_column, save_pub,
+)
 
 SEC5 = data_path("v5_downstream", "paper_figures", "section5_multilocus")
 ML_DATA = SEC5 / "figures" / "data"
@@ -159,101 +163,95 @@ def plot_C2() -> None:
 
 
 def plot_C3() -> None:
-    _base_rc()
-    ink2, grid = "#52514e", "#e6e5e1"
-    col = {"Y1 functional": "#6250d6", "Y1 LoF": "#1baf7a"}
-    ls = {"2025": "-", "2021": (0, (3, 2))}
+    apply_pub_style()
+    col = {"Y1 functional": C_PURPLE, "Y1 LoF": C_TEAL}
+    ls = {"2025": "-", "2021": (0, (3, 1.8))}
     mk = {"2025": "o", "2021": "s"}
-    tname = {"L": "L* (lightness)", "a": "a* (redness)", "b": "b* (yellowness)"}
+    ylabels = {
+        "L": r"Centered $L^*$ BLUE",
+        "a": r"Centered $a^*$ BLUE",
+        "b": r"Centered $b^*$ BLUE",
+    }
     with open(ML_DATA / "fig_C3_Y1xLAC14_cells.tsv") as fh:
         rows = list(csv.DictReader(fh, delimiter="\t"))
 
-    fig, axs = plt.subplots(1, 3, figsize=(7.2, 2.5))
-    for ax, t in zip(axs, "Lab"):
+    fig, axs = plt.subplots(1, 3, figsize=(FULL_W, 2.2))
+    fig.subplots_adjust(left=0.095, right=0.985, top=0.93, bottom=0.22, wspace=0.38)
+    for ax, t, letter in zip(axs, "Lab", ("a", "b", "c")):
         for y1 in ("Y1 functional", "Y1 LoF"):
             for k, yr in enumerate(("2025", "2021")):
                 rr = [r for r in rows if r["trait"] == t and r["year"] == yr and r["y1_class"] == y1]
                 rr.sort(key=lambda r: r["lac14_class"] != "SbLAC14 intact")
-                xs = [0 + (k - 0.5) * 0.12, 1 + (k - 0.5) * 0.12]
+                xs = [0 + (k - 0.5) * 0.14, 1 + (k - 0.5) * 0.14]
                 ys = [float(r["mean_centred_BLUE"]) for r in rr]
                 es = [float(r["se"]) for r in rr]
-                ax.errorbar(xs, ys, yerr=es, color=col[y1], ls=ls[yr], marker=mk[yr], ms=3.8, mec="white", mew=0.6, lw=1.4, capsize=0, elinewidth=0.8)
-        ax.set_xticks([0, 1]); ax.set_xticklabels(["SbLAC14 intact", "SbLAC14 knockout"])
-        ax.set_xlim(-0.6, 1.4); ax.axhline(0, color=grid, lw=0.6, zorder=0)
-        ax.set_title(tname[t], fontsize=7.5)
-        ax.yaxis.grid(True, color=grid, lw=0.5); ax.set_axisbelow(True)
-    axs[0].set_ylabel("Mean BLUE (centered) ± SE")
+                ax.errorbar(
+                    xs, ys, yerr=es, color=col[y1], ls=ls[yr], marker=mk[yr],
+                    ms=3.6, mec="white", mew=0.5, lw=1.2, capsize=0, elinewidth=0.75, zorder=3,
+                )
+        ax.set_xticks([0, 1])
+        ax.set_xticklabels(["Intact", "Knockout"])
+        ax.set_xlabel(r"$\it{SbLAC14}$")
+        ax.set_ylabel(ylabels[t])
+        ax.set_xlim(-0.45, 1.45)
+        ax.axhline(0, color=C_GRID, lw=0.6, zorder=0)
+    for ax, letter in zip(axs, ("a", "b", "c")):
+        place_panel_label(fig, ax, letter)
 
-    def nlab(y1: str) -> str:
-        c = {r["lac14_class"]: r["n"] for r in rows if r["trait"] == "L" and r["year"] == "2025" and r["y1_class"] == y1}
-        return f"(2025 n: {c['SbLAC14 intact']} intact / {c['SbLAC14 knockout']} knockout)"
-
-    handles = [
-        Line2D([], [], color=col["Y1 functional"], lw=1.4, label="Y1 functional " + nlab("Y1 functional")),
-        Line2D([], [], color=col["Y1 LoF"], lw=1.4, label="Y1 any LoF " + nlab("Y1 LoF")),
-        Line2D([], [], color=ink2, ls="-", marker="o", ms=3.5, label="2025"),
-        Line2D([], [], color=ink2, ls=(0, (3, 2)), marker="s", ms=3.5, label="2021"),
-    ]
-    fig.legend(handles=handles, loc="upper center", ncol=4, frameon=False, fontsize=6.3)
-    fig.tight_layout(rect=(0, 0, 1, 0.9))
     out = fig_path("fig_C3_Y1xLAC14.pdf")
-    fig.savefig(out)
+    save_pub(fig, out, out.with_suffix(".png"))
     plt.close(fig)
     print("Wrote", out)
 
 
 def plot_W1() -> None:
-    _base_rc()
-    ink, ink2, grid, surf = "#0b0b0b", "#52514e", "#e6e5e1", "#ffffff"
+    apply_pub_style()
     segc = {
-        "Y1": "#2a78d6", "SbLAC14": "#eb6834", "Tan1/Tan2": "#1baf7a",
-        "chr2, SbF3'H3, chr1, chr8": "#eda100",
+        "Y1": C_BLUE,
+        "SbLAC14": C_VERM,
+        "Tan1/Tan2": C_TEAL,
+        "chr2, SbF3'H3, chr1, chr8": C_OCHRE,
     }
     with open(TAN_DATA / "fig_W1_decomposition.tsv") as fh:
         rows = list(csv.DictReader(fh, delimiter="\t"))
-    cods = [("A_null", "A-null"), ("A_int", "A-int"), ("B", "B")]
+    cods = ["A_null", "A_int", "B"]
     groups = [(t, y) for t in "Lab" for y in ("2025", "2021")]
+    glabels = [f"${t}^*$\n{y}" for t, y in groups]
 
-    fig, axs = plt.subplots(2, 1, figsize=(7.2, 5.8), sharex=False)
-    for ax, (metric, title) in zip(axs, (
-        ("in-sample R2_LR", r"In-sample $R^2_{\mathrm{LR}}$ beyond kinship + 5 PCs"),
-        ("cross-year r2", r"Cross-year $r^2$ (fitted in the other year; year = predicted year)"),
+    fig, axs = plt.subplots(2, 1, figsize=(FULL_W, 3.85), sharex=True)
+    fig.subplots_adjust(left=0.105, right=0.985, top=0.955, bottom=0.135, hspace=0.22)
+    for ax, (metric, ylabel) in zip(axs, (
+        ("in-sample R2_LR", r"In-sample $R^2_{\mathrm{LR}}$"),
+        ("cross-year r2", r"Cross-year $r^2$"),
     )):
-        xt, xl, max_y = [], [], 0.0
+        centers = []
+        max_y = 0.0
         for gi, (t, y) in enumerate(groups):
-            for ci, (cod, lab) in enumerate(cods):
-                x = gi * 3.6 + ci * 1.05
+            base_x = gi * 3.8
+            centers.append(base_x + 1.0)
+            for ci, cod in enumerate(cods):
+                x = base_x + ci * 1.0
                 rr = [r for r in rows if r["metric"] == metric and r["coding"] == cod and r["trait"] == t and r["year"] == y]
                 bottom = 0.0
                 for r in rr:
                     if r["segment"] in segc:
                         h = max(float(r["increment"]), 0.0)
-                        ax.bar(x, h, bottom=bottom, width=0.92, color=segc[r["segment"]], edgecolor=surf, lw=0.6)
+                        ax.bar(x, h, bottom=bottom, width=0.82, color=segc[r["segment"]], edgecolor="white", lw=0.5, zorder=3)
                         bottom += h
                 tot = float([r for r in rr if r["segment"].startswith("chr2")][0]["cumulative"])
                 c6 = float([r for r in rr if r["segment"].startswith("total without")][0]["cumulative"])
-                ax.plot([x - 0.46, x + 0.46], [c6, c6], color=ink, lw=1.0, zorder=4)
-                top_y = max(bottom, tot, c6)
-                max_y = max(max_y, top_y)
-                ax.text(x, top_y + 0.012, f"{tot:.2f}", ha="center", va="bottom", fontsize=5.0, color=ink2)
-                xt.append(x); xl.append(lab)
-        ax.set_xticks(xt); ax.set_xticklabels(xl, fontsize=5.6); ax.tick_params(axis="x", pad=2)
-        for gi, (t, y) in enumerate(groups):
-            ax.annotate(
-                f"{ {'L': 'L*', 'a': 'a*', 'b': 'b*'}[t]} {y}",
-                xy=(gi * 3.6 + 1.05, 0), xycoords=("data", "axes fraction"),
-                xytext=(0, -21), textcoords="offset points", ha="center", fontsize=6.8, color=ink,
-            )
-        ax.set_ylim(0, max_y * 1.13)
-        ax.set_title(title, fontsize=7.3, loc="left", pad=4)
-        ax.yaxis.grid(True, color=grid, lw=0.5); ax.set_axisbelow(True)
-        ax.set_ylabel("Variance explained")
+                ax.plot([x - 0.41, x + 0.41], [c6, c6], color=BLACK, lw=0.9, zorder=4)
+                max_y = max(max_y, bottom, tot, c6)
+        ax.set_xticks(centers)
+        ax.set_xticklabels(glabels)
+        ax.set_xlim(-0.8, (len(groups) - 1) * 3.8 + 2.8)
+        ax.set_ylim(0, np.ceil(max_y * 10 + 0.3) / 10.0)
+        ax.set_ylabel(ylabel)
+    axs[1].set_xlabel("Trait and year")
+    place_panel_labels_column(fig, [(axs[0], "a"), (axs[1], "b")])
 
-    handles = [Patch(color=c, label=k) for k, c in segc.items()] + [Line2D([], [], color=ink, lw=1.0, label="6 core loci, no Tan")]
-    fig.legend(handles=handles, loc="upper center", ncol=5, frameon=False, fontsize=6.3)
-    fig.tight_layout(rect=(0, 0.03, 1, 0.95), h_pad=2.8)
     out = fig_path("fig_W1_decomposition.pdf")
-    fig.savefig(out)
+    save_pub(fig, out, out.with_suffix(".png"))
     plt.close(fig)
     print("Wrote", out)
 

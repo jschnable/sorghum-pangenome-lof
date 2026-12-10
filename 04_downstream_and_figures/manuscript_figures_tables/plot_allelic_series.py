@@ -38,7 +38,12 @@ from scipy import stats
 _REPO_ROOT = Path(__file__).resolve().parents[2]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import data_path, ensure_lib_on_path, fig_path
+from pub_style import (
+    BLACK, C_BLUE, C_GREY, C_LIGHT, C_PURPLE, C_SKY, C_TEAL, C_VERM, FULL_W,
+    apply_pub_style, place_panel_label, place_panel_labels_column, save_pub,
+)
 
 ensure_lib_on_path()
 from lmm_panicle import lmm_lrt
@@ -1009,6 +1014,215 @@ def plot_grin() -> None:
     print("Wrote", out)
 
 
+def plot_fig2_allelic_series() -> None:
+    """Unified Main Figure 2: Y1 (a, b) and SbLAC14 (c, d) gene & protein schematics."""
+    apply_pub_style()
+    col = {
+        "deletion": C_BLUE,
+        "TE_insertion": C_VERM,
+        "splice_deletion": C_TEAL,
+        "stop": C_PURPLE,
+        "frameshift": C_PURPLE,
+        "haplotype_inframe": "#555555",
+        "deletion_functional": C_GREY,
+    }
+    dom_cols = ["#C8DCF0", "#F7D5C4", "#C3E6D8"]
+
+    def rd(fname: str, gene_name: str):
+        with open(SEC3_DATA / fname) as fh:
+            return [dict(r) for r in csv.DictReader(fh, delimiter="\t") if r["gene"] == gene_name]
+
+    fig = plt.figure(figsize=(FULL_W, 4.15))
+    gs = fig.add_gridspec(
+        4, 1, height_ratios=[1.25, 0.85, 1.05, 0.85], hspace=0.58,
+        left=0.06, right=0.98, top=0.96, bottom=0.095,
+    )
+    ax_yg = fig.add_subplot(gs[0, 0])
+    ax_yp = fig.add_subplot(gs[1, 0])
+    ax_lg = fig.add_subplot(gs[2, 0])
+    ax_lp = fig.add_subplot(gs[3, 0])
+
+    def _style_track_axis(ax: plt.Axes) -> None:
+        ax.spines["left"].set_visible(False)
+        ax.set_yticks([])
+
+    def _draw_gene_track(ax: plt.Axes, gene_name: str) -> None:
+        feat = rd("gene_features.tsv", gene_name)
+        alleles = rd("alleles.tsv", gene_name)
+        gene = [f for f in feat if f["feature"] == "gene"][0]
+        g0, g1 = int(gene["start"]), int(gene["end"])
+        origin = 0.0 if gene_name == "Y1" else float(g0)
+        to_kb = lambda bp: (float(bp) - origin) / 1000.0
+        x0, x1 = (0.95, 8.65) if gene_name == "Y1" else (-0.15, (g1 - g0 + 200) / 1000.0)
+        w = x1 - x0
+        cds_h, utr_h = 0.34, 0.18
+
+        _style_track_axis(ax)
+        ax.set_xlim(x0, x1)
+        ax.set_ylim(-0.45, 2.35 if gene_name == "Y1" else 1.45)
+        ax.plot([to_kb(g0), to_kb(g1)], [0, 0], color=BLACK, lw=0.75, zorder=1)
+        for f in feat:
+            a, b = to_kb(f["start"]), to_kb(f["end"])
+            if f["feature"] == "CDS":
+                ax.add_patch(Rectangle((a, -cds_h / 2), b - a, cds_h, fc="#303030", ec="#303030", lw=0.5, zorder=3))
+            elif f["feature"].startswith("UTR"):
+                ax.add_patch(Rectangle((a, -utr_h / 2), b - a, utr_h, fc="white", ec="#303030", lw=0.6, zorder=2))
+        ax.plot([to_kb(g0), to_kb(g0)], [0, 0.55], color=BLACK, lw=0.7)
+        ax.annotate("", xy=(to_kb(g0) + 0.03 * w, 0.55), xytext=(to_kb(g0), 0.55),
+                    arrowprops=dict(arrowstyle="-|>", color=BLACK, lw=0.7, mutation_scale=5))
+
+        for r in alleles:
+            t, a, b, c = r["type"], to_kb(r["start"]), to_kb(r["end"]), col[r["type"]]
+            if t in ("deletion", "deletion_functional"):
+                y = 2.05 if t == "deletion" else 1.45
+                ls = "-" if t == "deletion" else (0, (3, 1.8))
+                ax.plot([a, b], [y, y], color=c, lw=1.4, ls=ls, solid_capstyle="butt")
+                for xx in (a, b):
+                    ax.plot([xx, xx], [y - 0.14, y + 0.05], color=c, lw=1.0)
+            elif t == "haplotype_inframe":
+                y = 1.15
+                ax.add_patch(Rectangle((a, y - 0.06), b - a, 0.12, fc=C_LIGHT, ec="none"))
+                for aa in r["aa_pos"].split(";"):
+                    xx = to_kb(7146 + (int(aa) * 3 - 264))
+                    ax.plot([xx, xx], [y - 0.14, y + 0.14], color=c, lw=0.85)
+            else:
+                gy = cds_h / 2 + 0.42
+                ax.plot([a, a], [cds_h / 2 + 0.02, gy], color=C_GREY, lw=0.55, zorder=1)
+                if t == "TE_insertion":
+                    s_ = 0.011 * w
+                    ax.add_patch(Polygon([[a - s_, gy + 0.25], [a + s_, gy + 0.25], [a, gy]],
+                                         closed=True, fc=c, ec=c, lw=0.4, zorder=4))
+                elif t == "splice_deletion":
+                    ax.plot([a - 0.008 * w, a, a + 0.008 * w], [gy, gy + 0.22, gy], color=c, lw=1.1, zorder=4)
+                else:
+                    ax.plot([a], [gy + 0.06], marker="o", ms=3.8, mfc=c, mec="white", mew=0.45, zorder=4)
+
+        if gene_name == "Y1":
+            ax.set_xticks([1, 2, 3, 4, 5, 6, 7, 8])
+            ax.set_xlabel(r"Position on $\it{Y1}$-rr (kb)")
+        else:
+            ax.set_xticks([0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0])
+            ax.set_xlabel(r"Position from $\it{SbLAC14}$ TSS (kb)")
+
+    def _draw_protein_track(ax: plt.Axes, gene_name: str) -> None:
+        alleles = rd("alleles.tsv", gene_name)
+        dom = rd("protein_domains.tsv", gene_name)
+        mot = rd("protein_motifs.tsv", gene_name)
+        L = int(dom[0]["protein_length_aa"])
+        _style_track_axis(ax)
+        ax.set_xlim(-0.02 * L, 1.02 * L)
+        ax.set_ylim(-0.62, 1.25)
+        ax.add_patch(Rectangle((1, -0.10), L - 1, 0.20, fc=C_LIGHT, ec="none"))
+        for i, d in enumerate(dom):
+            a, b = int(d["start_aa"]), int(d["end_aa"])
+            fc = dom_cols[0] if "MYB" in d["domain"] else dom_cols[i % 3]
+            ax.add_patch(Rectangle((a, -0.25), b - a, 0.50, fc=fc, ec="#666666", lw=0.5))
+        for m in mot:
+            ax.plot([int(m["pos_aa"])], [-0.40], marker="^", ms=3.0, color=BLACK, mec="none")
+        for r in alleles:
+            if r["class"] == "functional":
+                continue
+            c = col[r["type"]]
+            if r["type"] == "haplotype_inframe":
+                for aa in r["aa_pos"].split(";"):
+                    ax.plot([int(aa), int(aa)], [-0.26, -0.50], color=c, lw=0.85)
+                continue
+            if r["aa_pos"] == "":
+                continue
+            p = int(r["aa_pos"])
+            gy = 0.72
+            ax.plot([p, p], [0.25, gy], color=C_GREY, lw=0.55, zorder=2)
+            if r["type"] == "TE_insertion":
+                s_ = 0.011 * L
+                ax.add_patch(Polygon([[p - s_, gy + 0.22], [p + s_, gy + 0.22], [p, gy]],
+                                     closed=True, fc=c, ec=c, lw=0.4, zorder=4))
+            elif r["type"] == "splice_deletion":
+                ax.plot([p - 0.008 * L, p, p + 0.008 * L], [gy, gy + 0.20, gy], color=c, lw=1.1, zorder=4)
+            else:
+                ax.plot([p], [gy + 0.06], marker="o", ms=3.8, mfc=c, mec="white", mew=0.45, zorder=4)
+        ticks = [0, 100, 200, 300, 383] if gene_name == "Y1" else [0, 100, 200, 300, 400, 500, 590]
+        ax.set_xticks(ticks)
+        ax.set_xlabel("Amino acid position")
+
+    _draw_gene_track(ax_yg, "Y1")
+    _draw_protein_track(ax_yp, "Y1")
+    _draw_gene_track(ax_lg, "LAC14")
+    _draw_protein_track(ax_lp, "LAC14")
+
+    for ax, letter in [(ax_yg, "a"), (ax_yp, "b"), (ax_lg, "c"), (ax_lp, "d")]:
+        place_panel_label(fig, ax, letter, x_override_fig=0.015)
+
+    out = fig_path("fig_allelic_series.pdf")
+    save_pub(fig, out, out.with_suffix(".png"))
+    plt.close(fig)
+    print("Wrote", out)
+
+
+def plot_fig3_pooled_vs_snp() -> None:
+    """Unified Main Figure 3: Pooled LoF vs best single SNP across Y1, SbLAC14, Tan1, Tan2, Tannin."""
+    apply_pub_style()
+    with open(SEC3_DATA / "fig_A2_pooled_vs_snp.tsv") as fh:
+        rows_a2 = list(csv.DictReader(fh, delimiter="\t"))
+    with open(TAN_DATA / "fig_T1_pooled_vs_snp.tsv") as fh:
+        rows_t1 = list(csv.DictReader(fh, delimiter="\t"))
+
+    rows_spec = [("L", "2025"), ("L", "2021"), ("a", "2025"), ("a", "2021"), ("b", "2025"), ("b", "2021")]
+    ylabels = [f"${t}^*$ {y}" for t, y in rows_spec][::-1]
+    bonf = -math.log10(7.8e-9)
+    lp = lambda r: -math.log10(float(r["p_lrt"]))
+
+    fig = plt.figure(figsize=(FULL_W, 3.85))
+    gs_outer = fig.add_gridspec(
+        2, 1, height_ratios=[1.0, 1.0], hspace=0.40,
+        left=0.115, right=0.985, top=0.96, bottom=0.11,
+    )
+    gs_top = gs_outer[0].subgridspec(1, 2, wspace=0.18)
+    gs_bot = gs_outer[1].subgridspec(1, 3, wspace=0.18)
+
+    ax_a = fig.add_subplot(gs_top[0, 0])
+    ax_b = fig.add_subplot(gs_top[0, 1], sharey=ax_a)
+    ax_c = fig.add_subplot(gs_bot[0, 0])
+    ax_d = fig.add_subplot(gs_bot[0, 1], sharey=ax_c)
+    ax_e = fig.add_subplot(gs_bot[0, 2], sharey=ax_c)
+
+    def _draw_dotpanel(ax: plt.Axes, rows_all, g: str, xmax: float, show_ytick_labels: bool) -> None:
+        for k, (tr, yr) in enumerate(rows_spec):
+            y = len(rows_spec) - 1 - k
+            rr = [r for r in rows_all if r["gene"] == g and r["trait"] == tr and r["year"] == yr]
+            singles = [r for r in rr if r["model"] == "single_allele"]
+            ax.plot([lp(r) for r in singles], [y] * len(singles), ls="none", marker="|", ms=5.5, mew=0.85, color=C_GREY, zorder=2)
+            pool = next(r for r in rr if r["model"] == "pooled")
+            snp = next(r for r in rr if r["model"] == "best_snp")
+            ax.plot([lp(snp), lp(pool)], [y, y], color=C_LIGHT, lw=1.1, zorder=1)
+            ax.plot([lp(snp)], [y], marker="D", ms=4.2, mfc="white", mec=C_VERM, mew=1.1, ls="none", zorder=3)
+            ax.plot([lp(pool)], [y], marker="o", ms=4.8, mfc=C_BLUE, mec="white", mew=0.6, ls="none", zorder=4)
+        ax.axvline(bonf, color=BLACK, lw=0.6, ls="--", zorder=1)
+        ax.set_yticks(range(len(rows_spec)))
+        if show_ytick_labels:
+            ax.set_yticklabels(ylabels)
+        else:
+            ax.tick_params(axis="y", labelleft=False)
+        ax.set_xlim(0, xmax)
+        ax.set_ylim(-0.55, len(rows_spec) - 0.45)
+        ax.set_xlabel(r"$-\log_{10}\,p$ (LRT)")
+
+    _draw_dotpanel(ax_a, rows_a2, "Y1", 95.0, True)
+    _draw_dotpanel(ax_b, rows_a2, "LAC14", 15.5, False)
+    _draw_dotpanel(ax_c, rows_t1, "Tan1", 22.0, True)
+    _draw_dotpanel(ax_d, rows_t1, "Tan2", 22.0, False)
+    _draw_dotpanel(ax_e, rows_t1, "Tannin", 22.0, False)
+
+    place_panel_labels_column(fig, [(ax_a, "a"), (ax_c, "c")], pad_x_pt=5.5)
+    place_panel_label(fig, ax_b, "b", pad_x_pt=5.5)
+    place_panel_label(fig, ax_d, "d", pad_x_pt=5.5)
+    place_panel_label(fig, ax_e, "e", pad_x_pt=5.5)
+
+    out = fig_path("fig_pooled_vs_snp.pdf")
+    save_pub(fig, out, out.with_suffix(".png"))
+    plt.close(fig)
+    print("Wrote", out)
+
+
 TARGETS = {
     "A1": plot_A1,
     "A2": plot_A2,
@@ -1019,6 +1233,8 @@ TARGETS = {
     "T2": plot_T2,
     "T3": plot_T3,
     "grin": plot_grin,
+    "fig2": plot_fig2_allelic_series,
+    "fig3": plot_fig3_pooled_vs_snp,
 }
 
 
