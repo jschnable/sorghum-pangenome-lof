@@ -24,7 +24,7 @@ import matplotlib.colors as mcolors
 import matplotlib.pyplot as plt
 from matplotlib.collections import PatchCollection
 from matplotlib.gridspec import GridSpec
-from matplotlib.patches import Polygon
+from matplotlib.patches import Polygon, Wedge
 import numpy as np
 import pandas as pd
 from scipy.cluster.hierarchy import dendrogram
@@ -45,7 +45,7 @@ apply_pub_style()
 ORIG_DIR = data_path("v5_downstream", "paper_figures", "section3", "origins_fig")
 ALLELE_ORDER = {
     "Y1":      ["y1-ww", "RTx430", "Copia", "acc41del", "ins7759"],
-    "Tan1":    ["tan1-a", "tan1-c", "tan1-b", "tan1-dZL"],
+    "Tan1":    ["tan1-a", "tan1-c", "tan1-b"],
     "Tan2":    ["tan2-a", "ex1del415", "LTR1417", "tan2-b"],
     "SbLAC14": ["Q216*", "W102*", "Q459*", "A250fs", "K514*", "12-kb Ty3"],
 }
@@ -70,7 +70,7 @@ def load_alleles(samples: list[str]) -> dict[str, pd.Series]:
         index=samples,
     )
     for g, cols in [
-        ("Tan1", [("tan1-a", "tan1-a"), ("tan1-c", "tan1-c"), ("tan1-b", "tan1-b"), ("tan1-dZL", "tan1-dZL")]),
+        ("Tan1", [("tan1-a", "tan1-a"), ("tan1-c", "tan1-c"), ("tan1-dZL", "tan1-c"), ("tan1-b", "tan1-b")]),
         ("Tan2", [("tan2-a", "tan2-a"), ("tan2-ex1del415", "ex1del415"), ("tan2-LTR1417", "LTR1417"), ("tan2-b", "tan2-b")]),
     ]:
         vals = []
@@ -249,10 +249,10 @@ def main() -> None:
             ax_pca.set_xticklabels(["−0.05", "0", "0.05"])
             ax_pca.set_xlabel(f"PC1 ({pca_var['PC1']:.1f}%)")
 
-        # ── Col 3: Minimalist Old-World Africa + Asia Map (same allele colors) ──
+        # ── Col 3: Minimalist Old-World Africa + Asia Map (country pie charts incl. Intact) ──
         ax_map.add_collection(PatchCollection(
             [Polygon(p) for p in map_polys],
-            facecolor="#EAECEF", edgecolor="#FFFFFF", linewidth=0.32, zorder=1,
+            facecolor="#F1F3F5", edgecolor="#FFFFFF", linewidth=0.32, zorder=1,
         ))
         ax_map.set_xlim(-20, 126)
         ax_map.set_ylim(-36, 44)
@@ -266,33 +266,47 @@ def main() -> None:
         ax_map.set_yticks([-30, 0, 30])
         ax_map.set_yticklabels(["30°S", "0°", "30°N"])
 
-        by_ctry: dict[str, list[tuple[str, int, float, float]]] = {}
-        for a in al_order:
-            lines = s_al[s_al == a].index
-            ctrys = passp.reindex(lines)["country"].dropna()
-            for ctry, cnt in ctrys.value_counts().items():
-                if ctry in ctry_xy:
-                    lon, lat = ctry_xy[ctry]["lon"], ctry_xy[ctry]["lat"]
-                    if -20 <= lon <= 126 and -36 <= lat <= 44:
-                        by_ctry.setdefault(ctry, []).append((a, int(cnt), lon, lat))
+        ctry_all = passp.reindex(samples)["country"]
+        pie_rows = []
+        for ctry, tot_c in ctry_all.value_counts().items():
+            if int(tot_c) < 3 or ctry not in ctry_xy:
+                continue
+            lon, lat = ctry_xy[ctry]["lon"], ctry_xy[ctry]["lat"]
+            if not (-20 <= lon <= 126 and -36 <= lat <= 44):
+                continue
+            sub_al = s_al[ctry_all == ctry]
+            slices = []
+            for a in al_order:
+                c_a = int((sub_al == a).sum())
+                if c_a > 0:
+                    slices.append((a, c_a, al_colors[a]))
+            c_int = int((sub_al == "Intact").sum())
+            if c_int > 0:
+                slices.append(("Intact", c_int, "#C8CFD6"))
+            pie_rows.append((ctry, int(tot_c), lon, lat, slices))
 
-        for ctry, items in by_ctry.items():
-            items.sort(key=lambda x: -x[1])
-            k = len(items)
-            for j, (a, cnt, lon, lat) in enumerate(items):
-                if k == 1:
-                    dx, dy = 0.0, 0.0
-                else:
-                    ang = 2.0 * np.pi * j / k + 0.4
-                    rad = 2.6 if k <= 3 else 3.4
-                    dx, dy = rad * np.cos(ang), rad * np.sin(ang)
-                ax_map.scatter(
-                    lon + dx, lat + dy,
-                    s=8.0 + 3.6 * cnt,
-                    color=al_colors[a], alpha=0.86,
-                    edgecolor="#FFFFFF", linewidth=0.50,
-                    zorder=3 + (len(al_order) - al_order.index(a)) * 0.1,
-                )
+        pie_rows.sort(key=lambda x: -x[1])
+        for rank, (ctry, tot_c, lon, lat, slices) in enumerate(pie_rows):
+            rad = min(1.45 + 0.44 * np.sqrt(tot_c), 6.8)
+            z0 = 3.0 + rank * 0.04
+            if len(slices) == 1:
+                ax_map.add_patch(Wedge(
+                    (lon, lat), rad, 0, 360, facecolor=slices[0][2],
+                    edgecolor="#FFFFFF", linewidth=0.50, zorder=z0,
+                ))
+            else:
+                theta = 90.0
+                for _, cnt, col_s in slices:
+                    dth = 360.0 * (cnt / tot_c)
+                    ax_map.add_patch(Wedge(
+                        (lon, lat), rad, theta - dth, theta, facecolor=col_s,
+                        edgecolor="#FFFFFF", linewidth=0.35, zorder=z0,
+                    ))
+                    theta -= dth
+            ax_map.add_patch(Wedge(
+                (lon, lat), rad, 0, 360, facecolor="none",
+                edgecolor="#333333", linewidth=0.32, zorder=z0 + 0.02,
+            ))
 
         panel_pairs.append((ax_tree, chr(ord("a") + row)))
 

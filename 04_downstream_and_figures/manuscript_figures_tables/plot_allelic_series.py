@@ -41,7 +41,7 @@ if str(_REPO_ROOT) not in sys.path:
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import data_path, ensure_lib_on_path, fig_path
 from pub_style import (
-    BLACK, C_BLUE, C_GREY, C_LIGHT, C_PURPLE, C_SKY, C_TEAL, C_VERM, FULL_W,
+    BLACK, C_BLUE, C_GREY, C_LIGHT, C_OCHRE, C_PURPLE, C_SKY, C_TEAL, C_VERM, FULL_W,
     apply_pub_style, place_panel_label, place_panel_labels_column, save_pub,
 )
 
@@ -1015,142 +1015,342 @@ def plot_grin() -> None:
 
 
 def plot_fig2_allelic_series() -> None:
-    """Unified Main Figure 2: Y1 (a, b) and SbLAC14 (c, d) gene & protein schematics."""
+    """Unified Main Figure 2: Row-aligned allele gene tracks (left) paired 1-to-1 with
+    true-color 2025 seed lightness distributions (right) across Y1, Tan1, Tan2, and SbLAC14."""
     apply_pub_style()
-    col = {
-        "deletion": C_BLUE,
-        "TE_insertion": C_VERM,
-        "splice_deletion": C_TEAL,
-        "stop": C_PURPLE,
-        "frameshift": C_PURPLE,
-        "haplotype_inframe": "#555555",
-        "deletion_functional": C_GREY,
+    rng = np.random.default_rng(42)
+
+    # Exact same allele order & palette as Main Figure 3 (plot_allele_origins.py);
+    # tan1-c merges the canonical 1-bp (tan1-c) and 2-bp homopolymer (tan1-dZL) stop-loss
+    # deletions that arose on the same ancestral haplotype.
+    allele_order = {
+        "Y1":      ["y1-ww", "RTx430", "Copia", "acc41del", "ins7759"],
+        "Tan1":    ["tan1-a", "tan1-c", "tan1-b"],
+        "Tan2":    ["tan2-a", "ex1del415", "LTR1417", "tan2-b"],
+        "SbLAC14": ["Q216*", "W102*", "Q459*", "A250fs", "K514*", "12-kb Ty3"],
     }
-    dom_cols = ["#C8DCF0", "#F7D5C4", "#C3E6D8"]
+    pal = [C_BLUE, C_VERM, C_TEAL, C_OCHRE, C_PURPLE, "#D16BA5"]
+    intact_col = "#D5D9DE"
+    cds_dark, cds_ghost, cds_ghost_ec = "#36404A", "#D7DCE1", "#AEB6BF"
+    utr_fill, utr_edge, intron_col = "#F1F3F5", "#7B848E", "#7B848E"
 
-    def rd(fname: str, gene_name: str):
-        with open(SEC3_DATA / fname) as fh:
-            return [dict(r) for r in csv.DictReader(fh, delimiter="\t") if r["gene"] == gene_name]
+    def _lab_to_srgb(L: np.ndarray, a: np.ndarray, b: np.ndarray) -> np.ndarray:
+        fy = (L + 16.0) / 116.0
+        fx, fz = a / 500.0 + fy, fy - b / 200.0
+        delta = 6.0 / 29.0
+        finv = lambda t: np.where(t > delta, t**3, 3.0 * (delta**2) * (t - 4.0 / 29.0))
+        X, Y, Z = 0.95047 * finv(fx), 1.00000 * finv(fy), 1.08883 * finv(fz)
+        r_lin = 3.2404542 * X - 1.5371385 * Y - 0.4985314 * Z
+        g_lin = -0.9692660 * X + 1.8760108 * Y + 0.0415560 * Z
+        b_lin = 0.0556434 * X - 0.2040259 * Y + 1.0572252 * Z
+        gamma = lambda u: np.where(
+            np.clip(u, 0.0, 1.0) <= 0.0031308,
+            12.92 * np.clip(u, 0.0, 1.0),
+            1.055 * (np.clip(u, 0.0, 1.0) ** (1.0 / 2.4)) - 0.055,
+        )
+        return np.column_stack([gamma(r_lin), gamma(g_lin), gamma(b_lin)])
 
-    fig = plt.figure(figsize=(FULL_W, 4.15))
-    gs = fig.add_gridspec(
-        4, 1, height_ratios=[1.25, 0.85, 1.05, 0.85], hspace=0.58,
-        left=0.06, right=0.98, top=0.96, bottom=0.095,
+    p6 = pd.read_csv(
+        data_path("gwas_panicle_lab_v24_20261114", "pheno_lab6_v24.tsv"), sep="\t"
+    ).set_index("genotype")
+    p25 = p6.dropna(subset=["seed_L_NE2025", "seed_a_NE2025", "seed_b_NE2025"]).copy()
+    samples = p25.index.tolist()
+
+    ind = pd.read_csv(
+        data_path("v5_downstream", "paper_figures", "section3", "results_v5", "allele_indicators_916.tsv"),
+        sep="\t",
+    ).set_index("line")
+    tan = pd.read_csv(
+        data_path("v5_downstream", "paper_figures", "section3", "tan1_tan2", "results_v5", "tan_calls_916.tsv"),
+        sep="\t",
+    ).set_index("line")
+
+    alleles_25: dict[str, pd.Series] = {}
+    y1_map = {"y1ww": "y1-ww", "rtx430": "RTx430", "copia": "Copia", "acc41del": "acc41del", "ins7759": "ins7759"}
+    alleles_25["Y1"] = pd.Series(
+        [y1_map.get(ind.at[s, "y1_class_v2"], "Intact") if s in ind.index else "Intact" for s in samples],
+        index=samples,
     )
-    ax_yg = fig.add_subplot(gs[0, 0])
-    ax_yp = fig.add_subplot(gs[1, 0])
-    ax_lg = fig.add_subplot(gs[2, 0])
-    ax_lp = fig.add_subplot(gs[3, 0])
+    for g, cols in [
+        ("Tan1", [("tan1-a", "tan1-a"), ("tan1-c", "tan1-c"), ("tan1-dZL", "tan1-c"), ("tan1-b", "tan1-b")]),
+        ("Tan2", [("tan2-a", "tan2-a"), ("tan2-ex1del415", "ex1del415"), ("tan2-LTR1417", "LTR1417"), ("tan2-b", "tan2-b")]),
+    ]:
+        vals = []
+        for s in samples:
+            lab = "Intact"
+            if s in tan.index:
+                for col, nm in cols:
+                    if col in tan.columns and str(tan.at[s, col]) == "carrier":
+                        lab = nm
+                        break
+            vals.append(lab)
+        alleles_25[g] = pd.Series(vals, index=samples)
 
-    def _style_track_axis(ax: plt.Axes) -> None:
-        ax.spines["left"].set_visible(False)
-        ax.set_yticks([])
+    lac_cols = [
+        ("lac14_Q216", "Q216*"), ("lac14_W102", "W102*"), ("lac14_Q459", "Q459*"),
+        ("lac14_A250fs", "A250fs"), ("lac14_K514", "K514*"), ("lac14_ins12kb", "12-kb Ty3"),
+    ]
+    vals_l = []
+    for s in samples:
+        lab = "Intact"
+        if s in ind.index:
+            for col, nm in lac_cols:
+                if ind.at[s, col] == 1:
+                    lab = nm
+                    break
+        vals_l.append(lab)
+    alleles_25["SbLAC14"] = pd.Series(vals_l, index=samples)
 
-    def _draw_gene_track(ax: plt.Axes, gene_name: str) -> None:
-        feat = rd("gene_features.tsv", gene_name)
-        alleles = rd("alleles.tsv", gene_name)
-        gene = [f for f in feat if f["feature"] == "gene"][0]
-        g0, g1 = int(gene["start"]), int(gene["end"])
-        origin = 0.0 if gene_name == "Y1" else float(g0)
-        to_kb = lambda bp: (float(bp) - origin) / 1000.0
-        x0, x1 = (0.95, 8.65) if gene_name == "Y1" else (-0.15, (g1 - g0 + 200) / 1000.0)
-        w = x1 - x0
-        cds_h, utr_h = 0.34, 0.18
+    gf_yl = pd.read_csv(SEC3_DATA / "gene_features.tsv", sep="\t")
+    gf_tan = pd.read_csv(TAN_DATA / "tan_gene_features.tsv", sep="\t")
+    # True conserved 2-exon Tan1 gene structure (Exon 1 CDS + 1,457-bp conserved GT..AG 3'-UTR intron + Exon 2 3'-UTR)
+    tan1_true = pd.DataFrame([
+        {"gene": "Tan1", "feature": "gene", "start": 64847431, "end": 64851131},
+        {"gene": "Tan1", "feature": "UTR5", "start": 64847431, "end": 64847476},
+        {"gene": "Tan1", "feature": "CDS",  "start": 64847477, "end": 64848548},
+        {"gene": "Tan1", "feature": "UTR3", "start": 64850010, "end": 64851131},
+    ])
+    feats_map = {
+        "Y1": gf_yl[gf_yl["gene"] == "Y1"],
+        "Tan1": tan1_true,
+        "Tan2": gf_tan[gf_tan["gene"] == "Tan2"],
+        "SbLAC14": gf_yl[gf_yl["gene"] == "LAC14"],
+    }
+    lesions_map = {
+        "Y1": {
+            "y1-ww":    {"type": "deletion",          "start": 1283, "end": 4500},
+            "RTx430":   {"type": "haplotype_inframe", "start": 7351, "end": 7735, "aa_ticks": [157, 172, 198, 285]},
+            "Copia":    {"type": "TE_insertion",      "start": 7484, "end": 7484},
+            "acc41del": {"type": "splice_deletion",   "start": 7131, "end": 7171},
+            "ins7759":  {"type": "TE_insertion",      "start": 7759, "end": 7762},
+        },
+        "Tan1": {
+            "tan1-a": {"type": "frameshift", "start": 64848051, "end": 64848051},
+            "tan1-c": {"type": "stoploss",   "start": 64848548, "end": 64848548, "ext_start": 64850010, "ext_kb": 0.14},
+            "tan1-b": {"type": "frameshift", "start": 64848395, "end": 64848404},
+        },
+        "Tan2": {
+            "tan2-a":    {"type": "frameshift",   "start": 8022887, "end": 8022887},
+            "ex1del415": {"type": "deletion",     "start": 8014976, "end": 8015390},
+            "LTR1417":   {"type": "TE_insertion", "start": 8022846, "end": 8022846},
+            "tan2-b":    {"type": "frameshift",   "start": 8022644, "end": 8022644},
+        },
+        "SbLAC14": {
+            "Q216*":     {"type": "stop",         "start": 60907582, "end": 60907582},
+            "W102*":     {"type": "stop",         "start": 60907242, "end": 60907242},
+            "Q459*":     {"type": "stop",         "start": 60908311, "end": 60908311},
+            "A250fs":    {"type": "frameshift",   "start": 60907684, "end": 60907684},
+            "K514*":     {"type": "stop",         "start": 60908476, "end": 60908476},
+            "12-kb Ty3": {"type": "TE_insertion", "start": 60908367, "end": 60908367},
+        },
+    }
 
-        _style_track_axis(ax)
-        ax.set_xlim(x0, x1)
-        ax.set_ylim(-0.45, 2.35 if gene_name == "Y1" else 1.45)
-        ax.plot([to_kb(g0), to_kb(g1)], [0, 0], color=BLACK, lw=0.75, zorder=1)
-        for f in feat:
-            a, b = to_kb(f["start"]), to_kb(f["end"])
-            if f["feature"] == "CDS":
-                ax.add_patch(Rectangle((a, -cds_h / 2), b - a, cds_h, fc="#303030", ec="#303030", lw=0.5, zorder=3))
-            elif f["feature"].startswith("UTR"):
-                ax.add_patch(Rectangle((a, -utr_h / 2), b - a, utr_h, fc="white", ec="#303030", lw=0.6, zorder=2))
-        ax.plot([to_kb(g0), to_kb(g0)], [0, 0.55], color=BLACK, lw=0.7)
-        ax.annotate("", xy=(to_kb(g0) + 0.03 * w, 0.55), xytext=(to_kb(g0), 0.55),
-                    arrowprops=dict(arrowstyle="-|>", color=BLACK, lw=0.7, mutation_scale=5))
+    def _draw_utr3_arrow(ax, x0, x1, y, h, tip_w, fc, ec):
+        tw = min(tip_w, 0.45 * (x1 - x0))
+        xs = x1 - tw
+        ax.add_patch(Polygon(
+            [[x0, y - h / 2], [xs, y - h / 2], [x1, y], [xs, y + h / 2], [x0, y + h / 2]],
+            closed=True, fc=fc, ec=ec, lw=0.45, zorder=2,
+        ))
 
-        for r in alleles:
-            t, a, b, c = r["type"], to_kb(r["start"]), to_kb(r["end"]), col[r["type"]]
-            if t in ("deletion", "deletion_functional"):
-                y = 2.05 if t == "deletion" else 1.45
-                ls = "-" if t == "deletion" else (0, (3, 1.8))
-                ax.plot([a, b], [y, y], color=c, lw=1.4, ls=ls, solid_capstyle="butt")
-                for xx in (a, b):
-                    ax.plot([xx, xx], [y - 0.14, y + 0.05], color=c, lw=1.0)
-            elif t == "haplotype_inframe":
-                y = 1.15
-                ax.add_patch(Rectangle((a, y - 0.06), b - a, 0.12, fc=C_LIGHT, ec="none"))
-                for aa in r["aa_pos"].split(";"):
-                    xx = to_kb(7146 + (int(aa) * 3 - 264))
-                    ax.plot([xx, xx], [y - 0.14, y + 0.14], color=c, lw=0.85)
-            else:
-                gy = cds_h / 2 + 0.42
-                ax.plot([a, a], [cds_h / 2 + 0.02, gy], color=C_GREY, lw=0.55, zorder=1)
-                if t == "TE_insertion":
-                    s_ = 0.011 * w
-                    ax.add_patch(Polygon([[a - s_, gy + 0.25], [a + s_, gy + 0.25], [a, gy]],
-                                         closed=True, fc=c, ec=c, lw=0.4, zorder=4))
-                elif t == "splice_deletion":
-                    ax.plot([a - 0.008 * w, a, a + 0.008 * w], [gy, gy + 0.22, gy], color=c, lw=1.1, zorder=4)
-                else:
-                    ax.plot([a], [gy + 0.06], marker="o", ms=3.8, mfc=c, mec="white", mew=0.45, zorder=4)
+    def _draw_track(ax, y, g0_kb, g1_kb, utr5, cds, utr3, span_w, lesion, col, to_kb):
+        cds_h, utr_h, tip_w = 0.36, 0.21, 0.022 * span_w
+        del_a = del_b = trunc_x = None
+        if lesion is not None:
+            t = lesion["type"]
+            if t == "deletion":
+                del_a, del_b = to_kb(lesion["start"]), to_kb(lesion["end"])
+                trunc_x = del_b
+            elif t in ("stop", "frameshift", "TE_insertion", "splice_deletion"):
+                trunc_x = to_kb(lesion["start"])
 
-        if gene_name == "Y1":
-            ax.set_xticks([1, 2, 3, 4, 5, 6, 7, 8])
-            ax.set_xlabel(r"Position on $\it{Y1}$-rr (kb)")
+        if del_a is not None:
+            if g0_kb < del_a:
+                ax.plot([g0_kb, del_a], [y, y], color=intron_col, lw=0.65, zorder=1)
+            if del_b < g1_kb:
+                ax.plot([del_b, g1_kb], [y, y], color=cds_ghost_ec, lw=0.65, zorder=1)
+        elif trunc_x is None:
+            ax.plot([g0_kb, g1_kb], [y, y], color=intron_col, lw=0.65, zorder=1)
         else:
-            ax.set_xticks([0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0])
-            ax.set_xlabel(r"Position from $\it{SbLAC14}$ TSS (kb)")
+            ax.plot([g0_kb, min(trunc_x, g1_kb)], [y, y], color=intron_col, lw=0.65, zorder=1)
+            if trunc_x < g1_kb:
+                ax.plot([max(trunc_x, g0_kb), g1_kb], [y, y], color=cds_ghost_ec, lw=0.65, zorder=1)
 
-    def _draw_protein_track(ax: plt.Axes, gene_name: str) -> None:
-        alleles = rd("alleles.tsv", gene_name)
-        dom = rd("protein_domains.tsv", gene_name)
-        mot = rd("protein_motifs.tsv", gene_name)
-        L = int(dom[0]["protein_length_aa"])
-        _style_track_axis(ax)
-        ax.set_xlim(-0.02 * L, 1.02 * L)
-        ax.set_ylim(-0.62, 1.25)
-        ax.add_patch(Rectangle((1, -0.10), L - 1, 0.20, fc=C_LIGHT, ec="none"))
-        for i, d in enumerate(dom):
-            a, b = int(d["start_aa"]), int(d["end_aa"])
-            fc = dom_cols[0] if "MYB" in d["domain"] else dom_cols[i % 3]
-            ax.add_patch(Rectangle((a, -0.25), b - a, 0.50, fc=fc, ec="#666666", lw=0.5))
-        for m in mot:
-            ax.plot([int(m["pos_aa"])], [-0.40], marker="^", ms=3.0, color=BLACK, mec="none")
-        for r in alleles:
-            if r["class"] == "functional":
-                continue
-            c = col[r["type"]]
-            if r["type"] == "haplotype_inframe":
-                for aa in r["aa_pos"].split(";"):
-                    ax.plot([int(aa), int(aa)], [-0.26, -0.50], color=c, lw=0.85)
-                continue
-            if r["aa_pos"] == "":
-                continue
-            p = int(r["aa_pos"])
-            gy = 0.72
-            ax.plot([p, p], [0.25, gy], color=C_GREY, lw=0.55, zorder=2)
-            if r["type"] == "TE_insertion":
-                s_ = 0.011 * L
-                ax.add_patch(Polygon([[p - s_, gy + 0.22], [p + s_, gy + 0.22], [p, gy]],
-                                     closed=True, fc=c, ec=c, lw=0.4, zorder=4))
-            elif r["type"] == "splice_deletion":
-                ax.plot([p - 0.008 * L, p, p + 0.008 * L], [gy, gy + 0.20, gy], color=c, lw=1.1, zorder=4)
-            else:
-                ax.plot([p], [gy + 0.06], marker="o", ms=3.8, mfc=c, mec="white", mew=0.45, zorder=4)
-        ticks = [0, 100, 200, 300, 383] if gene_name == "Y1" else [0, 100, 200, 300, 400, 500, 590]
-        ax.set_xticks(ticks)
-        ax.set_xlabel("Amino acid position")
+        def clip_del(a, b):
+            if del_a is None:
+                return [(a, b)]
+            segs = []
+            if a < del_a:
+                segs.append((a, min(b, del_a)))
+            if b > del_b:
+                segs.append((max(a, del_b), b))
+            return [(u, v) for u, v in segs if v > u]
 
-    _draw_gene_track(ax_yg, "Y1")
-    _draw_protein_track(ax_yp, "Y1")
-    _draw_gene_track(ax_lg, "LAC14")
-    _draw_protein_track(ax_lp, "LAC14")
+        for a, b in utr5:
+            for u, v in clip_del(a, b):
+                ax.add_patch(Rectangle((u, y - utr_h / 2), v - u, utr_h, fc=utr_fill, ec=utr_edge, lw=0.45, zorder=2))
+        min_vis = 0.005 * span_w
+        for a, b in cds:
+            for u, v in clip_del(a, b):
+                u_v, v_v = (0.5 * (u + v) - 0.5 * min_vis, 0.5 * (u + v) + 0.5 * min_vis) if (v - u < min_vis) else (u, v)
+                if trunc_x is None or v <= trunc_x:
+                    ax.add_patch(Rectangle((u_v, y - cds_h / 2), v_v - u_v, cds_h, fc=cds_dark, ec=cds_dark, lw=0.25, zorder=3))
+                elif u >= trunc_x:
+                    ax.add_patch(Rectangle((u_v, y - cds_h / 2), v_v - u_v, cds_h, fc=cds_ghost, ec=cds_ghost_ec, lw=0.35, zorder=3))
+                else:
+                    ax.add_patch(Rectangle((u_v, y - cds_h / 2), trunc_x - u_v, cds_h, fc=cds_dark, ec=cds_dark, lw=0.25, zorder=3))
+                    ax.add_patch(Rectangle((trunc_x, y - cds_h / 2), v_v - trunc_x, cds_h, fc=cds_ghost, ec=cds_ghost_ec, lw=0.35, zorder=3))
+        for a, b in utr3:
+            for u, v in clip_del(a, b):
+                _draw_utr3_arrow(ax, u, v, y, utr_h, tip_w, utr_fill, utr_edge if trunc_x is None else cds_ghost_ec)
 
-    for ax, letter in [(ax_yg, "a"), (ax_yp, "b"), (ax_lg, "c"), (ax_lp, "d")]:
-        place_panel_label(fig, ax, letter, x_override_fig=0.015)
+        if lesion is None:
+            return
+        t = lesion["type"]
+        if t == "deletion":
+            ax.add_patch(Rectangle((del_a, y - cds_h * 0.44), del_b - del_a, cds_h * 0.88, fc=col, alpha=0.14, ec="none", zorder=2))
+            ax.plot([del_a, del_b], [y, y], color=col, lw=1.2, ls=(0, (2.2, 1.5)), zorder=5)
+            for xx in (del_a, del_b):
+                ax.plot([xx, xx], [y - cds_h * 0.52, y + cds_h * 0.52], color=col, lw=1.2, zorder=6)
+        elif t == "TE_insertion":
+            px = to_kb(lesion["start"])
+            w_tri, h_tri = 0.015 * span_w, 0.28
+            ax.plot([px, px], [y - cds_h * 0.50, y + cds_h * 0.50], color=col, lw=1.0, zorder=5)
+            ax.add_patch(Polygon(
+                [[px - w_tri, y + cds_h * 0.44 + h_tri], [px + w_tri, y + cds_h * 0.44 + h_tri], [px, y + cds_h * 0.10]],
+                closed=True, fc=col, ec=BLACK, lw=0.4, zorder=7,
+            ))
+        elif t == "splice_deletion":
+            a, b = to_kb(lesion["start"]), to_kb(lesion["end"])
+            mid, hw = 0.5 * (a + b), max(0.5 * (b - a), 0.009 * span_w)
+            u, v = mid - hw, mid + hw
+            ax.add_patch(Rectangle((u, y - cds_h * 0.48), v - u, cds_h * 0.96, fc="white", ec="none", zorder=4))
+            ax.add_patch(Rectangle((u, y - cds_h * 0.44), v - u, cds_h * 0.88, fc=col, alpha=0.22, ec="none", zorder=5))
+            ax.plot([u, v], [y, y], color=col, lw=1.2, ls=(0, (1.8, 1.2)), zorder=6)
+            for xx in (u, v):
+                ax.plot([xx, xx], [y - cds_h * 0.54, y + cds_h * 0.54], color=col, lw=1.25, zorder=7)
+        elif t == "haplotype_inframe":
+            a, b = to_kb(lesion["start"]), to_kb(lesion["end"])
+            ax.add_patch(Rectangle((a, y - cds_h / 2), b - a, cds_h, fc=col, alpha=0.35, ec="none", zorder=4))
+            for aa in lesion["aa_ticks"]:
+                xx = to_kb(7146 + (aa * 3 - 264))
+                ax.plot([xx, xx], [y - cds_h * 0.56, y + cds_h * 0.56], color=col, lw=1.1, zorder=6)
+        elif t == "stoploss":
+            px = to_kb(lesion["start"])
+            ext_start = to_kb(lesion["ext_start"])
+            ax.plot([px, px], [y - cds_h * 0.56, y + cds_h * 0.56], color=col, lw=1.25, zorder=6)
+            ax.add_patch(Rectangle((ext_start, y - cds_h * 0.42), lesion["ext_kb"], cds_h * 0.84, fc=col, ec=BLACK, lw=0.35, zorder=5))
+        else:
+            px = to_kb(lesion["start"])
+            ax.plot([px, px], [y - cds_h * 0.52, y + cds_h * 0.62], color=col, lw=1.15, zorder=6)
+            ax.plot([px], [y + cds_h * 0.68], marker="o", ms=3.5, mfc=col, mec=BLACK, mew=0.35, zorder=7)
+
+    genes = ["Y1", "Tan1", "Tan2", "SbLAC14"]
+    row_weights = [6.0, 4.0, 5.0, 7.0]
+    fig = plt.figure(figsize=(FULL_W, 5.95), facecolor="white")
+    top_y, bot_y, row_gap = 0.972, 0.072, 0.056
+    avail_h = (top_y - bot_y) - row_gap * (len(genes) - 1)
+    heights = [avail_h * (w / sum(row_weights)) for w in row_weights]
+    left_g, width_g = 0.062, 0.478
+    left_p, width_p = 0.652, 0.333
+
+    cur_top = top_y
+    row_axes = []
+    for idx, (g, h) in enumerate(zip(genes, heights)):
+        y0 = cur_top - h
+        ax_g = fig.add_axes([left_g, y0, width_g, h])
+        ax_p = fig.add_axes([left_p, y0, width_p, h])
+        al_list = allele_order[g]
+        col_map = {al: pal[i] for i, al in enumerate(al_list)}
+
+        # Left gene panel
+        feats = feats_map[g]
+        g_row = feats[feats["feature"] == "gene"].iloc[0]
+        g0, g1 = int(g_row["start"]), int(g_row["end"])
+        if g == "Y1":
+            to_kb = lambda x: x / 1000.0
+            xmin, xmax, xticks = 1.0, 8.6, [1, 2, 3, 4, 5, 6, 7, 8]
+        else:
+            to_kb = lambda x, _g0=g0: (x - _g0) / 1000.0
+            L_kb = (g1 - g0) / 1000.0
+            xmin, xmax = -0.03 * L_kb, 1.04 * L_kb
+            xticks = [0, 1, 2, 3] if g == "Tan1" else ([0, 2, 4, 6, 8, 9] if g == "Tan2" else [0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0])
+        span_w = xmax - xmin
+        utr5 = [(to_kb(int(r["start"])), to_kb(int(r["end"]))) for _, r in feats[feats["feature"] == "UTR5"].iterrows()]
+        cds = [(to_kb(int(r["start"])), to_kb(int(r["end"]))) for _, r in feats[feats["feature"] == "CDS"].iterrows()]
+        utr3 = [(to_kb(int(r["start"])), to_kb(int(r["end"]))) for _, r in feats[feats["feature"] == "UTR3"].iterrows()]
+        order = ["Intact"] + al_list
+        y_pos_arr = np.arange(len(order))[::-1]
+
+        ax_g.set_xlim(xmin, xmax)
+        ax_g.set_ylim(-0.65, len(order) - 0.35)
+        ax_g.spines["left"].set_visible(False)
+        ax_g.spines["top"].set_visible(False)
+        ax_g.spines["right"].set_visible(False)
+        ax_g.set_yticks([])
+        ax_g.set_xticks(xticks)
+        ax_g.set_xlabel("Position (kb)", labelpad=2.0)
+        ax_g.set_ylabel(g, fontstyle="italic", labelpad=5.0)
+        for yp, al in zip(y_pos_arr, order):
+            ax_g.axhline(yp, color="#F2F4F6", lw=0.45, zorder=0)
+            _draw_track(
+                ax_g, float(yp), to_kb(g0), to_kb(g1), utr5, cds, utr3, span_w,
+                lesions_map[g].get(al), intact_col if al == "Intact" else col_map[al], to_kb,
+            )
+
+        # Right true-color 2025 L* strip panel
+        if g == "Tan1":
+            mask = alleles_25["Tan2"] == "Intact"
+        elif g == "Tan2":
+            mask = alleles_25["Tan1"] == "Intact"
+        else:
+            mask = pd.Series(True, index=p25.index)
+        df_sub, al_ser = p25.loc[mask], alleles_25[g].loc[mask]
+        ax_p.axvline(float(df_sub.loc[al_ser == "Intact", "seed_L_NE2025"].mean()), color="#888888", ls="--", lw=0.6, zorder=1)
+        rgb_df = pd.DataFrame(
+            _lab_to_srgb(df_sub["seed_L_NE2025"].to_numpy(), df_sub["seed_a_NE2025"].to_numpy(), df_sub["seed_b_NE2025"].to_numpy()),
+            index=df_sub.index, columns=["r", "g", "b"],
+        )
+        for yp, al in zip(y_pos_arr, order):
+            ax_p.axhline(yp, color="#F2F4F6", lw=0.45, zorder=0)
+            sub_idx = al_ser.index[al_ser == al]
+            vals = df_sub.loc[sub_idx, "seed_L_NE2025"].to_numpy()
+            if len(vals) == 0:
+                continue
+            jit = rng.uniform(-0.23, 0.23, size=len(vals))
+            ax_p.scatter(
+                vals, np.full_like(vals, yp, dtype=float) + jit,
+                c=rgb_df.loc[sub_idx].to_numpy(), s=7.2, edgecolors="#333333", linewidths=0.2, alpha=0.82, zorder=2,
+            )
+            q25, q75 = np.percentile(vals, [25, 75])
+            ax_p.plot([q25, q75], [yp, yp], color=BLACK, lw=1.05, zorder=4)
+            ax_p.plot([float(np.mean(vals))], [yp], marker="D", ms=4.3,
+                      mfc=intact_col if al == "Intact" else col_map[al], mec=BLACK, mew=0.5, zorder=5)
+
+        ax_p.set_xlim(20, 77)
+        ax_p.set_ylim(-0.65, len(order) - 0.35)
+        ax_p.set_yticks(y_pos_arr)
+        ax_p.set_yticklabels(order)
+        ax_p.set_xticks([25, 40, 55, 70])
+        if idx == len(genes) - 1:
+            ax_p.set_xlabel(r"Seed lightness ($L^*$)", labelpad=2.5)
+        else:
+            ax_p.set_xticklabels([])
+
+        row_axes.append((ax_g, ax_p, chr(ord("a") + idx)))
+        cur_top = y0 - row_gap
+
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    cx_vals = [
+        0.5 * (ax_g.yaxis.label.get_window_extent(renderer).x0 + ax_g.yaxis.label.get_window_extent(renderer).x1)
+        for ax_g, _, _ in row_axes
+    ]
+    col_cx_fig = (sum(cx_vals) / len(cx_vals)) / fig.bbox.width
+    for ax_g, ax_p, letter in row_axes:
+        t = place_panel_label(fig, ax_p, letter, ylabel_artist=ax_g.yaxis.label, pad_x_pt=4.0)
+        t.set_x(col_cx_fig)
+        t.set_ha("center")
 
     out = fig_path("fig_allelic_series.pdf")
     save_pub(fig, out, out.with_suffix(".png"))
