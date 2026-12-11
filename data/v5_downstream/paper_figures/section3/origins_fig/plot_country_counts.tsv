@@ -1,0 +1,113 @@
+gene	allele	country	region	n_carriers	n_panel_country	lon	lat
+Y1	y1-ww	India	South Asia	64	151	79.358105	22.686852
+Y1	y1-ww	Sudan	Sudan / Ethiopia / Horn	59	102	29.260657	16.330746
+Y1	y1-ww	Ethiopia	Sudan / Ethiopia / Horn	32	129	39.0886	8.032795
+Y1	y1-ww	Nigeria	West Africa	31	124	7.50322	9.439799
+Y1	y1-ww	United States	Americas	30	147	-97.482602	39.538479
+Y1	y1-ww	Uganda	East Africa (Uganda/Kenya/Tanzania)	16	27	32.948555	1.972589
+Y1	y1-ww	Mali	West Africa	11	15	-2.038455	18.692713
+Y1	y1-ww	Japan	East Asia	6	12	138.44217	36.142538
+Y1	y1-ww	Kenya	East Africa (Uganda/Kenya/Tanzania)	6	16	37.907632	0.549043
+Y1	y1-ww	Zimbabwe	Southern Africa	5	15	29.925444	-18.91164
+Y1	y1-ww	Senegal	West Africa	4	6	-14.778586	15.138125
+Y1	y1-ww	Burkina Faso	West Africa	3	7	-1.36388	12.673048
+Y1	y1-ww	Niger	West Africa	3	6	9.504356	17.446195
+Y1	y1-ww	Tanzania	East Africa (Uganda/Kenya/Tanzania)	2	7	34.959183	-6.051866
+Y1	y1-ww	Chad	Central Africa	2	4	18.645041	15.142959
+Y1	y1-ww	Malawi	Southern Africa	1	3	33.608082	-13.386737
+Y1	y1-ww	Nicaragua	Americas	1	1	-85.069347	12.670697
+Y1	y1-ww	Zambia	Southern Africa	1	2	26.395298	-14.660804
+Y1	y1-ww	Jamaica	other	1	2	-77.318767	18.137124
+Y1	y1-ww	South Africa	Southern Africa	1	19	23.665734	-29.708776
+Y1	y1-ww	Mexico	Americas	1	2	-102.289448	23.919988
+Y1	y1-ww	El Salvador	Americas	1	1	-88.890124	13.685371
+Y1	y1-ww	Venezuela	Americas	1	1	-64.599381	7.182476
+Y1	y1-ww	Guatemala	Americas	1	1	-90.497134	14.982133
+Y1	y1-ww	Brazil	Americas	1	1	-49.55945	-12.098687
+Y1	y1-ww	China	East Asia	1	9	106.337289	32.498178
+Y1	y1-ww	Democratic Republic of the Congo	Central Africa	1	2	23.458829	-1.858167
+Y1	y1-ww	Honduras	Americas	1	1	-86.887604	14.794801
+Y1	y1-ww	(not recorded)		36	83		
+Y1	Copia exon-3 ins	United States	Americas	21	147	-97.482602	39.538479
+Y1	Copia exon-3 ins	India	South Asia	16	151	79.358105	22.686852
+Y1	Copia exon-3 ins	South Africa	Southern Africa	6	19	23.665734	-29.708776
+Y1	Copia exon-3 ins	Tanzania	East Africa (Uganda/Kenya/Tanzania)	4	7	34.959183	-6.051866
+Y1	Copia exon-3 ins	Nigeria	West Africa	4	124	7.50322	9.439799
+Y1	Copia exon-3 ins	Sudan	Sudan / Ethiopia / Horn	4	102	29.260657	16.330746
+Y1	Copia exon-3 ins	Botswana	Southern Africa	4	6	24.179216	-22.102634
+Y1	Copia exon-3 ins	Ethiopia	Sudan / Ethiopia / Horn	2	129	39.0886	8.032795
+Y1	Copia exon-3 ins	Kenya	East Africa (Uganda/Kenya/Tanzania)	2	16	37.907632	0.549043
+Y1	Copia exon-3 ins	Japan	East Asia	2	12	138.44217	36.142538
+Y1	Copia exon-3 ins	Zimbabwe	Southern Africa	2	15	29.925444	-18.91164
+Y1	Copia exon-3 ins	Nepal	South Asia	1	1	83.639914	28.297925
+Y1	Copia exon-3 ins	Mexico	Americas	1	2	-102.289448	23.919988
+Y1	Copia exon-3 ins	Peru	Americas	1	1	-72.90016	-12.976679
+Y1	Copia exon-3 ins	Congo	Central Africa	1	1	15.9005	0.142331
+Y1	Copia exon-3 ins	Zambia	Southern Africa	1	2	26.395298	-14.660804
+Y1	Copia exon-3 ins	Eswatini	Southern Africa	1	1	31.467264	-26.533676
+Y1	Copia exon-3 ins	Niger	West Africa	1	6	9.504356	17.446195
+Y1	Copia exon-3 ins	Senegal	West Africa	1	6	-14.778586	15.138125
+Y1	Copia exon-3 ins	(not recorded)		9	83		
+Y1	RTx430 haplotype	Nigeria	West Africa	47	124	7.50322	9.439799
+Y1	RTx430 haplotype	United States	Americas	25	147	-97.482602	39.538479
+Y1	RTx430 haplotype	Mali	West Africa	4	15	-2.038455	18.692713
+Y1	RTx430 haplotype	Sudan	Sudan / Ethiopia / Horn	3	102	29.260657	16.330746
+Y1	RTx430 haplotype	South Africa	Southern Africa	3	19	23.665734	-29.708776
+Y1	RTx430 haplotype	Burkina Faso	West Africa	2	7	-1.36388	12.673048
+Y1	RTx430 haplotype	Ethiopia	Sudan / Ethiopia / Horn	1	129	39.0886	8.032795
+Y1	RTx430 haplotype	Tanzania	East Africa (Uganda/Kenya/Tanzania)	1	7	34.959183	-6.051866
+Y1	RTx430 haplotype	Niger	West Africa	1	6	9.504356	17.446195
+Y1	RTx430 haplotype	Uganda	East Africa (Uganda/Kenya/Tanzania)	1	27	32.948555	1.972589
+Y1	RTx430 haplotype	Kenya	East Africa (Uganda/Kenya/Tanzania)	1	16	37.907632	0.549043
+Y1	RTx430 haplotype	Egypt	North Africa / Middle East	1	2	29.445837	26.186173
+Y1	RTx430 haplotype	Ghana	West Africa	1	1	-1.036941	7.717639
+Y1	RTx430 haplotype	Gambia	West Africa	1	1	-14.998318	13.641721
+Y1	RTx430 haplotype	(not recorded)		3	83		
+Y1	acc41del	India	South Asia	11	151	79.358105	22.686852
+Y1	acc41del	United States	Americas	3	147	-97.482602	39.538479
+Y1	acc41del	(not recorded)		6	83		
+Y1	ins7759	Ethiopia	Sudan / Ethiopia / Horn	7	129	39.0886	8.032795
+Y1	ins7759	Sudan	Sudan / Ethiopia / Horn	1	102	29.260657	16.330746
+Y1	ins7759	Senegal	West Africa	1	6	-14.778586	15.138125
+Y1	ins7759	China	East Asia	1	9	106.337289	32.498178
+Y1	ins7759	India	South Asia	1	151	79.358105	22.686852
+Y1	ins7759	United States	Americas	1	147	-97.482602	39.538479
+Y1	ins7759	(not recorded)		1	83		
+SbLAC14	Q216*	Sudan	Sudan / Ethiopia / Horn	14	102	29.260657	16.330746
+SbLAC14	Q216*	United States	Americas	6	147	-97.482602	39.538479
+SbLAC14	Q216*	Uganda	East Africa (Uganda/Kenya/Tanzania)	6	27	32.948555	1.972589
+SbLAC14	Q216*	Kenya	East Africa (Uganda/Kenya/Tanzania)	5	16	37.907632	0.549043
+SbLAC14	Q216*	South Africa	Southern Africa	3	19	23.665734	-29.708776
+SbLAC14	Q216*	Japan	East Asia	3	12	138.44217	36.142538
+SbLAC14	Q216*	India	South Asia	3	151	79.358105	22.686852
+SbLAC14	Q216*	Nigeria	West Africa	2	124	7.50322	9.439799
+SbLAC14	Q216*	Malawi	Southern Africa	1	3	33.608082	-13.386737
+SbLAC14	Q216*	Tanzania	East Africa (Uganda/Kenya/Tanzania)	1	7	34.959183	-6.051866
+SbLAC14	Q216*	Mali	West Africa	1	15	-2.038455	18.692713
+SbLAC14	Q216*	Burkina Faso	West Africa	1	7	-1.36388	12.673048
+SbLAC14	Q216*	China	East Asia	1	9	106.337289	32.498178
+SbLAC14	Q216*	French Equatorial Africa	Central Africa	1	1	15.9005	0.142331
+SbLAC14	Q216*	(not recorded)		6	83		
+SbLAC14	Q199*	(not recorded)		1	83		
+SbLAC14	W102*	Ethiopia	Sudan / Ethiopia / Horn	7	129	39.0886	8.032795
+SbLAC14	W102*	Uganda	East Africa (Uganda/Kenya/Tanzania)	4	27	32.948555	1.972589
+SbLAC14	W102*	South Africa	Southern Africa	3	19	23.665734	-29.708776
+SbLAC14	W102*	Zimbabwe	Southern Africa	2	15	29.925444	-18.91164
+SbLAC14	W102*	India	South Asia	2	151	79.358105	22.686852
+SbLAC14	W102*	Kenya	East Africa (Uganda/Kenya/Tanzania)	1	16	37.907632	0.549043
+SbLAC14	W102*	Tanzania	East Africa (Uganda/Kenya/Tanzania)	1	7	34.959183	-6.051866
+SbLAC14	W102*	Democratic Republic of the Congo	Central Africa	1	2	23.458829	-1.858167
+SbLAC14	W102*	Congo	Central Africa	1	1	15.9005	0.142331
+SbLAC14	W102*	Somalia	Sudan / Ethiopia / Horn	1	1	45.19238	3.568925
+SbLAC14	W102*	Nigeria	West Africa	1	124	7.50322	9.439799
+SbLAC14	W102*	(not recorded)		0	83		
+SbLAC14	A250fs	Ethiopia	Sudan / Ethiopia / Horn	8	129	39.0886	8.032795
+SbLAC14	A250fs	(not recorded)		0	83		
+SbLAC14	ins12kb exon 2	China	East Asia	5	9	106.337289	32.498178
+SbLAC14	ins12kb exon 2	(not recorded)		0	83		
+SbLAC14	K514*	Ethiopia	Sudan / Ethiopia / Horn	5	129	39.0886	8.032795
+SbLAC14	K514*	Eswatini	Southern Africa	1	1	31.467264	-26.533676
+SbLAC14	K514*	(not recorded)		0	83		
+SbLAC14	Q459*	India	South Asia	15	151	79.358105	22.686852
+SbLAC14	Q459*	United States	Americas	3	147	-97.482602	39.538479
+SbLAC14	Q459*	(not recorded)		0	83		

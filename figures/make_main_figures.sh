@@ -30,6 +30,7 @@ echo "SORGHUM_FIGURES_DIR = $SORGHUM_FIGURES_DIR"
 
 python3 "$SCRIPTS/plot_gwas_and_structure.py" manhattan
 python3 "$SCRIPTS/plot_allelic_series.py" fig2 fig3
+python3 "$SCRIPTS/plot_allele_origins.py"
 python3 "$SCRIPTS/plot_multilocus_epistasis.py" C3 W1
 python3 "$SCRIPTS/build_fig7_expr_and_skato.py"
 python3 "$SCRIPTS/build_fig6_census_overview.py"

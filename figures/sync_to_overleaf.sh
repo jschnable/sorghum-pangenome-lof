@@ -27,6 +27,7 @@ copied=0
 for pdf in \
   "$HERE"/rendered/fig1_manhattan_marker.pdf \
   "$HERE"/rendered/fig_allelic_series.pdf \
+  "$HERE"/rendered/fig_allele_origins.pdf \
   "$HERE"/rendered/fig_pooled_vs_snp.pdf \
   "$HERE"/rendered/fig_lof_validation.pdf \
   "$HERE"/rendered/fig_census_gwas.pdf \
