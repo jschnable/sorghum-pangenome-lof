@@ -17,16 +17,18 @@ Clone the Overleaf repo as a **sibling directory** (`../overleaf_draft`), **neve
 
 ```text
 ../sorghum-pangenome-lof/          # THIS REPO (code, lightweight data/, figures, tests)
-├── 01_gwas_kmer/                  # BLUEs, PANICLE LOCO GWAS, k-mer GWAS, missingness/SV audits
+├── 00_upstream_provenance/        # Upstream HPC VCF build/audits, k-mer table/pangenome, focal LoF calls, kallisto
+├── 01_gwas_kmer/                  # 2021/2025 BLUEs & H2/h2, PANICLE LOCO GWAS, M_eff GEC, k-mer GWAS, missingness/SV
 ├── 02_ancestral_models/           # 8-grass outgroup synteny & ancestral gene models
 ├── 03_lof_census/                 # 108-assembly genome-wide LoF census & 916-line k-mer recount
 ├── 04_downstream_and_figures/     # Downstream statistical analyses, tables, and figure scripts
 │   ├── lib/                       # Shared PANICLE LOCO LMM & trans-expression libraries
-│   ├── allelic_series/            # Y1, SbLAC14, Tan1, Tan2 allelic-series models
+│   ├── section1_qc/               # All 16 v4 (916-line) Section 1 QC supplementary figure scripts
+│   ├── allelic_series/            # Y1, SbLAC14, Tan1, Tan2 models + origins/ (allele maps, haplotypes, composition)
 │   ├── multilocus_epistasis/      # Multi-locus, tannin, and Y1 x SbLAC14 scale-invariance models
 │   ├── candidate_followups/       # R, chr6, chr8, GRIN, Rhodes 2017 follow-ups
 │   ├── expression_validation/     # 659-line leaf RNA-seq, NMD, and local-eQTL validation
-│   └── manuscript_figures_tables/ # pub_style.py + plot_* / build_fig* / build_manuscript_tables.py
+│   └── manuscript_figures_tables/ # pub_style.py + plot_* / build_fig* / build_manuscript_tables.py / make_suppdata2_*
 ├── data/                          # Curated lightweight (< 25 MB total) tables for offline figure/stats runs
 ├── figures/                       # One-command offline figure regeneration + Overleaf sync
 │   ├── rendered/                  # Milestone vector PDFs & 300-dpi PNGs (Main Figs 1–5 + key Supp Figs)
@@ -65,7 +67,8 @@ This repository is intentionally kept **< 50 MB total** so Waqar, James, and the
 - **What NEVER goes into git (lives on UNL HCC Swan, readable by `schnablelab` group):**
   - Raw Ultima CRAMs (~5 TB): `/work/schnablelab/jschnable/sorghum_ultima/`
   - 108-assembly pangenome graph, GFA/GBZ, assemblies, and k-mer tables: `/work/schnablelab/jschnable/SorghumPanGenome/`
-  - Full GWAS outputs, 58 MB k-mer Manhattan dumps (`kmer_seed_*.tsv.gz`), 30 MB full `gene_level_all.tsv.gz`, LOCO kinship caches, LoF census intermediates, and VCFs: `/work/schnablelab/jschnable/WaqarKmerGWAS/` and `/work/schnablelab/jschnable/shared_vcfs/`
+  - Full workstation downstream mirror (`v5_downstream`, `v4_downstream`, `v4_lof_calls`, `blues_v24`, `blues_seed_traits`, `gwas_panicle_lab_v24_20261114`, `gwas_panicle_v24_20261114`, `kmer_gwas_v5_20261116`, `candidate_followup`, `paper_figures`, `literature`, `comparative_v6`, `rv_clean_20261207`): `/work/schnablelab/jschnable/WaqarKmerGWAS/workstation_mirror/` (point `SORGHUM_DATA_DIR` here on Swan!)
+  - Full GWAS outputs, LoF census intermediates (`lof_census_v6B`), and shared filtered VCFs: `/work/schnablelab/jschnable/WaqarKmerGWAS/` and `/work/schnablelab/jschnable/shared_vcfs/`
   - SRA staging & conversion scripts: `/work/schnablelab/jschnable/sra_upload_20261208/`
   - *(Note: `/work/schnablelab/jschnable` is `drwx--s--x` so `schnablelab` members can traverse directly into the project subdirectories above by full path and copy/read freely without listing unrelated directories.)*
 
