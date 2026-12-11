@@ -35,8 +35,8 @@ if str(_REPO_ROOT) not in sys.path:
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from paths import data_path, fig_path
 from pub_style import (
-    BLACK, C_BLUE, C_GREY, C_TEAL, C_VERM, FULL_W,
-    apply_pub_style, place_panel_labels_column, save_pub,
+    BLACK, C_BLUE, C_GREY, C_PURPLE, C_TEAL, C_VERM, FULL_W,
+    apply_pub_style, place_panel_label, place_panel_labels_column, save_pub,
 )
 
 
@@ -187,23 +187,193 @@ def plot_manhattan() -> None:
                 ax.plot(off[c] + p, ylo, marker="^", color=BLACK, ms=3.0, clip_on=False, zorder=5)
         ax.set_ylabel(r"$-\log_{10}\,p$")
 
-    # ── Main Figure 1: 2 marker-GWAS panels (a: L* 2025, b: a* 2021) ──────────
+    # ── Main Figure 1: 2025-unified 3-panel figure ────────────────────────────
+    #   a (top-left):  2025 seed color space (L* vs a*, true perceptual sRGB)
+    #   b (bottom):    2025 Miami plot (L* up blue, a* down vermilion)
+    #   c (top-right): chr1 Y1 conditional zoom (a* 2025 uncond vs + lead SNP)
+    def _lab_to_srgb(L: np.ndarray, a: np.ndarray, b: np.ndarray) -> np.ndarray:
+        fy = (L + 16.0) / 116.0
+        fx = a / 500.0 + fy
+        fz = fy - b / 200.0
+        delta = 6.0 / 29.0
+        finv = lambda t: np.where(t > delta, t**3, 3.0 * (delta**2) * (t - 4.0 / 29.0))
+        X, Y, Z = 0.95047 * finv(fx), 1.00000 * finv(fy), 1.08883 * finv(fz)
+        r_lin = 3.2404542 * X - 1.5371385 * Y - 0.4985314 * Z
+        g_lin = -0.9692660 * X + 1.8760108 * Y + 0.0415560 * Z
+        b_lin = 0.0556434 * X - 0.2040259 * Y + 1.0572252 * Z
+        gamma = lambda u: np.where(
+            np.clip(u, 0.0, 1.0) <= 0.0031308,
+            12.92 * np.clip(u, 0.0, 1.0),
+            1.055 * (np.clip(u, 0.0, 1.0) ** (1.0 / 2.4)) - 0.055,
+        )
+        return np.column_stack([gamma(r_lin), gamma(g_lin), gamma(b_lin)])
+
+    def _add_break_slashes(ax_hi, ax_lo, size_x=0.007, size_y_hi=0.075, size_y_lo=0.035):
+        kw = dict(color=BLACK, lw=0.75, clip_on=False, zorder=10)
+        ax_hi.plot((-size_x, size_x), (-size_y_hi, size_y_hi), transform=ax_hi.transAxes, **kw)
+        ax_lo.plot((-size_x, size_x), (1.0 - size_y_lo, 1.0 + size_y_lo), transform=ax_lo.transAxes, **kw)
+
     apply_pub_style()
-    fig1, ax1 = plt.subplots(2, 1, figsize=(FULL_W, 2.95))
-    fig1.subplots_adjust(left=0.095, right=0.988, top=0.965, bottom=0.125, hspace=0.26)
-    for idx, (t, y) in enumerate((("L", 2025), ("a", 2021))):
-        _, m = data[(t, y)]
-        ymax = max(m.y.max(), bonf_y) * 1.08
-        _draw_pub_manhattan(ax1[idx], m, "marker", ymax, show_x=(idx == 1), show_tri=(idx == 1))
-    place_panel_labels_column(fig1, [(ax1[0], "a"), (ax1[1], "b")], pad_x_pt=4.0)
+    p6 = pd.read_csv(
+        data_path("gwas_panicle_lab_v24_20261114", "pheno_lab6_v24.tsv"), sep="\t"
+    )
+    p25 = p6.dropna(subset=["seed_L_NE2025", "seed_a_NE2025", "seed_b_NE2025"]).copy()
+    y1z = pd.read_csv(v5data / "y1_cond_zoom_chr1.tsv.gz", sep="\t")
+    _, mL25 = data[("L", 2025)]
+    _, ma25 = data[("a", 2025)]
+
+    fig1 = plt.figure(figsize=(FULL_W, 5.05), facecolor="white")
+    ax_a = fig1.add_axes([0.092, 0.665, 0.315, 0.295])
+    ax_c = fig1.add_axes([0.505, 0.665, 0.478, 0.295])
+
+    left_b, width_b = 0.092, 0.891
+    h_cap_top, h_gap_br, h_main_top = 0.068, 0.012, 0.148
+    h_chr_gap, h_main_bot, h_cap_bot = 0.020, 0.148, 0.072
+    y_bot_cap = 0.085
+    y_bot_main = y_bot_cap + h_cap_bot + h_gap_br
+    y_top_main = y_bot_main + h_main_bot + h_chr_gap
+    y_top_cap = y_top_main + h_main_top + h_gap_br
+
+    ax_b_tcap = fig1.add_axes([left_b, y_top_cap, width_b, h_cap_top])
+    ax_b_tmain = fig1.add_axes([left_b, y_top_main, width_b, h_main_top])
+    ax_b_bmain = fig1.add_axes([left_b, y_bot_main, width_b, h_main_bot])
+    ax_b_bcap = fig1.add_axes([left_b, y_bot_cap, width_b, h_cap_bot])
+
+    # Panel a: 2025 true-color seed space (n = 879)
+    rgb25 = _lab_to_srgb(
+        p25["seed_L_NE2025"].to_numpy(),
+        p25["seed_a_NE2025"].to_numpy(),
+        p25["seed_b_NE2025"].to_numpy(),
+    )
+    order25 = np.argsort(p25["seed_L_NE2025"].to_numpy())
+    ax_a.scatter(
+        p25["seed_a_NE2025"].to_numpy()[order25],
+        p25["seed_L_NE2025"].to_numpy()[order25],
+        c=rgb25[order25], s=14, edgecolors="#333333", linewidths=0.25, alpha=0.92, zorder=2,
+    )
+    ax_a.set_xlim(2, 35)
+    ax_a.set_ylim(20, 77)
+    ax_a.set_xticks([5, 15, 25, 35])
+    ax_a.set_yticks([20, 35, 50, 65, 75])
+    ax_a.set_xlabel(r"Seed redness ($a^*$)")
+    ax_a.set_ylabel(r"Seed lightness ($L^*$)")
+
+    # Panel b: 2025 Miami plot (L* up blue, a* down vermilion)
+    y_lo_cut, y_break_lo = 2.8, 13.5
+    y_break_hi_t, y_top_max = 24.0, 42.0
+    y_break_hi_b, y_bot_max = 24.0, 55.0
+
+    mL_cap = mL25[mL25["y"] >= y_break_hi_t]
+    ax_b_tmain.scatter(mL25["x"], mL25["y"], s=2.4, color=C_BLUE, alpha=0.72, lw=0, rasterized=True, zorder=2)
+    ax_b_tcap.scatter(mL_cap["x"], mL_cap["y"], s=2.4, color=C_BLUE, alpha=0.72, lw=0, rasterized=True, zorder=2)
+    ax_b_tmain.axhline(bonf_y, color=BLACK, ls="--", lw=0.65, zorder=3)
+    ax_b_tcap.set_xlim(0, tot)
+    ax_b_tcap.set_ylim(y_break_hi_t, y_top_max)
+    ax_b_tcap.set_yticks([30, 40])
+    ax_b_tcap.spines["bottom"].set_visible(False)
+    ax_b_tcap.set_xticks([])
+    ax_b_tmain.set_xlim(0, tot)
+    ax_b_tmain.set_ylim(y_lo_cut, y_break_lo)
+    ax_b_tmain.set_yticks([5, 10])
+    ax_b_tmain.spines["bottom"].set_visible(False)
+    ax_b_tmain.set_xticks([])
+
+    ma_cap = ma25[ma25["y"] >= y_break_hi_b]
+    ax_b_bmain.scatter(ma25["x"], ma25["y"], s=2.4, color=C_VERM, alpha=0.72, lw=0, rasterized=True, zorder=2)
+    ax_b_bcap.scatter(ma_cap["x"], ma_cap["y"], s=2.4, color=C_VERM, alpha=0.72, lw=0, rasterized=True, zorder=2)
+    ax_b_bmain.axhline(bonf_y, color=BLACK, ls="--", lw=0.65, zorder=3)
+    ax_b_bmain.set_xlim(0, tot)
+    ax_b_bmain.set_ylim(y_break_lo, y_lo_cut)
+    ax_b_bmain.set_yticks([5, 10])
+    ax_b_bmain.spines["bottom"].set_visible(False)
+    ax_b_bmain.set_xticks([])
+    ax_b_bcap.set_xlim(0, tot)
+    ax_b_bcap.set_ylim(y_bot_max, y_break_hi_b)
+    ax_b_bcap.set_yticks([30, 50])
+    ax_b_bcap.set_xticks([cen[c] for c in chr_len])
+    ax_b_bcap.set_xticklabels([str(c) for c in chr_len])
+    ax_b_bcap.set_xlabel("Chromosome")
+
+    _add_break_slashes(ax_b_tcap, ax_b_tmain, size_x=0.007, size_y_hi=0.075, size_y_lo=0.035)
+    _add_break_slashes(ax_b_bmain, ax_b_bcap, size_x=0.007, size_y_hi=0.035, size_y_lo=0.075)
+
+    ax_bar = fig1.add_axes([left_b, y_bot_main + h_main_bot, width_b, h_chr_gap], facecolor="none")
+    ax_bar.set_xlim(0, tot)
+    ax_bar.set_ylim(-1.0, 1.0)
+    ax_bar.axis("off")
+    for c in chr_len:
+        ax_bar.plot(
+            [off[c], off[c] + chr_len[c]], [0.0, 0.0],
+            color=BLACK if c % 2 == 0 else "#9A9A9A",
+            lw=3.0, solid_capstyle="butt", clip_on=False, zorder=2,
+        )
+    for c, p in ((1, 72543914), (2, 58919706), (4, 57737075), (4, 60898448), (8, 64725000)):
+        ax_bar.plot(
+            off[c] + p, 0.36, marker="^", color=BLACK, ms=3.8,
+            markeredgewidth=0.4, markeredgecolor="white", clip_on=False, zorder=5,
+        )
+    for c, p in ((2, 8019515), (4, 64849281)):
+        ax_bar.plot(
+            off[c] + p, -0.36, marker="v", markerfacecolor="white",
+            markeredgecolor=BLACK, markeredgewidth=0.75, ms=3.8, clip_on=False, zorder=5,
+        )
+
+    # Panel c: chr1 Y1 conditional zoom (a* 2025 uncond vermilion vs + lead SNP purple)
+    x_mb = y1z["pos"].to_numpy() / 1e6
+    y_unc = y1z["mlog_unc"].to_numpy()
+    y_cnd = y1z["mlog_cond_snp"].to_numpy()
+    ax_c.axvline(72.537392, color="#666666", ls=":", lw=0.8, zorder=1)
+    ax_c.axhline(bonf_y, color=BLACK, ls="--", lw=0.65, zorder=2)
+    ax_c.scatter(x_mb, y_unc, s=3.4, color=C_VERM, alpha=0.34, lw=0, rasterized=True, zorder=3)
+    ax_c.scatter(x_mb, y_cnd, s=4.0, color=C_PURPLE, alpha=0.90, lw=0, rasterized=True, zorder=4)
+    lead_idx = int(np.argmax(y_unc))
+    ax_c.scatter(
+        [x_mb[lead_idx]], [y_unc[lead_idx]], s=12,
+        facecolors=C_VERM, edgecolors=BLACK, linewidths=0.55, zorder=5,
+    )
+    key_c = [
+        Line2D([], [], marker="o", ls="", color=C_VERM, alpha=0.65, ms=4.2, label=r"$a^*$ unconditioned"),
+        Line2D([], [], marker="o", ls="", color=C_PURPLE, ms=4.2, label=r"$a^*$ + lead SNP"),
+    ]
+    ax_c.legend(
+        handles=key_c, loc="upper left", frameon=False,
+        handletextpad=0.35, labelspacing=0.3, borderaxespad=0.3, borderpad=0.1,
+    )
+    ax_c.set_xlim(68.0, 77.0)
+    ax_c.set_ylim(0, 52)
+    ax_c.set_xticks([68, 70, 72, 74, 76])
+    ax_c.set_yticks([0, 10, 20, 30, 40, 50])
+    ax_c.set_xlabel("Chromosome 1 position (Mb)")
+    ax_c.set_ylabel(r"$-\log_{10}\,p$")
+
+    # Separate y-axis labels for upper (L*) and lower (a*) halves of Panel b
+    fig1.canvas.draw()
+    renderer = fig1.canvas.get_renderer()
+    bb_a_ylab = ax_a.yaxis.label.get_window_extent(renderer=renderer)
+    x_ylab_fig = (0.5 * (bb_a_ylab.x0 + bb_a_ylab.x1)) / fig1.bbox.width
+    b_ylab_top = fig1.text(
+        x_ylab_fig, 0.5 * (y_top_main + (y_top_cap + h_cap_top)),
+        r"$-\log_{10}\,p$ ($L^*$)", rotation=90, ha="center", va="center", color=BLACK, fontsize=7.0,
+    )
+    fig1.text(
+        x_ylab_fig, 0.5 * (y_bot_cap + (y_bot_main + h_main_bot)),
+        r"$-\log_{10}\,p$ ($a^*$)", rotation=90, ha="center", va="center", color=BLACK, fontsize=7.0,
+    )
+
+    t_a = place_panel_label(fig1, ax_a, "a", pad_x_pt=4.0)
+    place_panel_label(fig1, ax_c, "c", pad_x_pt=4.0)
+    t_b = place_panel_label(fig1, ax_b_tcap, "b", ylabel_artist=b_ylab_top, pad_x_pt=4.0)
+    t_b.set_x(t_a.get_position()[0])
+    t_b.set_ha(t_a.get_ha())
+
     out_main = fig_path("fig1_manhattan_marker.pdf")
     save_pub(fig1, out_main, out_main.with_suffix(".png"))
     plt.close(fig1)
     print("Wrote", out_main)
 
-    # ── Supplementary Fig: remaining 4 marker-GWAS panels ─────────────────────
+    # ── Supplementary Fig: remaining 4 marker-GWAS panels (2021 L*, a*, b* + 2025 b*) ──
     apply_pub_style()
-    rem_traits = [("L", 2021), ("a", 2025), ("b", 2025), ("b", 2021)]
+    rem_traits = [("L", 2021), ("a", 2021), ("b", 2021), ("b", 2025)]
     fig_mr, ax_mr = plt.subplots(4, 1, figsize=(FULL_W, 5.20))
     fig_mr.subplots_adjust(left=0.095, right=0.988, top=0.980, bottom=0.070, hspace=0.22)
     for idx, (t, y) in enumerate(rem_traits):
